@@ -24258,17 +24258,17 @@
 29121,"EGCT","small_airport","Tilstock Airfield",52.932363,-2.647435,301,"EU","GB","GB-ENG","Whitchurch, Shropshire","no",,,"EGCT",,,"https://en.wikipedia.org/wiki/Tilstock_Airfield","RAF Whitchurch Heath, RAF Tilstock"
 29122,"EGCV","small_airport","Sleap Airfield",52.834809,-2.770312,275,"EU","GB","GB-ENG","Shrewsbury, Shropshire","no","EGCV",,"EGCV",,"http://www.shropshireaeroclub.com/","https://en.wikipedia.org/wiki/Sleap_Airfield","RAF Sleap, QKV"
 2402,"EGCW","small_airport","Welshpool Airport",52.628601,-3.15333,233,"EU","GB","GB-WLS","Welshpool, Powys","no",,,"EGCW",,"http://www.welshpoolairport.co.uk/","https://en.wikipedia.org/wiki/Welshpool_Airport","Mid-Wales, Mid Wales, Maes Awyr y Trallwng"
-2403,"EGDC","medium_airport","Royal Marines Base Chivenor",51.0872,-4.15034,27,"EU","GB","GB-ENG","Chivenor","no",,,"EGDC",,,"https://en.wikipedia.org/wiki/Royal_Marines_Base_Chivenor",
+2403,"EGDC","medium_airport","Royal Marines Base Chivenor",51.0872,-4.15034,27,"EU","GB","GB-ENG","Chivenor, Devon","no","EGDC",,"EGDC",,,"https://en.wikipedia.org/wiki/Royal_Marines_Base_Chivenor",
 29123,"EGDJ","small_airport","Upavon Aerodrome",51.28657,-1.782239,574,"EU","GB","GB-ENG","Pewsey, Wiltshire","no","EGDJ","UPV","EGDJ",,,"https://en.wikipedia.org/wiki/RAF_Upavon","RAF Upavon, Trenchard Lines, Salisbury Plain"
-2406,"EGDM","medium_airport","MoD Boscombe Down",51.152199,-1.74741,407,"EU","GB","GB-ENG","Salisbury, Wiltshire","no",,,"EGDM",,,"https://en.wikipedia.org/wiki/MoD_Boscombe_Down","RAF Boscombe Down, Amesbury"
-29124,"EGDN","small_airport","Netheravon Airfield",51.2472,-1.75425,456,"EU","GB","GB-ENG","Salisbury, Wiltshire","no",,,"EGDN",,,,
+2406,"EGDM","medium_airport","MoD Boscombe Down",51.152199,-1.74741,407,"EU","GB","GB-ENG","Salisbury, Wiltshire","no","EGDM",,"EGDM",,,"https://en.wikipedia.org/wiki/MoD_Boscombe_Down","RAF Boscombe Down, Amesbury"
+29124,"EGDN","small_airport","Netheravon Airfield",51.2472,-1.75425,456,"EU","GB","GB-ENG","Salisbury, Wiltshire","no","EGDN",,"EGDN",,,,
 2407,"EGDO","small_airport","Predannack Airfield",50.001202,-5.23083,295,"EU","GB","GB-ENG","Predannack Wollas, Cornwall","no",,,"EGDO",,"http://www.helstonhistory.co.uk/around-the-lizard/raf-predannack/","https://en.wikipedia.org/wiki/Predannack_Airfield","RNAS Predannack, RAF Predannack, Mullion"
 29125,"EGDP","heliport","RNAS Portland Heliport",50.5681,-2.44972,,"EU","GB","GB-ENG","Portland","no",,,"EGDP",,,"https://en.wikipedia.org/wiki/RNAS_Portland_(HMS_Osprey)",
-2408,"EGDR","medium_airport","RNAS Culdrose",50.08610153198242,-5.255710124969482,267,"EU","GB","GB-ENG","Helston","no",,,"EGDR",,,"https://en.wikipedia.org/wiki/RNAS_Culdrose_(HMS_Seahawk)",
-30133,"EGDW","small_airport","RNAS Merryfield",50.964283,-2.938443,151,"EU","GB","GB-ENG","Ilminster, Somerset","no",,,"EGDI",,,"https://en.wikipedia.org/wiki/RNAS_Merryfield","RAF Merryfield, RAF Isle Abbots, HMS Heron, EGDW"
-2409,"EGDX","medium_airport","MOD St Athan",51.405229,-3.433254,163,"EU","GB","GB-WLS","St Athan, Vale of Glamorgan","no","EGSY",,"EGSY",,,"https://en.wikipedia.org/wiki/MOD_St_Athan","RAF St Athan, St Athan Air Base, Saint Athan, Sain Tathan"
+2408,"EGDR","medium_airport","RNAS Culdrose",50.086102,-5.25571,267,"EU","GB","GB-ENG","Helston, Cornwall","no","EGDR",,"EGDR",,,"https://en.wikipedia.org/wiki/RNAS_Culdrose_(HMS_Seahawk)",
+30133,"EGDW","small_airport","RNAS Merryfield",50.964283,-2.938443,151,"EU","GB","GB-ENG","Ilminster, Somerset","no","EGDI",,"EGDI",,,"https://en.wikipedia.org/wiki/RNAS_Merryfield","RAF Merryfield, RAF Isle Abbots, HMS Heron, EGDW"
+2409,"EGDX","medium_airport","MOD St Athan",51.405229,-3.433254,163,"EU","GB","GB-WLS","St Athan, Vale of Glamorgan","no","EGSY",,"EGSY",,,"https://en.wikipedia.org/wiki/MOD_St_Athan","DGX, EGDX, RAF St Athan, St Athan Air Base, Saint Athan, Sain Tathan"
 2410,"EGDY","medium_airport","RNAS Yeovilton",51.009399,-2.63882,75,"EU","GB","GB-ENG","Yeovil, Somerset","no","EGDY","YEO","EGDY",,,"https://en.wikipedia.org/wiki/RNAS_Yeovilton_(HMS_Heron)",
-44410,"EGEA","heliport","Culter Heliport",57.1198600605,-2.32116490602,300,"EU","GB","GB-SCT",,"no",,,"EGEA",,"http://www.hjshelicopters.co.uk/Culter%20Helipad.html",,
+44410,"EGEA","heliport","Culter Heliport",57.11962,-2.322681,300,"EU","GB","GB-SCT","Peterculter, Aberdeenshire","no","EGEA",,"EGEA",,"https://web.archive.org/web/20191209175143/https://www.hjshelicopters.co.uk/Culter%20Helipad.html",,
 2411,"EGEC","medium_airport","Campbeltown Airport",55.437199,-5.68639,42,"EU","GB","GB-SCT","Campbeltown","yes","EGEC","CAL","EGEC",,"http://www.hial.co.uk/campbeltown-airport.html","https://en.wikipedia.org/wiki/Campbeltown_Airport","Kintyre, RAF Machrihanish, Kinlochkilkerran"
 29126,"EGED","medium_airport","Eday Airport",59.19060134887695,-2.7722198963165283,10,"EU","GB","GB-SCT","Eday","yes","EGED","EOI","EGED",,,"https://en.wikipedia.org/wiki/Eday_Airport","London Airport"
 29127,"EGEF","small_airport","Fair Isle Airport",59.534721,-1.628509,223,"EU","GB","GB-SCT","Fair Isle","yes","EGEF","FIE","EGEF",,"http://www.fairisle.org.uk/egef/index.htm","https://en.wikipedia.org/wiki/Fair_Isle_Airport",
@@ -24285,13 +24285,13 @@
 29134,"EGEW","small_airport","Westray Airport",59.350475,-2.950062,29,"EU","GB","GB-SCT","Westray, Orkney Islands","yes","EGEW","WRY","EGEW",,,"https://en.wikipedia.org/wiki/Westray_Airport",
 44409,"EGEY","small_airport","Colonsay Airstrip",56.057499,-6.24306,44,"EU","GB","GB-SCT","Colonsay","yes","EGEY","CSA","EGEY",,,"https://en.wikipedia.org/wiki/Colonsay_Airport","Machrins"
 314581,"EGEZ","heliport","Nesscliffe Camp Helipad",52.757778,-2.9275,200,"EU","GB","GB-ENG","Nesscliffe","no",,,"EGEZ",,,,
-2413,"EGFA","small_airport","Aberporth Airport",52.1152992249,-4.556940078739999,428,"EU","GB","GB-WLS","Aberporth","no",,,"EGFA",,"http://www.wwaa.co.uk/","https://en.wikipedia.org/wiki/Aberporth_Airport","RAF Blaenanerch"
-29135,"EGFC","heliport","Cardiff Heliport",51.467499,-3.1375,,"EU","GB","GB-WLS","Cardiff","no",,,"EGFC",,"http://www.veritair.com/","https://en.wikipedia.org/wiki/Cardiff_Heliport","Caerdydd, Tremorfa Foreshore Heliport"
-2451,"EGFD","small_airport","Llanbedr Airfield",52.811699,-4.12358,30,"EU","GB","GB-WLS","Llanbedr","no",,,"EGFD",,,"https://en.wikipedia.org/wiki/Llanbedr_Airfield",
+2413,"EGFA","small_airport","Aberporth Airport",52.115299,-4.55694,428,"EU","GB","GB-WLS","Aberporth","no","EGFA",,"EGFA",,"http://www.wwaa.co.uk/","https://en.wikipedia.org/wiki/Aberporth_Airport","RAF Blaenanerch"
+29135,"EGFC","heliport","Cardiff Heliport",51.467499,-3.137502,39,"EU","GB","GB-WLS","Cardiff","no","EGFC",,"EGFC",,"http://www.veritair.com/","https://en.wikipedia.org/wiki/Cardiff_Heliport","Caerdydd, Tremorfa Foreshore Heliport"
+2451,"EGFD","small_airport","Llanbedr Airfield",52.811699,-4.12358,30,"EU","GB","GB-WLS","Llanbedr","no","EGFD",,"EGFD",,,"https://en.wikipedia.org/wiki/Llanbedr_Airfield",
 2414,"EGFE","medium_airport","Haverfordwest Airport",51.833099365234375,-4.9611101150512695,159,"EU","GB","GB-WLS","Haverfordwest","no","EGFE","HAW","EGFE",,,"https://en.wikipedia.org/wiki/Haverfordwest_Aerodrome",
 2415,"EGFF","large_airport","Cardiff International Airport",51.396702,-3.34333,220,"EU","GB","GB-WLS","Cardiff","yes","EGFF","CWL","EGFF",,"http://www.cwlfly.com/","https://en.wikipedia.org/wiki/Cardiff_Airport","Caerdydd, Cardiff International Airport, Maes Awyr Caerdydd, Rhoose, Y Rhws"
 2416,"EGFH","medium_airport","Swansea Airport",51.601366,-4.071006,299,"EU","GB","GB-WLS","Swansea","no","EGFH","SWS","EGFH",,,"https://en.wikipedia.org/wiki/Swansea_Airport","Abertawe, Fairwood Common, RAF Fairwood Common, Maes Awyr Abertawe"
-29136,"EGFP","small_airport","Pembrey West Wales Airport",51.713902,-4.31222,15,"EU","GB","GB-WLS","Pembrey, Carmarthenshire","no",,,"EGFP",,,"https://en.wikipedia.org/wiki/Pembrey_Airport","RAF Pembrey"
+29136,"EGFP","small_airport","Pembrey West Wales Airport",51.713902,-4.31222,15,"EU","GB","GB-WLS","Pembrey, Carmarthenshire","no","EGFP",,"EGFP",,,"https://en.wikipedia.org/wiki/Pembrey_Airport","RAF Pembrey"
 2417,"EGGD","large_airport","Bristol Airport",51.382326,-2.716453,622,"EU","GB","GB-ENG","Bristol","yes","EGGD","BRS","EGGD",,"http://www.bristolairport.co.uk/","https://en.wikipedia.org/wiki/Bristol_Airport","Lulsgate Bottom"
 2418,"EGGP","large_airport","Liverpool John Lennon Airport",53.334863,-2.849637,80,"EU","GB","GB-ENG","Liverpool","yes","EGGP","LPL","EGGP",,"http://www.liverpoolairport.com/","https://en.wikipedia.org/wiki/Liverpool_John_Lennon_Airport",
 2419,"EGGW","large_airport","London Luton Airport",51.874699,-0.368333,526,"EU","GB","GB-ENG","Luton, Luton","yes","EGGW","LTN","EGGW",,"http://www.london-luton.co.uk/en/","https://en.wikipedia.org/wiki/Luton_Airport","LON"
@@ -24307,7 +24307,7 @@
 29145,"EGHN","small_airport","Isle of Wight/Sandown Airport",50.653099,-1.18222,55,"EU","GB","GB-ENG","Sandown, Isle of Wight","no",,,"EGHN",,"http://www.eghn.org.uk","https://en.wikipedia.org/wiki/Isle_of_Wight/Sandown_Airport","Sandown"
 29146,"EGHO","small_airport","Thruxton Aerodrome",51.210602,-1.6,319,"EU","GB","GB-ENG","Andover, Hampshire","no",,,"EGHO",,"http://www.westernairthruxton.co.uk/","https://en.wikipedia.org/wiki/Thruxton_Aerodrome",
 29147,"EGHP","small_airport","Popham Airfield",51.194688,-1.233071,550,"EU","GB","GB-ENG","Winchester, Hampshire","no",,,"EGHP",,"http://www.popham-airfield.co.uk/","https://en.wikipedia.org/wiki/Popham_Airfield",
-2404,"EGHQ","medium_airport","Cornwall Airport Newquay",50.440601,-4.99541,390,"EU","GB","GB-ENG","Newquay","yes","EGHQ","NQY","EGHQ",,"https://www.cornwallairportnewquay.com/","https://en.wikipedia.org/wiki/Newquay_Airport","St Mawgan, EGDG"
+2404,"EGHQ","medium_airport","Cornwall Airport Newquay",50.440601,-4.99541,390,"EU","GB","GB-ENG","Newquay, Cornwall","yes","EGHQ","NQY","EGHQ",,"https://www.cornwallairportnewquay.com/","https://en.wikipedia.org/wiki/Newquay_Airport","St Mawgan, EGDG"
 29148,"EGHR","small_airport","Goodwood Aerodrome",50.859832,-0.760073,98,"EU","GB","GB-ENG","Chichester, West Sussex","no","EGHR","QUG","EGHR",,"http://www.goodwood.co.uk/aviation/","https://en.wikipedia.org/wiki/Chichester/Goodwood_Airport","RAF Westhampnett"
 29149,"EGHS","small_airport","Henstridge Airfield",50.985001,-2.35722,184,"EU","GB","GB-ENG","Templecombe, Somerset","no",,,"EGHS",,"http://www.henstridgeairfield.com/","https://en.wikipedia.org/wiki/RNAS_Henstridge","Lower Marsh, HMS Dipper, RNAS Henstridge"
 35157,"EGHT","heliport","Tresco Heliport",49.945599,-6.33139,20,"EU","GB","GB-ENG","Tresco, Isles of Scilly","yes",,,"EGHT",,"https://www.tresco.co.uk/arriving/tresco-heliport","https://en.wikipedia.org/wiki/Tresco_Heliport",
@@ -29295,7 +29295,7 @@
 320773,"GB-0437","closed","Ayton Castle Airstrip",55.8512,-2.11824,217,"EU","GB","GB-SCT","Ayton, Scottish Borders","no",,,,,,,
 320791,"GB-0438","small_airport","Baxby-Husthwaite Airfield",54.168991,-1.226767,130,"EU","GB","GB-ENG","York, North Yorkshire","no",,,,,"http://www.baxbyairsports.co.uk",,"Baxby, Husthwaite"
 320792,"GB-0439","small_airport","Headon Microlight Airfield",53.280868,-0.868435,136,"EU","GB","GB-ENG","Retford, Nottinghamshire","no",,,,,"http://microflight.co.uk",,
-320793,"GB-0440","small_airport","Tarn Farm Airfield (Rossall Field)",53.933935,-2.843614,15,"EU","GB","GB-ENG","Lancaster","no",,,,,"https://bayflying.wordpress.com/club-info/",,"Tarn Farm, Rossall Field, Bay Flying Club"
+320793,"GB-0440","small_airport","Tarn Farm Airfield",53.933935,-2.843614,15,"EU","GB","GB-ENG","Lancaster, Lancashire","no",,,,,"https://bayflying.wordpress.com/club-info/",,"Tarn Farm, Rossall Field, Bay Flying Club"
 320821,"GB-0441","small_airport","Easterton Glider Field",57.5874,-3.30685,360,"EU","GB","GB-SCT","Easterton","no",,,,,"http://www.highglide.co.uk/",,"Highland Gliding Club"
 320822,"GB-0442","small_airport","Fort Augustus Airstrip",57.127577,-4.670706,460,"EU","GB","GB-SCT","Glendoe","no",,,,,,,"Glendoe Estate"
 320839,"GB-0443","small_airport","Forwood Farm Airstrip",53.3026,-0.85115,135,"EU","GB","GB-ENG",,"no",,,,,,,
@@ -29588,7 +29588,7 @@
 333146,"GB-0730","small_airport","Ings Farm Airstrip",54.2049,-0.616,,"EU","GB","GB-ENG","Yedingham","no",,,,,,,
 333147,"GB-0731","small_airport","Frandley House Airstrip",53.3047,-2.5442,,"EU","GB","GB-ENG","Northwich, Cheshire","no",,,,,,,
 333148,"GB-0732","small_airport","Higher Barn Farm Airstrip",53.7451,-2.6059,,"EU","GB","GB-ENG","Hoghton","no",,,,,,,
-333149,"GB-0733","small_airport","Fern Farm Airstrip UL",53.2074,-2.2528,,"EU","GB","GB-ENG","Marton","no",,,,,,,
+333149,"GB-0733","small_airport","Fern Farm Airstrip",53.2074,-2.2528,,"EU","GB","GB-ENG","Marton","no",,,,,,,
 333150,"GB-0734","small_airport","Kenyon Hall Farm Airstrip",53.4542,-2.5813,,"EU","GB","GB-ENG","Warrington, Cheshire","no",,,,,"http://www.lancsaeroclub.co.uk/",,"Lancashire Aero Club"
 333157,"GB-0735","heliport","Wesham House Farm Heliport",53.798278,-2.886604,,"EU","GB","GB-ENG",,"no",,,,,,,"huey helicopters"
 333158,"GB-0736","small_airport","Warrington Airstrip",53.409877,-2.509024,66,"EU","GB","GB-ENG","Warrington, Cheshire","no",,,,,,,
@@ -29942,7 +29942,7 @@
 514825,"GB-1084","heliport","Langdon Battery Heliport",51.13338,1.3418,397,"EU","GB","GB-ENG","St. Margaret's at Cliffe, Dover","no",,,,,,,
 515774,"GB-1085","closed","Scale Hall Airfield",54.05869,-2.82458,35,"EU","GB","GB-ENG","Lancaster","no",,,,,,,"RFC Station Scale Hall"
 515775,"GB-1086","heliport","Royal Lancaster Infirmary Heliport",54.04201,-2.80081,100,"EU","GB","GB-ENG","Lancaster","no",,,,,,,
-515778,"GB-1087","small_airport","Moss Edge Farm Airfield",53.93485,-2.85422,16,"EU","GB","GB-ENG","Lancaster","no",,,,,,,
+515778,"GB-1087","small_airport","Moss Edge Farm Airfield",53.93485,-2.85422,16,"EU","GB","GB-ENG","Lancaster, Lancashire","no",,,,,,,
 516311,"GB-1088","closed","RAF Framlingham / Parham Airfield",52.19644,1.40837,140,"EU","GB","GB-ENG","Woodbridge, Suffolk","no",,,,,,,
 516415,"GB-1089","closed","RAF Kingsnorth",51.10452,0.88974,,"EU","GB","GB-ENG","Ashford, Kent","no",,,,,,,
 516416,"GB-1090","closed","RAF Woodchurch",51.09303,0.78087,,"EU","GB","GB-ENG","Ashford, Kent","no",,,,,,,
@@ -30190,7 +30190,7 @@
 599256,"GB-1333","heliport","Clifton Dykes Heliport",54.644062,-2.692487,404,"EU","GB","GB-ENG","Penrith, Cumbria","no",,,,,,,"Haversheaf Hall"
 599308,"GB-1334","closed","RAF Long Kesh",54.490669,-6.103835,115,"EU","GB","GB-NIR","Maze, County Down","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Long_Kesh",
 599309,"GB-1335","heliport","Lisburn Heliport",54.49328,-6.097745,118,"EU","GB","GB-NIR","Lisburn, County Down","no",,,,,,,
-599921,"GB-1336","small_airport","(Duplicate)East Kirkby Airfield",53.13889,-0.00056,39,"EU","GB","GB-ENG","East Kirkby","no",,,,,"https://lincsaviation.co.uk","https://en.m.wikipedia.org/wiki/Lincolnshire_Aviation_Heritage_Centre?utm_source=chatgpt.com","RAF East Kirkby; Lincolnshire Aviation Heritage Centre; Bomber Command; Avro Lancaster NX611 “Just Jane”; Mosquito HJ711; East Lindsey; WW2 airfield; museum; heritage."
+599921,"GB-1336","closed","(Duplicate)East Kirkby Airfield",53.13889,-0.00056,39,"EU","GB","GB-ENG","East Kirkby","no",,,,,"https://lincsaviation.co.uk","https://en.m.wikipedia.org/wiki/Lincolnshire_Aviation_Heritage_Centre?utm_source=chatgpt.com","RAF East Kirkby; Lincolnshire Aviation Heritage Centre; Bomber Command; Avro Lancaster NX611 “Just Jane”; Mosquito HJ711; East Lindsey; WW2 airfield; museum; heritage."
 599951,"GB-1337","closed","RAF Woodhall Spa",53.131667,-0.18444,33,"EU","GB","GB-ENG","East Linsdey, Lincolnshire","no",,,,,"https://www.lincstrust.org.uk/get-involved/top-reserves/woodhall-spa-airfield","https://en.wikipedia.org/wiki/RAF_Woodhall_Spa","Tattershall Thorpe, No. 617 Squadron, Dambusters, Bristol Bloodhound Missile site, Thorpe Camp Visitor Centre, Lincolnshire Wildlife Trust, RAF Coningsby satellite"
 600636,"GB-1338","heliport","Chequers Helicopter Landing Ground",51.742163,-0.781822,,"EU","GB","GB-ENG","Ellesborough, Bucks.","no",,,,,,,
 602208,"GB-1339","heliport","Uxbridge Business Park Heliport",51.554853,-0.483221,112,"EU","GB","GB-ENG","Uxbridge, Greater London","no",,,,,,,
@@ -30203,7 +30203,7 @@
 603091,"GB-1346","closed","Bowmore Flying Boat Station",55.758889,-6.288056,0,"EU","GB","GB-SCT","Isle of Islay, Argyll and Bute","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Bowmore","Bones Aviation ID X6BM"
 603999,"GB-1347","closed","Samlesbury Aerodrome",53.773281,-2.569377,249,"EU","GB","GB-ENG","Balderstone, Lancashire","no",,,,,,"https://en.wikipedia.org/wiki/Samlesbury_Aerodrome","BAE Systems"
 604408,"GB-1348","small_airport","Fowler's Field Airstrip",51.000764,-0.444937,94,"EU","GB","GB-ENG","Billingshurst, West Sussex","no",,,,,,,
-604409,"GB-1349","small_airport","[Duplicate] Fowler's Field Airstrip",51.000764,-0.444937,,"EU","GB","GB-ENG","Billingshurst","no",,,,,,,
+604409,"GB-1349","closed","[Duplicate] Fowler's Field Airstrip",51.000764,-0.444937,,"EU","GB","GB-ENG","Billingshurst","no",,,,,,,
 604830,"GB-1350","small_airport","Old Meldrum",57.39204,-2.385107,,"EU","GB","GB-SCT",,"no",,,,,,,
 605698,"GB-1351","closed","Sunderland Airport",54.911742,-1.472938,121,"EU","GB","GB-ENG","Sunderland","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Usworth","Sunderland, Usworth"
 606862,"GB-1352","closed","de Havilland factory airfield",51.765196,-0.237158,254,"EU","GB","GB-ENG","Hatfield","no",,,,,,,
@@ -30230,6 +30230,7 @@
 611773,"GB-1373","heliport","Hinton House Helipad",51.324467,-2.322997,439,"EU","GB","GB-ENG","Hinton Charterhouse, Somerset","no",,,,,,"https://en.wikipedia.org/wiki/Hinton_House,_Hinton_Charterhouse",
 613263,"GB-1374","closed","RAF Cottam",54.063333,-0.483056,495,"EU","GB","GB-ENG","Cottam, East Riding of Yorkshire","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Cottam",
 613264,"GB-1375","closed","RAF Dalton",54.176944,-1.359722,66,"EU","GB","GB-ENG","Dalton, North Yorkshire","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Dalton",
+613279,"GB-1376","heliport","Ollerton Grange Helipad",53.29105,-2.341772,,"EU","GB","GB-ENG",,"no",,,,,,,
 30935,"GB-DOC","small_airport","Dornoch Airfield",57.868999,-4.023,1,"EU","GB","GB-SCT","Dornoch, Sunderland","no",,,,,"http://www.dornochairfield.com/",,"EG08, EGZJ, DOC"
 31147,"GB-FLH","small_airport","Flotta Isle Airstrip",58.825802,-3.14278,50,"EU","GB","GB-SCT","Flotta Isle","no",,"FLH",,,,"https://en.wikipedia.org/wiki/Flotta_Isle_Airport","EGZR"
 31199,"GB-FOA","small_airport","Foula Airfield",60.121916,-2.053439,150,"EU","GB","GB-SCT","Foula","yes",,"FOA","EG3G",,,"https://en.wikipedia.org/w/index.php?title=Foula_Airfield&oldid=1234064311","EG42"
@@ -59028,6 +59029,7 @@
 334953,"SDSW","heliport","Carta Fabril 01 Heliport",-22.582173,-43.992648,1434,"SA","BR","BR-RJ","Piraí","no",,,"SDSW","RJ0180",,,
 332453,"SDSX","heliport","ITM Expo Helipad",-23.526045,-46.743984,2444,"SA","BR","BR-SP","São Paulo","no",,,"SDSX","SP0420",,,
 35735,"SDSZ","heliport","Banco Safra Helipad",-23.558019,-46.65971,2979,"SA","BR","BR-SP","São Paulo","no",,,"SDSZ","SP0421",,,
+613285,"SDT0","small_airport","MTJ Airport",-6.762285,-51.192938,1056,"SA","BR","BR-PA","Tucumã","no",,,"SDT0","PA0469",,,
 351270,"SDT2","small_airport","Fazenda São Geraldo II Airstrip",-4.036944,-49.183611,233,"SA","BR","BR-PA","Goianésia do Pará","no",,,"SDT2","PA0317",,,
 351271,"SDT3","small_airport","Fazenda Rio Alegre Airstrip",-14.038742,-53.553929,1552,"SA","BR","BR-MT","Paranatinga","no",,,"SDT3","MT0763",,,
 351272,"SDT4","small_airport","Fazenda Jucarama Airstrip",-14.096057,-52.690872,1411,"SA","BR","BR-MT","Água Boa","no",,,"SDT4","MT0786",,,
@@ -59822,6 +59824,8 @@
 610964,"SI06","heliport","Panco Municipal Heliport",-23.528935,-46.495023,2638,"SA","BR","BR-SP","São Paulo","no",,,"SI06","SP1518",,,
 601245,"SI07","small_airport","Estancia Brasil Airstrip",-19.761892,-55.599967,422,"SA","BR","BR-MS","Aquidauana","no",,,"SI07","MS0792",,,
 610961,"SI09","small_airport","Fazenda Xodó Airport",-9.371176,-61.471313,591,"SA","BR","BR-MT","Colniza","no",,,"SI09","MT1194",,,
+613283,"SI0A","heliport","Mina Dois Irmãos Heliport",-19.896792,-43.462392,3289,"SA","BR","BR-MG","Barão de Cocais","no",,,"SI0A","MG0695",,,
+613281,"SI0F","small_airport","Feldhaus Airport",-11.588794,-54.877122,1165,"SA","BR","BR-MT","Cláudia","no",,,"SI0F","MT1209",,,
 600504,"SI0M","heliport","Inhotim Heliport",-20.126936,-44.214253,2428,"SA","BR","BR-MG","Brumadinho","no",,,"SI0M","MG0646",,,
 606523,"SI10","heliport","Fazenda Marcelo - Agrocuca Heliport",-24.200603,-50.755267,2315,"SA","BR","BR-PR","Ortigueira","no",,,"SI10","PR0259",,,
 608666,"SI11","small_airport","Fazenda Bela Vista Airstrip",-19.321077,-52.278666,1735,"SA","BR","BR-MS","Cassilândia","no",,,"SI11","MS0813",,,
@@ -59950,6 +59954,7 @@
 515908,"SI4X","small_airport","Fazenda Calções Airstrip",-15.457928,-41.59385,2779,"SA","BR","BR-MG","inheira","no",,,"SI4X","MG0600",,,
 515913,"SI4Y","small_airport","Fazenda Laudejá Airport",-21.15087,-56.795467,1890,"SA","BR","BR-MS","Bonito","no",,,"SI4Y","MS0717",,,
 515915,"SI4Z","small_airport","Toledo Aviação Airport",-24.638918,-53.6549,1858,"SA","BR","BR-PR","Toledo","no",,,"SI4Z","PR0213",,,
+613280,"SI50","small_airport","Fazenda Primavera Airport",-14.235219,-59.360653,2320,"SA","BR","BR-MT","Campos de Júlio","no",,,"SI50","MT1189",,,
 610004,"SI51","heliport","Colina 29 Helipad",-21.22481,-47.792825,2110,"SA","BR","BR-SP","Ribeirão Preto","no",,,"SI51","SP1513",,,
 610083,"SI52","small_airport","Morro da Águia Airstrip",-26.537219,-53.004394,2428,"SA","BR","BR-SC","São Bernardino","no",,,"SI52","SC0266",,,"https://aisweb.decea.mil.br/?i=aerodromos&codigo=SI52&amdt=2002"
 610005,"SI53","heliport","BPX 2 Heliport",-7.202061,-35.875175,1814,"SA","BR","BR-PE","Campina Grande","no",,,"SI53","PB0045",,,
@@ -63721,7 +63726,7 @@
 607346,"SS-0071","small_airport","Motot Airstrip",8.167154,32.041003,,"AF","SS","SS-NU","Motot","no",,,,,,,
 607347,"SS-0072","small_airport","Walgak Airstrip",8.158301,32.242786,,"AF","SS","SS-NU","Walgak","no",,,,,,,
 607348,"SS-0073","small_airport","Loing Airstrip",8.172588,32.214662,,"AF","SS","SS-NU","Loing","no",,,,,,,
-607349,"SS-0074","small_airport","Akot Airstrip",6.55304,30.033899,,"AF","SS","SS-LK","Akot","no",,,,,,,
+607349,"SS-0074","small_airport","Akot Airstrip",6.55304,30.033899,1414,"AF","SS","SS-LK","Akot","no",,,,,,,
 607393,"SS-0075","heliport","UNISFA Doukra Camp Heliport",9.625236,28.434204,1325,"AF","SS","SS-ABY","Nainaya","no",,,,,,,
 607394,"SS-0076","heliport","UNISFA Todach Camp Heliport",9.73357,28.47275,1325,"AF","SS","SS-ABY","Todach","no",,,,,,,
 609885,"SS-0077","small_airport","Deim Zubeir Airstrip",7.71196,26.18828,2093,"AF","SS","SS-BW","Deim Zubeir","no",,,,,,,
