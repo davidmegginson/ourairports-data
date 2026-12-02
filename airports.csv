@@ -2370,7 +2370,7 @@
 45918,"23WV","small_airport","Bocamanu Airport",38.025833,-80.982778,2501,"NA","US","US-WV","Fayetteville","no",,,"23WV","23WV",,,
 45939,"23WY","heliport","St John'S Medical Center Heliport",43.48,-110.761944,6200,"NA","US","US-WY","Jackson","no",,,"23WY","23WY",,,
 8982,"23XS","small_airport","Shorthorn Auxiliary Landing Strip",31.360727,-97.672871,720,"NA","US","US-TX","Fort Hood","no",,,"23XS","23XS",,,"Fort Hood"
-8984,"24AK","small_airport","Toad Lake Strip",61.616313,-149.706183,100,"NA","US","US-AK","Meadow Lakes","no",,,"24AK","24AK",,,
+8984,"24AK","closed","Toad Lake Strip",61.616313,-149.706183,100,"NA","US","US-AK","Meadow Lakes","no",,,,,,,"24AK"
 8985,"24AL","heliport","Toth Stagefield Army Heliport",31.228725,-85.55917,318,"NA","US","US-AL","Fort Rucker/Dothan","no",,,"24AL","24AL",,,"Fort Novosel"
 8986,"24AR","small_airport","Griffin Agricultural Airport",34.201022,-90.952267,200,"NA","US","US-AR","Lundell","no",,,"24AR","24AR",,,
 8987,"24AZ","small_airport","Pleasant Valley Airstrip",34.15810012817383,-110.93499755859375,5688,"NA","US","US-AZ","Young","no",,,"24AZ","24AZ",,,
@@ -5352,7 +5352,7 @@
 45343,"52FA","small_airport","Bent Willies Airport",27.939611,-81.432028,73,"NA","US","US-FL","Lake Wales","no",,,"52FA","52FA",,,
 11909,"52FD","heliport","Pullum Pad Heliport",30.40239906311035,-86.8666000366211,20,"NA","US","US-FL","Navarre","no",,,"52FD","52FD",,,
 11910,"52FL","small_airport","Lake Clinch Airpark",27.75029945373535,-81.55950164794922,140,"NA","US","US-FL","Frostproof","no",,,"52FL","52FL",,,
-11911,"52GA","heliport","Rabbit Hole Heliport",33.53810119628906,-84.47440338134766,900,"NA","US","US-GA","Atlanta","no",,,"52GA","52GA",,,
+11911,"52GA","closed","Rabbit Hole Heliport",33.538101,-84.474403,900,"NA","US","US-GA","Atlanta","no",,,,,,,"52GA"
 11912,"52I","small_airport","Gross Airport",43.846900939941406,-84.01139831542969,615,"NA","US","US-MI","Pinconning","no",,,"52I","52I",,,
 600352,"52ID","heliport","Eagle Hills Heliport",43.733444,-116.346667,2760,"NA","US","US-ID","Eagle","no",,,"52ID","52ID",,,
 11913,"52II","heliport","Marshall County Heliport",41.33890151977539,-86.26329803466797,824,"NA","US","US-IN","Plymouth","no",,,"52II","52II",,,
@@ -32293,7 +32293,7 @@
 18003,"IL24","small_airport","Richardson Airport",39.70750045776367,-89.88310241699219,653,"NA","US","US-IL","New Berlin","no",,,"IL24","IL24",,,
 18004,"IL25","heliport","Bromenn Hospital Heliport",40.49639892578125,-88.99079895019531,810,"NA","US","US-IL","Normal","no",,,"IL25","IL25",,,
 18005,"IL26","heliport","Fayette County Hospital Heliport",38.969200134277344,-89.09609985351562,521,"NA","US","US-IL","Vandalia","no",,,"IL26","IL26",,,
-18008,"IL31","small_airport","Cooch Landing Area Airport",39.843299865722656,-88.45330047607422,695,"NA","US","US-IL","Atwood","no",,,"IL31","IL31",,,
+18008,"IL31","closed","Cooch Landing Area Airport",39.8433,-88.4533,695,"NA","US","US-IL","Atwood","no",,,,,,,"IL31"
 18009,"IL32","small_airport","Adkisson Airport",39.78329849243164,-88.62139892578125,669,"NA","US","US-IL","Hammond","no",,,"IL32","IL32",,,
 18011,"IL34","small_airport","Henderson Field",42.2145,-88.757004,815,"NA","US","US-IL","Belvidere","no",,,"IL34","IL34",,,
 18013,"IL36","small_airport","Bob Walberg Field",42.320899963378906,-88.7583999633789,840,"NA","US","US-IL","Belvidere","no",,,"IL36","IL36",,,
@@ -50305,6 +50305,7 @@
 22858,"ND29","closed","Swenson Airport",46.666698,-103.234001,2900,"NA","US","US-ND","Belfield","no",,,,,,,"ND29"
 22859,"ND30","heliport","Sanford Health-Bismark Heliport",46.808252,-100.782562,1705,"NA","US","US-ND","Bismarck","no",,,"ND30","ND30",,,"Medcenter One Hospital Med-I-Port Heliport"
 22861,"ND33","heliport","Dawson Mediport Heliport",46.87670135498047,-99.7522964477539,1750,"NA","US","US-ND","Dawson","no",,,"ND33","ND33",,,
+613316,"ND34","heliport","HAMC Heliport",48.356115,-99.981821,1560,"NA","US","US-ND","Rugby","no",,,"ND34","ND34",,,
 22863,"ND35","small_airport","Lindemann Airport",46.70000076293945,-97.70040130615234,1199,"NA","US","US-ND","Lucca","no",,,"ND35","ND35",,,
 22865,"ND38","closed","Rices Airpark",47.957531,-99.536602,1575,"NA","US","US-ND","Maddock","no",,,,,,,"ND38"
 22866,"ND40","small_airport","Rau Field",46.81669998168945,-99.25039672851562,1855,"NA","US","US-ND","Medina","no",,,"ND40","ND40",,,
@@ -56394,7 +56395,7 @@
 339947,"RU-0571","heliport","Russkiy Island Heliport",43.03142,131.88014,266,"AS","RU","RU-PRI","Russkiy","no",,,,,,,"U17QN"
 339948,"RU-0572","heliport","Far Eastern Federal University (DVFU) Campus Helipad",43.030038,131.893051,13,"AS","RU","RU-PRI","Russkiy","no",,,,,,,"UZHBJ"
 339949,"RU-0573","heliport","Far Eastern Federal University (DVFU) Medical Center Helipad",43.02247,131.89309,233,"AS","RU","RU-PRI","Russkiy","no",,,,,,,"U8CM9"
-339950,"RU-0574","heliport","Pos'et Heliport",42.65686,130.78535,,"AS","RU","RU-PRI","Pos'et","no",,,,,,,
+339950,"RU-0574","heliport","Poset Heliport",42.65686,130.78535,103,"AS","RU","RU-PRI","Poset","no",,,,"HC49",,,"ХЦ49, Посьет"
 340082,"RU-0575","closed","Kashiwabara Airfield",50.703954,156.126776,,"AS","RU","RU-SAK","Severo-Kurilsk","no",,,,,,,"Kashiwabara Airfield"
 340083,"RU-0576","heliport","Severo-Kurilsk Heliport",50.671087,156.123859,57,"AS","RU","RU-SAK","Severo-Kurilsk","no",,,,"HC48",,,"ХЦ48, Се́веро-Кури́льск"
 340084,"RU-0577","closed","Baykovo Airport",50.72504,156.20636,,"AS","RU","RU-SAK","Baykovo","no",,,,,,,"Kataoka Airfield, Imaizaki Airfield, USEM"
@@ -57041,6 +57042,8 @@
 528461,"RU-1020","heliport","Roman Trebs field",68.624032,57.891887,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
 611700,"RU-10200","heliport","Angliyskaya naberezhnaya Helipad",59.936073,30.298478,17,"EU","RU","RU-SPE","St. Petersburg","no",,,,,,,
 611701,"RU-10201","heliport","Aleksandrovskaya Bolnitsa Helipad",59.92835,30.487242,40,"AS","RU","RU-SPE","St. Petersburg","no",,,,"LI02",,,
+613321,"RU-10202","heliport","Pioner Heliport",53.461821,126.48886,1118,"AS","RU","RU-AMU","Pioner","no",,,,"HD6H",,,"ХД6Х, Пионер"
+613324,"RU-10203","heliport","Sutara HLS",48.831005,131.233133,934,"AS","RU","RU-YEV","Sutara","no",,,,"HE0H",,,"ХЕ0Х, Сутара"
 528462,"RU-1021","heliport","Roman Trebs field",68.609969,57.715387,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
 528463,"RU-1022","heliport","Roman Trebs field",68.655715,57.699562,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
 528464,"RU-1023","heliport","Roman Trebs field",68.573372,57.632571,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
@@ -67082,6 +67085,7 @@
 335171,"UEED","small_airport","Sebyan-Kyuyol Airport",65.292822,129.991865,,"EU","RU","RU-SA",,"no",,,"UEED",,,,
 6447,"UEEE","large_airport","Platon Oyunsky Yakutsk International Airport",62.0933,129.770996,325,"AS","RU","RU-SA","Yakutsk","yes","UEEE","YKS","UEEE","XEEE",,"https://en.wikipedia.org/wiki/Yakutsk_Airport","УЕЕЕ, ЬЕЕЕ, Якутск"
 335172,"UEEG","small_airport","Chagda Airport",58.756895,130.6071,,"EU","RU","RU-SA",,"no",,,"UEEG",,,,
+613322,"UEEH","small_airport","Berdigestyakh Airfield",62.088357,126.732948,765,"AS","RU","RU-SA","Berdigestyakh","no",,,"UEEH","UEEH",,,"УЕЕХ, Бердигестях"
 335173,"UEEJ","small_airport","Kobyay Airport",63.568351,126.512203,,"EU","RU","RU-SA",,"no",,,"UEEJ",,,,
 335174,"UEEQ","small_airport","Sanyyakhtakh Airport",60.58802,124.04779,,"EU","RU","RU-SA",,"no",,,"UEEQ",,,,
 335175,"UEEX","small_airport","Bel'kachi Airport",59.169249,131.91988,,"EU","RU","RU-SA",,"no",,,"UEEX",,,,
@@ -71887,6 +71891,8 @@
 613299,"US-13083","heliport","Wayne Healthcare Heliport",40.08977,-84.633699,1039,"NA","US","US-OH","Greenville","no",,,"94OI","94OI",,,
 613302,"US-13084","small_airport","Rebel Reds Airport",32.588037,-101.705095,2840,"NA","US","US-TX",,"no",,,"TA96","TA96",,,
 613305,"US-13085","heliport","Mount Rushmore Heliport",43.877868,-103.450051,5106,"NA","US","US-SD","Keystone","no",,,,"SD26",,,
+613313,"US-13086","small_airport","Rolling Block Ranch Airport",34.54652,-83.657153,1330,"NA","US","US-GA","Cleveland","no",,,"52GA","52GA",,,
+613319,"US-13087","small_airport","Larson Restricted Landing Area",41.293928,-90.423955,749,"NA","US","US-IL","Lynn Center","no",,,"IL31","IL31",,,
 334445,"US-1309","small_airport","Salome Emergency Airfield",33.58057,-113.58721,,"NA","US","US-AZ","Salome","no",,,,,,,
 334446,"US-1310","small_airport","75E Airport",33.63726,-113.34238,,"NA","US","US-AZ","Salome","no",,,,,,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
@@ -77518,7 +77524,7 @@
 355518,"US-6933","seaplane_base","Silverking Lodge Seaplane Base",55.543832,-131.718221,,"NA","US","US-AK","Ketchikan","no",,,,,,,
 355519,"US-6934","seaplane_base","Anan Creek Seaplane Base",56.185882,-131.892024,,"NA","US","US-AK","Wrangell","no",,,,,,,
 355520,"US-6935","seaplane_base","Mount Rynda Cabin Seaplane Base",56.666146,-132.240525,,"NA","US","US-AK","Wrangell","no",,,,,,,
-355524,"US-6936","small_airport","Lake Camp Airport",58.680683,-156.497895,213,"NA","US","US-AK","King Salmon","no",,,,,,,
+355524,"US-6936","small_airport","Lake Camp Airport",58.680683,-156.497895,205,"NA","US","US-AK","King Salmon","no",,,"24AK","24AK",,,
 355525,"US-6937","closed","Former Egegik Airport",58.207033,-157.37326,82,"NA","US","US-AK","Egegik","no",,,,,,,
 355526,"US-6938","closed","Tanaga Auxiliary Airfield",51.683048,-178.051092,125,"NA","US","US-AK","Tanaga Island","no",,,,,,,
 355584,"US-6939","closed","Ramapo Heliport",41.10768,-74.02511,403,"NA","US","US-NY","Nanuet","no",,,,,,,
