@@ -242,7 +242,7 @@
 6756,"04CA","small_airport","Gray Butte Field",34.566631,-117.670666,3020,"NA","US","US-CA","Palmdale","no",,,"04CA","04CA",,"https://en.wikipedia.org/wiki/Grey_Butte_Field_Airport","KGXA, GXA"
 6757,"04CL","small_airport","Hunt's Sky Ranch Airport",33.08169937133789,-116.44100189208984,2310,"NA","US","US-CA","Julian","no",,,"04CL","04CL",,,
 6758,"04CT","heliport","Shingle Mill Heliport",41.75510025024414,-73.05239868164062,880,"NA","US","US-CT","Harwinton","no",,,"04CT","04CT",,,
-6760,"04FA","small_airport","Richards Field",25.558700561523438,-80.51509857177734,9,"NA","US","US-FL","Homestead","no",,,"04FA","04FA",,,
+6760,"04FA","small_airport","Richards Field",25.560336,-80.515304,9,"NA","US","US-FL","Homestead","no",,,"04FA","04FA",,,
 324859,"04FD","heliport","Tampa General Hospital Brandon Healthplex Heliport",27.929372,-82.336981,37,"NA","US","US-FL","Brandon","no",,,"04FD","04FD",,,
 6761,"04FL","small_airport","Cross Creek Farms Airport",29.240353,-81.222525,30,"NA","US","US-FL","Ormond Beach","no",,,"04FL","04FL",,,
 597570,"04GA","heliport","Verge Towers Heliport",33.832365,-83.562335,753,"NA","US","US-GA","Monroe","no",,,"04GA","04GA",,,
@@ -3777,7 +3777,7 @@
 10349,"39TA","small_airport","Flying Tigers Airport",33.6525993347168,-95.65579986572266,588,"NA","US","US-TX","Paris","no",,,"39TA","39TA",,,
 10350,"39TE","small_airport","Seminole Spraying Service Airport",32.718200683599996,-102.737998962,3372,"NA","US","US-TX","Seminole","no",,,"39TE","39TE",,,
 45796,"39TN","small_airport","Big Sandy Airpark",36.272649,-88.040646,632,"NA","US","US-TN","Big Sandy","no",,,"39TN","39TN",,,
-10351,"39TS","heliport","Hearthstone Heliport",29.87969970703125,-95.63079833984375,125,"NA","US","US-TX","Houston","no",,,"39TS","39TS",,,
+10351,"39TS","closed","Hearthstone Heliport",29.8797,-95.630798,125,"NA","US","US-TX","Houston","no",,,,,,,"39TS"
 574302,"39TT","small_airport","Sugar Creek Field",32.360227,-97.307078,887,"NA","US","US-TX","Cleburne","no",,,"39TT","39TT",,,
 10352,"39TX","closed","Sony Microelectronics Helistop",29.4447,-98.639999,765,"NA","US","US-TX","San Antonio","no",,,,,,,"39TX"
 10354,"39WA","small_airport","Tailskid Ranch Airport",47.851898193359375,-117.78199768066406,1910,"NA","US","US-WA","Tum Tum","no",,,"39WA","39WA",,,
@@ -5560,7 +5560,7 @@
 325432,"56NK","heliport","Buffalo General Hospital Heliport",42.901116,-78.866489,1026,"NA","US","US-NY","Buffalo","no",,,"56NK","56NK",,,
 12098,"56NY","small_airport","Maynard's Airport",43.324857,-78.051548,342,"NA","US","US-NY","Kendall","no",,,"56NY","56NY",,,
 345760,"56OG","small_airport","Horn Airport",44.771858,-122.727628,950,"NA","US","US-OR","Stayton","no",,,"56OG","56OG",,,
-12099,"56OH","small_airport","Richey Airport",40.90729904174805,-80.55149841308594,1195,"NA","US","US-OH","Petersburg","no",,,"56OH","56OH",,,
+12099,"56OH","closed","Richey Airport",40.907299,-80.551498,1195,"NA","US","US-OH","Petersburg","no",,,,,,,"56OH"
 12100,"56OI","small_airport","Double S Farms Airport",41.20560073852539,-82.331298828125,898,"NA","US","US-OH","Kipton","no",,,"56OI","56OI",,,
 12101,"56OK","small_airport","L D Airport",35.45840072631836,-97.06700134277344,1080,"NA","US","US-OK","Mc Loud","no",,,"56OK","56OK",,,
 12102,"56OR","heliport","Mount Hood Medical Center Heliport",45.515936687,-122.406449318,338,"NA","US","US-OR","Gresham","no",,,"56OR","56OR",,"https://en.wikipedia.org/wiki/Mount_Hood_Medical_Center_Heliport",
@@ -7402,6 +7402,7 @@
 13981,"78MU","small_airport","Stony Branch Airport",37.296929,-94.195361,1025,"NA","US","US-MO","Jasper","no",,,"78MU","78MU",,,
 13982,"78NC","small_airport","Fuquay Airport / Angier Field",35.543262,-78.750386,349,"NA","US","US-NC","Fuquay-Varina","no",,,"78NC","78NC",,,
 13984,"78NE","small_airport","Stava Airport",41.166099548339844,-97.03140258789062,1655,"NA","US","US-NE","Brainard","no",,,"78NE","78NE",,,
+613356,"78NH","seaplane_base","Whitney Landing Seaplane Base",42.866134,-71.213821,202,"NA","US","US-NH","Derry","no",,,"78NH","78NH",,,
 13985,"78NJ","heliport","Hazlet Township Police Heliport",40.42649841308594,-74.1404037475586,31,"NA","US","US-NJ","Keansburg","no",,,"78NJ","78NJ",,,
 606045,"78NK","heliport","Franjo Heliport",41.293906,-74.345515,735,"NA","US","US-NY","Warwick","no",,,"78NK","78NK",,,
 13943,"78NY","small_airport","Flying F Airport",43.081362,-78.779447,582,"NA","US","US-NY","Pendleton","no",,,,"78NY",,,"77NY, Pendleton Airpark"
@@ -12060,6 +12061,7 @@
 610127,"AU-0811","small_airport","Rose Hill Airstrip",-30.182502,148.243328,438,"OC","AU","AU-NSW","Walgett Shire","no",,,,,,,
 610516,"AU-0812","heliport","Paton Air Helicopters",-36.97532,145.983483,,"OC","AU","AU-VIC","Maindample","no",,,,,"https://www.patonairhelicopters.com.au/",,
 610518,"AU-0813","heliport","Otway Helicopters",-38.23968,143.681306,,"OC","AU","AU-VIC","Illewarra","no",,,,,"https://www.otwayhelicopters.com.au/",,
+613329,"AU-0814","heliport","Victorian Heart Hospital Melbourne Helistop.",-37.912567,145.139981,420,"OC","AU","AU-VIC","Clayton","no","YXVH",,"YXVH",,,,
 30622,"AU-AGW","small_airport","Agnew Airport",-12.1456,142.149369,160,"OC","AU","AU-QLD","Agnew","no",,"AGW","YAGN",,,"https://en.wikipedia.org/wiki/Agnew_Airport",
 30666,"AU-AYD","small_airport","Alroy Downs Airport",-19.2908,136.078995,711,"OC","AU","AU-NT","Alroy Downs","no",,"AYD","YALD",,,,
 30808,"AU-BYX","small_airport","Baniyala Airport",-13.1981,136.227005,20,"OC","AU","AU-NT","Baniyala","no",,"BYX","YBNI",,,,
@@ -14618,7 +14620,7 @@
 341362,"BR-1421","small_airport","Fazenda Cervinho Airstrip",-19.660229,-55.625346,394,"SA","BR","BR-MS","Aquidauana","no",,,"SNZC","MS0241",,,
 341368,"BR-1422","small_airport","Fazenda Capivara Airport",-13.391655,-61.068891,623,"SA","BR","BR-RO","Pimenteiras do Oeste","no",,,"SNZD","RO0024",,,
 341373,"BR-1423","small_airport","Fazenda Santa Zélia Airstrip",-29.300996,-55.888996,367,"SA","BR","BR-RS","Itaqui","no",,,"SNZE","RS0089",,,
-341378,"BR-1424","small_airport","AFG II Airport",-14.405693,-58.229595,1975,"SA","BR","BR-MT","Tangará da Serra","no",,,"SNZF","MT0622",,,
+341378,"BR-1424","small_airport","AFG II Airport",-14.405693,-58.229595,1975,"SA","BR","BR-MT","Tangará da Serra","no","SNZF",,"SNZF","MT0622",,,
 341391,"BR-1425","small_airport","Fazenda Novo Horizonte Airport",-15.43218,-43.911752,1778,"SA","BR","BR-MG","Jaíba","no",,,"SNZH","MG0173",,,
 341470,"BR-1426","heliport","Fagulha Heliport",-3.749456,-38.458145,131,"SA","BR","BR-CE","Fortaleza","no",,,,,,,"SNZN"
 341502,"BR-1427","heliport","Yachthouse 01 Helipad",-27.007883,-48.607357,915,"SA","BR","BR-SC","Balneário Camboriú","no",,,"SNXW","SC0147",,,
@@ -18028,6 +18030,18 @@
 610492,"CA-1295","closed","Burns Lake Water Aerodrome",54.228,-125.771,2297,"NA","CA","CA-BC","Burns Lake","no",,,,,,,"AJ6"
 610493,"CA-1296","heliport","Elie Acres Heliport",48.56,-123.602833,1010,"NA","CA","CA-BC","Shawnigan Lake","no",,,"CLE3","CLE3",,"https://en.wikipedia.org/wiki/List_of_heliports_in_Canada#Shawnigan_Lake_(Elie_Acres)",
 610606,"CA-1297","small_airport","Spencerville STOLport (Private Aerodrome)",44.857894,-75.532537,295,"NA","CA","CA-ON","Spencerville","no",,,,"CSV5",,,"PPR"
+613336,"CA-1298","heliport","Russell (Fire Station) Helipad",45.252357,-75.353685,,"NA","CA","CA-ON","Russell","no",,,,,,,
+613337,"CA-1299","heliport","Alexandria (Glengarry Memorial Hospital) Helipad",45.306863,-74.644638,,"NA","CA","CA-ON","Alexandria","no",,,,,,,
+613338,"CA-1300","heliport","Vankleek Hill (Helitrades) Heliport",45.518218,-74.636098,,"NA","CA","CA-ON","Vankleek Hill","no",,,,,,,
+613339,"CA-1301","heliport","Hawkesbury (District General Hospital) Heliport",45.596834,-74.615487,,"NA","CA","CA-ON","Hawkesbury","no",,,,,,,
+613340,"CA-1302","closed","Chateau Montebello Helipad",45.642278,-74.953778,,"NA","CA","CA-QC","Montebello","no",,,,,,,
+613341,"CA-1303","heliport","Prescott (Coast Guard) Heliport",44.706513,-75.516731,,"NA","CA","CA-ON","Prescott","no",,,,,,,
+613342,"CA-1304","seaplane_base","Fitzroy Harbour Seaplane Base",45.472234,-76.21896,,"NA","CA","CA-ON","Fitzroy Harbour","no",,,,,,,
+613343,"CA-1305","heliport","Hull Private Helipad",45.472482,-75.734709,,"NA","CA","CA-QC","Gatineau","no",,,,,,,
+613345,"CA-1306","heliport","Chemin de l'Etang Private Heliport",45.460578,-75.819724,,"NA","CA","CA-QC","Gatineau","no",,,,,,,
+613346,"CA-1307","heliport","Autobus Outaouais Heliport",45.445247,-75.801255,,"NA","CA","CA-QC","Gatineau","no",,,,,,,
+613355,"CA-1308","closed","Canadian Museum of History Helipad",45.429002,-75.70712,,"NA","CA","CA-QC","Hull","no",,,,,,,
+613357,"CA-1309","heliport","Sharbot Lake (Medical Centre) Heliport",44.767471,-76.691018,,"NA","CA","CA-ON","Sharbot Lake","no",,,,,,,
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -20165,7 +20179,7 @@
 1317,"CNL3","small_airport","Brockville - Thousand Islands Regional Tackaberry Airport",44.6394004822,-75.7502975464,402,"NA","CA","CA-ON","Brockville","no",,"XBR","CNL3","CNL3",,"https://en.wikipedia.org/wiki/Brockville-Thousand_Islands_Regional_Tackaberry_Airport","NL3"
 1318,"CNL4","small_airport","Port Elgin Airport",44.414349,-81.417017,650,"NA","CA","CA-ON","Saugeen Shores","no",,,"CNL4","CNL4",,"https://en.wikipedia.org/wiki/Port_Elgin_Airport","NL4"
 28191,"CNL5","seaplane_base","Chapleau Seaplane Base",47.849998474121094,-83.4000015258789,1443,"NA","CA","CA-ON",,"no",,,"CNL5","CNL5",,,
-28395,"CNL6","seaplane_base","Hurds Lake Seaplane Base",45.416698,-76.650002,608,"NA","CA","CA-ON","Renfrew","no",,,"CNL6","CNL6",,"https://en.wikipedia.org/wiki/Renfrew/Hurds_Lake_Water_Aerodrome",
+28395,"CNL6","seaplane_base","Hurds Lake Seaplane Base",45.404024,-76.648307,608,"NA","CA","CA-ON","Renfrew","no",,,"CNL6","CNL6",,"https://en.wikipedia.org/wiki/Renfrew/Hurds_Lake_Water_Aerodrome",
 301322,"CNL7","small_airport","Lumsden Air Park",45.408578,-80.077947,720,"NA","CA","CA-ON","Nobel","no",,,,,,"https://en.wikipedia.org/wiki/Nobel/Lumsden_Air_Park","CNL7"
 1319,"CNL8","small_airport","Wyevale (Boker Field) Airport",44.655253,-79.879746,705,"NA","CA","CA-ON","Tiny","no",,,"CNL8","CNL8",,"https://en.wikipedia.org/wiki/Wyevale_(Boker_Field)_Airport","Boker Farm Airfield"
 1320,"CNL9","small_airport","Nueltin Lake Airport",59.708099365234375,-100.12699890136719,971,"NA","CA","CA-MB","Nueltin Lake","no",,,"CNL9","CNL9",,"https://en.wikipedia.org/wiki/Nueltin_Lake_Airport","NL9"
@@ -20513,7 +20527,7 @@
 1450,"CPS2","small_airport","Elmhirst's Resort Airport",44.252085,-78.106699,650,"NA","CA","CA-ON","Keene","no",,,"CPS2","CPS2",,"https://en.wikipedia.org/wiki/Keene/Elmhirst's_Resort_Airport","PS2"
 1451,"CPS4","small_airport","Lucan Airport",43.1633,-81.412498,960,"NA","CA","CA-ON","Lucan","no",,,"CPS4","CPS4",,"https://en.wikipedia.org/wiki/Lucan_Airport","PS4"
 1452,"CPS5","small_airport","Miminiska Airport",51.604400634765625,-88.58219909667969,1000,"NA","CA","CA-ON","Miminiska","no",,,"CPS5","CPS5",,"https://en.wikipedia.org/wiki/Miminiska_Airport","PS5"
-1453,"CPS6","heliport","Cornwall (Community Hospital McConnell Site) Heliport",45.020301818847656,-74.7177963256836,230,"NA","CA","CA-ON","Cornwall","no",,,"CPS6","CPS6",,,"PS6"
+1453,"CPS6","heliport","Cornwall (Community Hospital McConnell Site) Heliport",45.030893,-74.717669,230,"NA","CA","CA-ON","Cornwall","no",,,"CPS6","CPS6",,,"PS6"
 28359,"CPS8","seaplane_base","Parry Sound/Huron Island Seaplane Base",45.179401,-80.106697,580,"NA","CA","CA-ON",,"no",,,"CPS8","CPS8",,"https://en.wikipedia.org/wiki/Parry_Sound/Huron_Island_Water_Aerodrome",
 28357,"CPS9","seaplane_base","Parry Sound/Frying Pan Island-Sans Souci Seaplane Base",45.173302,-80.137497,580,"NA","CA","CA-ON","Frying Pan Island","no",,"YSI","CPS9","CPS9",,"https://en.wikipedia.org/wiki/Parry_Sound/Frying_Pan_Island-Sans_Souci_Water_Aerodrome",
 1455,"CPT2","small_airport","Killarney Airport",45.977500915527344,-81.49469757080078,608,"NA","CA","CA-ON","Killarney","no",,,"CPT2","CPT2","http://www.killarney.com/Getting_here/Killarney_airport/index.html","https://en.wikipedia.org/wiki/Killarney_Airport","PT2"
@@ -24640,7 +24654,7 @@
 2536,"EIME","medium_airport","Casement Air Base",53.301700592,-6.451330184940001,319,"EU","IE","IE-D","Baldonnel","no",,,"EIME",,,"https://en.wikipedia.org/wiki/Casement_Aerodrome","RAF Baldonnel"
 43997,"EIMH","small_airport","Athboy Airfield",53.637779,-6.878611,230,"EU","IE","IE-MH","Athboy","no",,,"EIMH",,"https://www.ballyboyairfield.com/","https://en.wikipedia.org/wiki/Athboy_Aerodrome",
 29226,"EIMN","small_airport","Inishmaan Aerodrome",53.092999,-9.56806,15,"EU","IE","IE-G","Inis Meáin","yes","EIMN","IIA","EIMN",,,"https://en.wikipedia.org/wiki/Inishmaan_Aerodrome","Aran Islands"
-321626,"EIMS","seaplane_base","Mountshannon Seaplane Base",52.9305,-8.4245,103,"EU","IE","IE-CE","Mountshannon","no",,,"EIMS",,"http://www.harbourflights.com",,
+321626,"EIMS","closed","Mountshannon Seaplane Base",52.9305,-8.4245,103,"EU","IE","IE-CE","Mountshannon","no",,,,,"http://www.harbourflights.com",,"EIMS"
 29228,"EINC","small_airport","Newcastle Aerodrome",53.071098,-6.04528,1,"EU","IE","IE-WW","Newcastle","no",,,"EINC",,,"https://en.wikipedia.org/wiki/Newcastle_Aerodrome",
 2537,"EINN","large_airport","Shannon Airport",52.702,-8.92482,46,"EU","IE","IE-CE","Shannon","yes","EINN","SNN","EINN",,"http://www.shannonairport.com/","https://en.wikipedia.org/wiki/Shannon_Airport",
 29229,"EIRT","small_airport","Rathcoole Aerodrome",52.105598,-8.98333,281,"EU","IE","IE-CO","Rathcoole","no",,,"EIRT",,,"https://en.wikipedia.org/wiki/Rathcoole_Aerodrome",
@@ -38912,7 +38926,7 @@
 19290,"KAOV","small_airport","Ava Bill Martin Memorial Airport",36.971901,-92.6819,1311,"NA","US","US-MO","Ava","no",,,"KAOV","AOV",,"https://en.wikipedia.org/wiki/Ava_Bill_Martin_Memorial_Airport",
 19291,"KAPA","medium_airport","Centennial Airport",39.57009888,-104.848999,5885,"NA","US","US-CO","Denver","no","KAPA","APA","KAPA","APA",,"https://en.wikipedia.org/wiki/Centennial_Airport","Arapahoe County Airport"
 19292,"KAPC","small_airport","Napa County Airport",38.2132,-122.280998,35,"NA","US","US-CA","Napa","no","KAPC","APC","KAPC","APC","http://www.napacountyairport.org/","https://en.wikipedia.org/wiki/Napa_County_Airport",
-19293,"KAPF","medium_airport","Naples Municipal Airport",26.1525993347,-81.7752990723,8,"NA","US","US-FL","Naples","no","KAPF","APF","KAPF","APF",,"https://en.wikipedia.org/wiki/Naples_Municipal_Airport",
+19293,"KAPF","medium_airport","Naples Municipal Airport",26.152599,-81.775299,8,"NA","US","US-FL","Naples","yes","KAPF","APF","KAPF","APF",,"https://en.wikipedia.org/wiki/Naples_Municipal_Airport",
 3381,"KAPG","medium_airport","Phillips Army Air Field",39.466202,-76.1688,57,"NA","US","US-MD","Aberdeen","no","KAPG","APG","KAPG","APG",,"https://en.wikipedia.org/wiki/Phillips_Army_Airfield","Aberdeen Proving Grounds"
 19294,"KAPH","small_airport","Mary Walker LZ Airport",38.068631,-77.319318,220,"NA","US","US-VA","Bowling Green","no","KAPH","APH","KAPH","APH",,"https://en.wikipedia.org/wiki/A.P._Hill_Army_Airfield","A P Hill AAF, Fort A P Hill"
 3382,"KAPN","medium_airport","Alpena County Regional Airport",45.0780983,-83.56030273,690,"NA","US","US-MI","Alpena","yes","KAPN","APN","KAPN","APN",,"https://en.wikipedia.org/wiki/Alpena_County_Regional_Airport",
@@ -44807,7 +44821,7 @@
 21628,"LL94","small_airport","Mc Curdy Airport",42.4345016479,-88.99949646,755,"NA","US","US-IL","Roscoe","no",,,"LL94","LL94",,,
 21629,"LL95","heliport","Clarke Heliport",41.9863448836,-88.1004622579,805,"NA","US","US-IL","Roselle","no",,,"LL95","LL95",,,
 21630,"LL97","small_airport","Rockenbach Airport",42.33890151977539,-88.08480072021484,800,"NA","US","US-IL","Round Lake","no",,,"LL97","LL97",,,
-21631,"LL98","small_airport","John W Meils Restricted Landing Area",40.943805,-89.108526,705,"NA","US","US-IL","Toluca","no",,,"LL98","LL98",,,
+21631,"LL98","small_airport","Blue Bird Restricted Landing Area",40.943805,-89.108526,706,"NA","US","US-IL","Rutland","no",,,"6IL0","6IL0",,,"LL98, John W Meils RLA, Toluca"
 4411,"LLBG","large_airport","Ben Gurion International Airport",32.011398,34.8867,135,"AS","IL","IL-M","Tel Aviv","yes","LLBG","TLV","LLBG",,"http://www.iaa.gov.il/Rashat/en-US/Airports/BenGurion/","https://en.wikipedia.org/wiki/Ben_Gurion_International_Airport",
 316577,"LLBL","heliport","Rabin Medical Center (Beilinson)",32.0869444,34.865,114,"AS","IL","IL-M","Petah Tikva","no",,,"LLBL",,,,"belinson"
 316589,"LLBO","small_airport","Habonim Airfield",32.649854,34.933126,17,"AS","IL","IL-HA","Habonim","no","LLBO",,"LLBO",,,"https://he.wikipedia.org/wiki/%D7%9E%D7%A0%D7%97%D7%AA_%D7%94%D7%91%D7%95%D7%A0%D7%99%D7%9D",
@@ -50291,6 +50305,7 @@
 22848,"ND14","small_airport","Fordville Airport",48.23469924926758,-97.80180358886719,1154,"NA","US","US-ND","Fordville","no",,,"ND14","ND14",,,
 603075,"ND15","small_airport","Simon Field",47.134686,-101.475208,2258,"NA","US","US-ND","Hannover","no",,,"ND15","ND15",,,
 22849,"ND16","small_airport","Frei Private Airport",47.44169998168945,-102.24199676513672,2100,"NA","US","US-ND","Halliday","no",,,"ND16","ND16",,,
+613347,"ND17","small_airport","Faul Farms Airport",47.66476,-100.310583,1797,"NA","US","US-ND","Denhoff","no",,,"ND17","ND17",,,
 22850,"ND18","small_airport","Judy Strip",48.50640106201172,-101.21700286865234,1570,"NA","US","US-ND","Glenburn","no",,,"ND18","ND18",,,
 333470,"ND19","small_airport","Stokka Airport",47.433589,-98.417904,1450,"NA","US","US-ND","Sutton","no",,,"ND19","ND19",,,
 22851,"ND20","small_airport","Gensrich Airport",47.704200744628906,-97.35009765625,1021,"NA","US","US-ND","Hatton","no",,,"ND20","ND20",,,
@@ -51135,6 +51150,7 @@
 337166,"NR35","heliport","Central Carolina Hospital Heliport",35.468936,-79.186234,328,"NA","US","US-NC","Sanford","no",,,"NR35","NR35",,,
 335349,"NR37","small_airport","Suter Field",35.057099,-77.462266,35,"NA","US","US-NC","Trenton","no",,,"NR37","NR37",,,
 325832,"NR40","small_airport","Als Airport",35.820833,-77.378889,65,"NA","US","US-NC","Bethel","no",,,"NR40","NR40",,,
+613351,"NR41","heliport","Croatan Helibase",34.99345,-76.980306,25,"NA","US","US-NC","New Bern","no",,,"NR41","NR41",,,
 611770,"NR43","heliport","Belvidere/Chappell Hill Fire Dept Heliport",36.267112,-76.553468,28,"NA","US","US-NC","Belvidere","no",,,"NR43","NR43",,,
 518209,"NR44","heliport","Carteret Hospital Heliport",34.725858,-76.753142,24,"NA","US","US-NC","Morehead City","no",,,"NR44","NR44",,,
 610160,"NR49","heliport","Otto Fire and Rescue Heliport",35.059669,-83.388469,2096,"NA","US","US-NC","Otto","no",,,"NR49","NR49",,,
@@ -52355,6 +52371,7 @@
 601659,"OL60","small_airport","STOL in Airport",36.136379,-95.676318,628,"NA","US","US-OK","Catoosa","no",,,"OL60","OL60",,,
 601599,"OL68","small_airport","B&S Ranch Airport",35.866281,-96.366958,930,"NA","US","US-OK","Bristow","no",,,"OL68","OL68",,,
 611548,"OL73","small_airport","AK Ranch Airport",35.80601,-97.356592,1193,"NA","US","US-OK","Guthrie","no",,,"OL73","OL73",,,
+613353,"OL97","heliport","Bokoshe Fire Dept Heliport",35.185878,-94.786138,515,"NA","US","US-OK","Bokoshe","no",,,"OL97","OL97",,,
 325515,"OL99","small_airport","Lookout Airport",59.703487,-151.496787,1310,"NA","US","US-AK","Homer","no",,,"OL99","OL99",,,
 5222,"OLBA","large_airport","Beirut Rafic Hariri International Airport",33.819833,35.487443,87,"AS","LB","LB-JL","Beirut","yes","OLBA","BEY","OLBA",,"http://www.beirutairport.gov.lb/","https://en.wikipedia.org/wiki/Beirut_Rafic_Hariri_International_Airport","Chaldea, Beirut Air Base, مطار بيروت رفيق الحريري الدولي"
 13527,"OLH","small_airport","Old Harbor Airport",57.218102,-153.270004,55,"NA","US","US-AK","Old Harbor","yes",,"OLH",,"6R7",,"https://en.wikipedia.org/wiki/Old_Harbor_Airport",
@@ -54462,6 +54479,7 @@
 610725,"PL-0292","small_airport","Kiełpin Airfield",52.62053,15.20084,,"EU","PL","PL-LB",,"no","EPFG",,,,,,
 610749,"PL-0293","small_airport","Lelów Airstrip",50.70846,19.63953,,"EU","PL","PL-SL",,"no",,,,,,,
 611634,"PL-0294","heliport","DOM WESELNY MONIKA Heliport",50.368855,20.341943,,"EU","PL","PL-SK","Chmielów","no","EPMN",,,,,,
+613328,"PL-0295","small_airport","Pojezierce Airstrip",53.92683,20.02885,,"EU","PL","PL-PM",,"no",,,,,,,
 5493,"PLCH","large_airport","Cassidy International Airport",1.986278,-157.350011,5,"OC","KI","KI-L","Kiritimati","yes","PLCH","CXI","PLCH",,,"https://en.wikipedia.org/wiki/Cassidy_International_Airport","Christmas Island, Banana"
 32466,"PLFA","small_airport","Tabuaeran Island Airport",3.89944,-159.389008,,"OC","KI","KI-L","Tabuaeran Island","no","PLFA","TNV","PLFA",,,"https://de.wikipedia.org/wiki/Flugplatz_Tabuaeran","Fanning Island"
 6493,"PLPA","small_airport","Palmyra (Cooper) Airport",5.888748,-162.077866,5,"OC","UM","UM-95","Palmyra Island Atoll","no","PLPA",,"PLPA","P16",,"https://en.wikipedia.org/wiki/Palmyra_(Cooper)_Airport",
@@ -57041,7 +57059,7 @@
 611699,"RU-10199","heliport","Moscow-City Helipad",55.745903,37.539211,410,"EU","RU","RU-MOW","Moscow","no",,,,,,,"moscow city"
 528461,"RU-1020","heliport","Roman Trebs field",68.624032,57.891887,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
 611700,"RU-10200","heliport","Angliyskaya naberezhnaya Helipad",59.936073,30.298478,17,"EU","RU","RU-SPE","St. Petersburg","no",,,,,,,
-611701,"RU-10201","heliport","Aleksandrovskaya Bolnitsa Helipad",59.92835,30.487242,40,"AS","RU","RU-SPE","St. Petersburg","no",,,,"LI02",,,
+611701,"RU-10201","heliport","Aleksandrovskaya Bolnitsa Helipad",59.92835,30.487242,40,"EU","RU","RU-SPE","St. Petersburg","no",,,,"LI02",,,
 613321,"RU-10202","heliport","Pioner Heliport",53.461821,126.48886,1118,"AS","RU","RU-AMU","Pioner","no",,,,"HD6H",,,"ХД6Х, Пионер"
 613324,"RU-10203","heliport","Sutara HLS",48.831005,131.233133,934,"AS","RU","RU-YEV","Sutara","no",,,,"HE0H",,,"ХЕ0Х, Сутара"
 528462,"RU-1021","heliport","Roman Trebs field",68.609969,57.715387,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
@@ -62975,7 +62993,7 @@
 309,"SNFU","small_airport","Frutal Airport",-20.0028,-48.958401,1808,"SA","BR","BR-MG","Frutal","no",,,"SNFU","SNFU",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Frutal",
 45605,"SNFW","small_airport","Benjamin de Moura Leal Airport",-8.391481,-42.247088,833,"SA","BR","BR-PI","São João do Piauí","no",,,"SD9C","PI0065",,,"SNFW"
 310,"SNFX","small_airport","São Félix do Xingu Airport",-6.6413,-51.9523,656,"SA","BR","BR-PA","São Félix do Xingu","no","SNFX","SXX","SNFX","PA0013",,"https://en.wikipedia.org/wiki/S%C3%A3o_F%C3%A9lix_do_Xingu_Airport",
-311,"SNFZ","small_airport","Fazenda Villa Terezinha Airport",-17.405837,-43.939852,2765,"SA","BR","BR-MG","Bocaíuva","no",,,"SNFZ","MG0145",,,
+311,"SNFZ","small_airport","Fazenda Villa Terezinha Airport",-17.405837,-43.939852,2765,"SA","BR","BR-MG","Bocaíuva","no","SNFZ",,"SNFZ","MG0145",,,
 563062,"SNG2","small_airport","Fazenda Nossa Senhora do Carmo II",-14.022742,-59.571329,1867,"SA","BR","BR-MT","Comodoro","no",,,"SNG2","MT1032",,,
 563063,"SNG3","small_airport","Estância Bahia Airport",-13.878284,-52.61457,1378,"SA","BR","BR-MT","Água Boa","no",,,"SNG3","MT1077",,,
 563104,"SNG4","small_airport","Fazenda Iguaçu Airport",-7.33462,-56.620045,938,"SA","BR","BR-PA","Itaituba","no",,,"SNG4","PA0421",,,
@@ -71893,6 +71911,8 @@
 613305,"US-13085","heliport","Mount Rushmore Heliport",43.877868,-103.450051,5106,"NA","US","US-SD","Keystone","no",,,,"SD26",,,
 613313,"US-13086","small_airport","Rolling Block Ranch Airport",34.54652,-83.657153,1330,"NA","US","US-GA","Cleveland","no",,,"52GA","52GA",,,
 613319,"US-13087","small_airport","Larson Restricted Landing Area",41.293928,-90.423955,749,"NA","US","US-IL","Lynn Center","no",,,"IL31","IL31",,,
+613333,"US-13088","small_airport","Serenity Field",30.389029,-98.57296,1701,"NA","US","US-TX","Johnson City","no",,,"39TS","39TS",,,
+613349,"US-13089","small_airport","Flying D & D Airport",40.8815,-80.579292,1240,"NA","US","US-OH","East Palestine","no",,,"56OH","56OH",,,
 334445,"US-1309","small_airport","Salome Emergency Airfield",33.58057,-113.58721,,"NA","US","US-AZ","Salome","no",,,,,,,
 334446,"US-1310","small_airport","75E Airport",33.63726,-113.34238,,"NA","US","US-AZ","Salome","no",,,,,,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
@@ -77369,7 +77389,7 @@
 353826,"US-6778","heliport","Lakeside Hospital Heliport",41.238665,-96.181574,1312,"NA","US","US-NE","Omaha","no",,,"22NE","22NE",,,
 353827,"US-6779","small_airport","Jungmanns Landing",41.568454,-93.980806,914,"NA","US","US-IA","Adel","no",,,"2IA7","2IA7",,,
 353852,"US-6780","heliport","Sanford Bemidji Medical Center Heliport",47.502953,-94.900691,1383,"NA","US","US-MN","Bemidji","no",,,"54MN","54MN",,,
-353860,"US-6781","small_airport","Hoerr Restricted Landing Area",40.790583,-89.665717,676,"NA","US","US-IL","Peoria","no",,,"6IL0","6IL0",,,
+353860,"US-6781","closed","Hoerr Restricted Landing Area",40.790583,-89.665717,676,"NA","US","US-IL","Peoria","no",,,,,,,"6IL0"
 353863,"US-6782","small_airport","Kingfield Airport",40.927343,-90.26511,750,"NA","US","US-IL","Knoxville","no",,,"6IL6","6IL6",,,
 353868,"US-6783","small_airport","Whitaker's Landing",33.693268,-95.308711,545,"NA","US","US-TX","Paris","no",,,"72XS","72XS",,,
 353870,"US-6784","seaplane_base","Spring Bay Seaplane Base",40.835603,-89.529085,440,"NA","US","US-IL","Spring Bay","no",,,,"I24",,,"7IL2"
