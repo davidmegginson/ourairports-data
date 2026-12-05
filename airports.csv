@@ -17888,7 +17888,7 @@
 46522,"CA-1150","closed","Victoria (BC Hydro) Heliport",48.490004,-123.390292,40,"NA","CA","CA-BC","Victoria","no",,,,,,,"CBC5"
 46614,"CA-1151","closed","Grand Valley (Madill Field)",43.861886,-80.266671,1530,"NA","CA","CA-ON","East Garafraxa","no",,,,,,,"CGV4"
 298663,"CA-1152","closed","Mont-Tremblant / Lac Ouimet Water Aerodrome",46.162354,-74.585495,761,"NA","CA","CA-QC",,"no",,,,,,"https://en.wikipedia.org/wiki/Mont-Tremblant/Lac_Ouimet_Water_Aerodrome","ST9, CST9"
-299183,"CA-1153","closed","Caroline Airfield",52.1043173886,-114.775350094,3540,"NA","CA","CA-AB",,"no",,,,,,,"CCN3, CCN3"
+299183,"CA-1153","closed","Caroline Airfield",52.104317,-114.77535,3540,"NA","CA","CA-AB",,"no",,,,,,,"CCN3"
 301274,"CA-1154","closed","Tasu Water Aerodrome",52.7630555556,-132.04,0,"NA","CA","CA-BC","Tasu","no",,,,,,"https://en.wikipedia.org/wiki/Tasu_Water_Aerodrome","YTU, YTU, AP4"
 313805,"CA-1155","closed","Canton Aerodrome",44.002807,-78.361816,520,"NA","CA","CA-ON","Port Hope","no",,,,,,"https://en.wikipedia.org/wiki/Canton_Aerodrome","CTN7"
 316106,"CA-1156","closed","Brabant Lodge Water Aerodrome",61.059,-116.6005,514,"NA","CA","CA-NT","Fort Providence","no",,,,,,"https://en.wikipedia.org/wiki/Hay_River/Brabant_Lodge_Water_Aerodrome","EA8, CEA8, CEA8"
@@ -44161,12 +44161,12 @@
 4117,"LFIG","small_airport","Cassagnes-Bégonhès Airfield",44.177799,2.515,2024,"EU","FR","FR-OCC","Cassagnes-Bégonhès","no",,,"LFIG",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Cassagnes-B%C3%A9gonh%C3%A8s",
 28897,"LFIH","small_airport","Chalais Airfield",45.268101,0.016944,285,"EU","FR","FR-NAQ",,"no",,,"LFIH",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Chalais",
 28898,"LFIK","small_airport","Aérodrome de Ribérac-Tourette",45.238667,0.264798,351,"EU","FR","FR-NAQ","Ribérac","no",,,"LFIK",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Rib%C3%A9rac-Tourette",
-28899,"LFIL","small_airport","Rion Des Landes Airfield",43.915798,-0.949167,256,"EU","FR","FR-NAQ",,"no",,,"LFIL",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Rion-des-Landes",
+28899,"LFIL","small_airport","Rion des Landes Airfield",43.912202,-0.96792,256,"EU","FR","FR-NAQ","Rion-des-Landes, Landes","no",,,"LFIL",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Rion-des-Landes",
 28900,"LFIM","small_airport","Saint Gaudens Montréjeau Airfield",43.107425,0.619132,1325,"EU","FR","FR-OCC","Clarac, Hautes-Pyrénées","no",,,"LFIM",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Saint-Gaudens_-_Montr%C3%A9jeau",
 28901,"LFIP","small_airport","Altiport de Peyresourde Balestas",42.796723,0.436503,5190,"EU","FR","FR-OCC",,"no",,,"LFIP",,,"https://fr.wikipedia.org/wiki/Altiport_de_Peyresourde-Balestas",
 28902,"LFIR","small_airport","Revel Montgey Airfield",43.4814,1.98,643,"EU","FR","FR-OCC",,"no",,,"LFIR",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Revel_-_Montgey",
 315430,"LFIS","small_airport","Saint-Inglevert Aerodrome",50.882608,1.735757,443,"EU","FR","FR-HDF","Saint-Inglevert","no",,,"LFIS",,"https://www.aeroclub-boulonnais.fr/","https://en.wikipedia.org/wiki/Saint-Inglevert_Airfield","Boulonnais Aeroclub, Les Deux Caps"
-28903,"LFIT","small_airport","Aérodrome de Toulouse Bourg-Saint-Bernard",43.612202,1.72528,525,"EU","FR","FR-OCC",,"no",,,"LFIT",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Toulouse_-_Bourg-Saint-Bernard",
+28903,"LFIT","small_airport","Toulouse - Bourg-Saint-Bernard Aerodrome",43.612202,1.72528,525,"EU","FR","FR-OCC","Bourg-Saint-Bernard, Haute-Garonne","no",,,"LFIT",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Toulouse_-_Bourg-Saint-Bernard",
 28904,"LFIV","small_airport","Aérodrome de Vendays-Montalivet",45.3806,-1.11583,16,"EU","FR","FR-NAQ",,"no",,,"LFIV",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Vendays-Montalivet",
 28905,"LFIX","small_airport","Itxassou Airfield",43.337502,-1.42222,607,"EU","FR","FR-NAQ",,"no",,,"LFIX",,,,
 28906,"LFIY","small_airport","St Jean d'Angély Airfield",45.964993,-0.523374,246,"EU","FR","FR-NAQ",,"no",,,"LFIY",,,"https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Saint-Jean-d%27Ang%C3%A9ly_-_Saint-Denis-du-Pin",
@@ -57101,6 +57101,7 @@
 611701,"RU-10201","heliport","Aleksandrovskaya Bolnitsa Helipad",59.92835,30.487242,40,"EU","RU","RU-SPE","St. Petersburg","no",,,,"LI02",,,
 613321,"RU-10202","heliport","Pioner Heliport",53.461821,126.48886,1118,"AS","RU","RU-AMU","Pioner","no",,,,"HD6H",,,"ХД6Х, Пионер"
 613324,"RU-10203","heliport","Sutara HLS",48.831005,131.233133,934,"AS","RU","RU-YEV","Sutara","no",,,,"HE0H",,,"ХЕ0Х, Сутара"
+613414,"RU-10204","small_airport","Terekhovo Private Airfield",55.73385,36.54008,,"EU","RU","RU-MOS",,"no",,,,,,,
 528462,"RU-1021","heliport","Roman Trebs field",68.609969,57.715387,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
 528463,"RU-1022","heliport","Roman Trebs field",68.655715,57.699562,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
 528464,"RU-1023","heliport","Roman Trebs field",68.573372,57.632571,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
