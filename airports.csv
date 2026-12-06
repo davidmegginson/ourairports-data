@@ -16503,6 +16503,7 @@
 611798,"BR-3315","small_airport","Fazenda Três Muchachas Airport",-19.64341,-54.031793,1831,"SA","BR","BR-MS","Bandeirantes","no",,,"SWMU","MS0386",,,
 611802,"BR-3316","small_airport","Chácara São Matheus Airport",-23.485153,-52.570233,1447,"SA","BR","BR-PR","Japurá","no",,,"SWMT","PR0097",,,
 611991,"BR-3317","heliport","Fazenda da Máquina Heliport",-19.440018,-44.313811,2493,"SA","BR","BR-MG","Sete Lagoas","no",,,"SWMD","MG0283",,,
+613431,"BR-3318","heliport","Ponte Nova Heliport",-15.82786,-47.826313,3294,"SA","BR","BR-DF","Brasília","no",,,"SN61","DF0061",,,
 30637,"BR-ALT","small_airport","Alenquer Municipal Airport",-1.917,-54.7231,55,"SA","BR","BR-PA","Alenquer","no",,"ALT","SDWQ","PA0027",,"https://en.wikipedia.org/wiki/Alenquer_Airport",
 46168,"BS-0001","closed","Fowl Cay Airstrip",24.2707432941,-76.5409862995,,"NA","BS","BS-EX","Fowl Cay","no",,,,,,,
 46379,"BS-0002","closed","Port Nelson Airstrip",23.651411,-74.845051,,"NA","BS","BS-RC","Port Nelson","no",,,,,,,
@@ -18079,6 +18080,10 @@
 613408,"CA-1342","small_airport","Oak Lake Airport",44.603226,-77.895684,,"NA","CA","CA-ON","Oak Lake","no",,,,,,,
 613409,"CA-1343","heliport","Apsley (North Kawartha Emergency Services) Heliport",44.754501,-78.091239,,"NA","CA","CA-ON","Apsley","no",,,,,,,
 613410,"CA-1344","small_airport","Harcourt / G.W. Martin Lumber Airport",45.192502,-78.140473,,"NA","CA","CA-ON","Harcourt","no",,,,,,,
+613424,"CA-1345","closed","Laggan (West) Aerodrome",45.39793,-74.731611,,"NA","CA","CA-ON","Alexandria","no",,,,,,,
+613425,"CA-1346","closed","Laggan (East) Aerodrome",45.399228,-74.726471,,"NA","CA","CA-ON","Alexandria","no",,,,,,,
+613426,"CA-1347","small_airport","Saint-Benoît Aerodrome",45.543434,-74.052701,,"NA","CA","CA-QC","Saint-Benoît","no",,,,,,,
+613428,"CA-1348","closed","Vankleek Hill (East) Aerodrome",45.492299,-74.639955,,"NA","CA","CA-ON","Vankleek Hill","no",,,,,,,
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -62667,6 +62672,7 @@
 606087,"SN1P","small_airport","Fazenda Santa Umbelina II Airstrip",-22.96152,-53.849536,970,"SA","BR","BR-MS","Naviraí","no",,,"SN1P","MS0578",,,
 606070,"SN1R","small_airport","Fazenda São Roque Airport",-12.759196,-58.224204,1316,"SA","BR","BR-MT","Brasnorte","no",,,"SN1R","MT1161",,,
 606069,"SN1S","small_airport","Fazenda Simoneti Airstrip",-18.580319,-45.157111,2056,"SA","BR","BR-MG","Três Marias","no",,,"SN1S","MG0662",,,
+613429,"SN1T","heliport","Açaí Tapajós Heliport",-1.967839,-48.937069,11,"SA","BR","BR-PA","Igarapé-Miri","no",,,"SN1T","PA0466",,,
 24598,"SN20","small_airport","Brady-Pippin Airport",37.71950149536133,-97.04889678955078,1300,"NA","US","US-KS","Augusta","no",,,"SN20","SN20",,,
 24599,"SN21","small_airport","Flory Private Airport",38.822691,-95.288372,1100,"NA","US","US-KS","Baldwin City","no",,,"SN21","SN21",,,
 24600,"SN22","small_airport","Hoelting Airport",39.112202,-94.9561,960,"NA","US","US-KS","Basehor","no",,,,"SN22",,,
@@ -62773,7 +62779,7 @@
 606516,"SN5R","small_airport","Fazenda Rincão Airstrip",-21.994232,-54.316331,1001,"SA","BR","BR-MS","Dourados","no",,,"SN5R","MS0803",,,
 555632,"SN5Z","small_airport","Fazenda Branca Airport",-14.575339,-58.703116,2523,"SA","BR","BR-MT","Tangará da Serra","no",,,"SN5Z","MT0907",,,
 24637,"SN60","heliport","Lcf Heliport",39.25,-94.90019989013672,760,"NA","US","US-KS","Lansing","no",,,"SN60","SN60",,,
-24638,"SN61","small_airport","Yoder Airpark",37.659698486328125,-97.62950134277344,1475,"NA","US","US-KS","Goddard","no",,,"SN61","SN61",,,
+24638,"SN61","small_airport","Yoder Airpark",37.657346,-97.629906,1475,"NA","US","US-KS","Goddard","no",,,,"SN61",,,
 24639,"SN62","small_airport","Roberts Field",37.874632,-97.513711,1384,"NA","US","US-KS","Bentley","no",,,,"SN62",,,
 24640,"SN63","closed","Gail Ballard Airport",37.608758,-99.115518,2165,"NA","US","US-KS","Haviland","no",,,,,,,"SN63"
 24641,"SN64","small_airport","Eck Field",37.696438,-97.543951,1330,"NA","US","US-KS","Goddard","no",,,,"SN64",,,"KS64"
@@ -63011,6 +63017,7 @@
 45620,"SNEV","heliport","Posthaus Heliport",-26.880945,-49.138813,105,"SA","BR","BR-SC","Blumenau","no",,,"SJUP","SC0073",,,"SNEV"
 304,"SNEW","small_airport","Fazenda Congonhas Airport",-19.66263,-50.950213,1411,"SA","BR","BR-MG","Carneirinho","no",,,"SNEW","MG0142",,,
 44566,"SNEZ","small_airport","Fazenda Palmeira do Capim Airport",-15.960277,-50.714757,1220,"SA","BR","BR-GO","Novo Brasil","no",,,"SNEZ","GO0094",,,
+613433,"SNF1","small_airport","HGJ Agrokim Airport",-11.426738,-43.346455,1378,"SA","BR","BR-BA","Barra","no",,,"SNF1","BA0543",,,
 553266,"SNF2","small_airport","Engenheiro Francisco Alves Airport",-4.296225,-44.279955,131,"SA","BR","BR-MA","Coroatá","no",,,"SNF2","MA0193",,,
 547644,"SNF3","small_airport","Fazenda FS1 Airstrip",-8.746322,-47.597106,951,"SA","BR","BR-TO","Itacajá","no",,,"SNF3","TO0145",,,
 607931,"SNF6","small_airport","Fazenda Koluene Airport",-13.699306,-53.218031,1191,"SA","BR","BR-MT","Gaúcha do Norte","no",,,"SNF6","MT1043",,,
@@ -65422,7 +65429,7 @@
 520539,"SY-0030","heliport","al-Hasakah",36.590992,40.587208,,"AS","SY","SY-HA",,"no",,,,,,,
 540777,"SY-0031","small_airport","Tell Beydar",36.744043,40.570879,,"AS","SY","SY-U-A",,"no",,,,,,,
 540779,"SY-0032","small_airport","Jabal Ghoul",36.707995,40.510626,,"AS","SY","SY-U-A",,"no",,,,,,,
-565972,"SY-0033","heliport","Istamo Heliport",35.470253,35.91913,,"AS","SY","SY-LA","Istamo","no",,,,,,,
+565972,"SY-0033","heliport","Istamo Heliport",35.470253,35.91913,212,"AS","SY","SY-LA","Istamo","no",,,,,,,
 571086,"SY-0034","small_airport","T3",34.528179,38.733823,,"AS","SY","SY-U-A",,"no",,,,,,,
 6341,"SY-0035","closed","Al Tabqah Airbase",35.7547,38.566799,1050,"AS","SY","SY-RA","Al Tabqah","no",,,,,,,"Tabqa, OS59"
 6355,"SY-0036","closed","Al Al Airport",32.7867,35.717,1214,"AS","SY","SY-QU",,"no",,,,,,,"Pik, OS73, OS73"
