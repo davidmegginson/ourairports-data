@@ -17232,7 +17232,7 @@
 298661,"CA-0490","closed","Aérodrome Saint-Louis",46.7707326713,-71.2854766846,,"NA","CA","CA-QC","Sainte-Foy","no",,,,,,"https://en.wikipedia.org/wiki/A%C3%A9rodrome_Saint-Louis","Aérodrome du Bois Gomin, Canadian Transcontinental Airways Airport"
 298662,"CA-0491","closed","Montréal / Boucherville Water Aerodrome",45.627778,-73.454722,,"NA","CA","CA-QC",,"no",,,,,,"https://en.wikipedia.org/wiki/Montr%C3%A9al/Boucherville_Water_Aerodrome","CTA7, CTA7"
 298814,"CA-0492","small_airport","Douro Airfield",44.383824,-78.157468,,"NA","CA","CA-ON","Douro","no",,,,,,,
-298855,"CA-0493","small_airport","Foxden Farms",43.9686657666,-79.40330028530002,,"NA","CA","CA-ON",,"no",,,,,,,
+298855,"CA-0493","closed","Foxden Farms",43.968666,-79.4033,,"NA","CA","CA-ON",,"no",,,,,,,
 298921,"CA-0494","closed","L'escapade",48.428574,-74.518375,1350,"NA","CA","CA-QC",,"no",,,,,"https://web.archive.org/web/20120428165455/http://www.pourvoirieescapade.com/freepage.php?page=2",,
 299001,"CA-0495","small_airport","Selby - Howard's Airstrip",44.3151588418,-76.9580966234,,"NA","CA","CA-ON",,"no",,,,,,,
 299178,"CA-0496","closed","Quasar Airfield",54.883618,-120.648594,3691,"NA","CA","CA-BC","Peace River","no",,,,,,,"CNRL Strip"
@@ -18084,6 +18084,14 @@
 613425,"CA-1346","closed","Laggan (East) Aerodrome",45.399228,-74.726471,,"NA","CA","CA-ON","Alexandria","no",,,,,,,
 613426,"CA-1347","small_airport","Saint-Benoît Aerodrome",45.543434,-74.052701,,"NA","CA","CA-QC","Saint-Benoît","no",,,,,,,
 613428,"CA-1348","closed","Vankleek Hill (East) Aerodrome",45.492299,-74.639955,,"NA","CA","CA-ON","Vankleek Hill","no",,,,,,,
+613441,"CA-1349","seaplane_base","Clarke Lake Water Aerodrome",45.535269,-78.268066,,"NA","CA","CA-ON","Whitney","no",,,,,,,
+613442,"CA-1350","heliport","Clarke Lake Helipad",45.535213,-78.267669,,"NA","CA","CA-ON","Whitney","no",,,,,,,
+613443,"CA-1351","seaplane_base","Smoke Lake Water Aerodrome",45.5413,-78.695208,1373,"NA","CA","CA-ON","Algonquin Park","no",,,,"NW7",,,
+613444,"CA-1352","heliport","Smoke Lake Heliport",45.541675,-78.695176,,"NA","CA","CA-ON","Algonquin Park","no",,,,,,,
+613445,"CA-1353","closed","Niagara Falls Airport",43.034031,-79.125989,,"NA","CA","CA-ON","Niagara Falls","no",,,,,,,
+613446,"CA-1354","closed","Niagara Falls Airport",43.034031,-79.125989,,"NA","CA","CA-ON","Niagara Falls","no",,,,,,,
+613447,"CA-1355","seaplane_base","Esnagami Lake Water Aerodrome,",50.2943,-86.8932,,"NA","CA","CA-ON",,"no",,,,"NX5",,,
+613459,"CA-1367","seaplane_base","Esnagami Lake Water Aerodrome",50.2943,-86.8935,966,"NA","CA","CA-ON",,"no",,,,"NX5",,,
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -20268,7 +20276,7 @@
 28216,"CNV5","seaplane_base","Elk Lake Seaplane Base",47.727908,-80.321549,925,"NA","CA","CA-ON",,"no",,,"CNV5","CNV5",,"https://en.wikipedia.org/wiki/Elk_Lake_Water_Aerodrome","NV5"
 28347,"CNV6","seaplane_base","Orillia/Lake St John Seaplane Base",44.681743,-79.307761,718,"NA","CA","CA-ON","Orillia","no",,,"CNV6","CNV6",,"https://en.wikipedia.org/wiki/Orillia/Lake_St_John_(Orillia_Rama_Regional)_Water_Aerodrome",
 28409,"CNV7","seaplane_base","Sault Ste. Marie/Partridge Point Seaplane Base",46.520802,-84.240799,580,"NA","CA","CA-ON","Sault Ste. Marie","no",,,"CNV7","CNV7",,"https://en.wikipedia.org/wiki/Sault_Ste._Marie/Partridge_Point_Water_Aerodrome","NV7"
-1353,"CNV8","small_airport","Edenvale Aerodrome",44.441101,-79.962799,718,"NA","CA","CA-ON","Edenvale","no",,,"CNV8","CNV8","http://www.edenflight.com/","https://en.wikipedia.org/wiki/Edenvale_Airport","NV8"
+1353,"CNV8","small_airport","Edenvale Aerodrome",44.441101,-79.962799,718,"NA","CA","CA-ON","Edenvale","no",,,"CNV8","CNV8","http://www.edenflight.com/","https://en.wikipedia.org/wiki/Edenvale_Airport",
 306924,"CNV9","small_airport","Québec / Neuville Airport",46.7214759694,-71.5854978561,314,"NA","CA","CA-QC","Neuville, QC","no",,,"CNV9","CNV9","http://www.aeroportdeneuville.ca/","https://en.wikipedia.org/wiki/Neuville_Airport","Neuville, Québec"
 1355,"CNW3","small_airport","Bancroft Community Airport",45.072652,-77.880678,1085,"NA","CA","CA-ON","Bancroft","no",,,"CNW3","CNW3",,"https://en.wikipedia.org/wiki/Bancroft_Airport","NW3, Jack Brown"
 1356,"CNW4","heliport","Mindemoya (Hospital) Heliport",45.73889923095703,-82.16670227050781,675,"NA","CA","CA-ON","Mindemoya","no",,,"CNW4","CNW4",,,"NW4"
@@ -24845,7 +24853,7 @@
 526545,"ENGA","heliport","Gullfaks A",61.17556,2.1875,,"EU","NO","NO-XX","Norwegian Sea","no",,,"ENGA",,,,
 526546,"ENGC","heliport","Gullfaks C Helipad",61.214063,2.270984,,"EU","NO","NO-XX",,"no",,,"ENGC",,,,
 29927,"ENGK","small_airport","Arendal Airfield, Gullknapp",58.516701,8.7,390,"EU","NO","NO-42",,"no",,,"ENGK",,"https://www.gullknapp.no/","https://en.wikipedia.org/wiki/Arendal_Airport,_Gullknapp",
-2578,"ENGM","large_airport","Oslo-Gardermoen International Airport",60.193901,11.1004,681,"EU","NO","NO-32","Oslo (Gardermoen)","yes","ENGM","OSL","ENGM",,"https://avinor.no/en/airport/oslo-airport","https://en.wikipedia.org/wiki/Oslo_Airport,_Gardermoen",
+2578,"ENGM","large_airport","Oslo Airport",60.193901,11.1004,681,"EU","NO","NO-32","Oslo (Gardermoen)","yes","ENGM","OSL","ENGM",,"https://avinor.no/en/airport/oslo-airport","https://en.wikipedia.org/wiki/Oslo_Airport,_Gardermoen",
 29872,"ENGN","small_airport","Folldal Grimsmoe Airfield",62.1175,10.1108,2260,"EU","NO","NO-34","Folldal","no",,,"ENGN",,,,
 44873,"ENGS","small_airport","Snåsa Airfield Grønøra",64.183586,12.171478,89,"EU","NO","NO-50","Snåsa","no",,,"ENGS",,,"https://no.wikipedia.org/wiki/Gr%C3%B8n%C3%B8ra_flyplass,_Sn%C3%A5sa",
 29260,"ENHA","small_airport","Hamar Lufthavn, Stavsberg",60.8181,11.068,729,"EU","NO","NO-34","Hamar","no","ENHA","HMR","ENHA",,"https://hamarlufthavn.no/","https://en.wikipedia.org/wiki/Hamar_Airport%2C_Stafsberg",
@@ -57630,12 +57638,12 @@
 5868,"SBBG","medium_airport","Comandante Gustavo Kraemer Airport",-31.390499,-54.112202,600,"SA","BR","BR-RS","Bagé","no","SBBG","BGX","SBBG","RS0010","https://www4.infraero.gov.br/aeroportos/aeroporto-internacional-de-bage-comandante-gustavo-kraemer/","https://en.wikipedia.org/wiki/Comandante_Gustavo_Kraemer_Airport",
 5869,"SBBH","medium_airport","Pampulha - Carlos Drummond de Andrade Airport",-19.85074,-43.950316,2589,"SA","BR","BR-MG","Belo Horizonte","no","SBBH","PLU","SBBH","MG0003","http://www.infraero.gov.br/usa/aero_prev_home.php?ai=204","https://en.wikipedia.org/wiki/Pampulha_Domestic_Airport","BHZ"
 5870,"SBBI","medium_airport","Bacacheri Airport",-25.4051,-49.231998,3057,"SA","BR","BR-PR","Curitiba","no","SBBI","BFH","SBBI","PR0006",,"https://en.wikipedia.org/wiki/Bacacheri_Airport",
-46245,"SBBP","small_airport","Estadual Arthur Siqueira Airport",-22.978822,-46.537131,2887,"SA","BR","BR-SP","Bragança Paulista","no","SBBP","BJP","SBBP","SP0036","http://www.daesp.sp.gov.br/aeroportos/bragpaulista.htm","https://en.wikipedia.org/wiki/Bragan%C3%A7a_Paulista_Airport","SDBP"
+46245,"SBBP","small_airport","Arthur Siqueira State Airport",-22.978822,-46.537131,2887,"SA","BR","BR-SP","Bragança Paulista","no","SBBP","BJP","SBBP","SP0036","http://www.daesp.sp.gov.br/aeroportos/bragpaulista.htm","https://en.wikipedia.org/wiki/Bragan%C3%A7a_Paulista_Airport","SDBP"
 5871,"SBBQ","medium_airport","Major Brigadeiro Doorgal Borges Airport",-21.2672,-43.76101,3657,"SA","BR","BR-MG","Barbacena","no",,,"SBBQ","MG9002",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Barbacena","QAK"
 5872,"SBBR","large_airport","Presidente Juscelino Kubitschek International Airport",-15.869167,-47.920834,3497,"SA","BR","BR-DF","Brasília","yes","SBBR","BSB","SBBR","DF0001","http://www.infraero.gov.br/usa/aero_prev_home.php?ai=146","https://en.wikipedia.org/wiki/Bras%C3%ADlia_International_Airport",
 5873,"SBBT","medium_airport","Chafei Amsei Airport",-20.584631,-48.594125,1903,"SA","BR","BR-SP","Barretos","no",,"BAT","SNBA","SP0013","https://aeroportospaulistas.com.br/barretos/","https://en.wikipedia.org/wiki/Barretos_Airport","SBBT"
 5874,"SBBU","small_airport","Bauru Airport",-22.344999,-49.053799,2025,"SA","BR","BR-SP","Bauru","no","SBBU",,"SBBU","SP0017",,"https://en.wikipedia.org/wiki/Bauru_Airport","BAU"
-5875,"SBBV","large_airport","Atlas Brasil Cantanhede International Airport",2.84615,-60.690648,276,"SA","BR","BR-RR","Boa Vista","yes","SBBV","BVB","SBBV","RR0001","https://www.boavista-airport.com.br/","https://en.wikipedia.org/wiki/Boa_Vista_International_Airport","Boa Vista International Airport"
+5875,"SBBV","medium_airport","Atlas Brasil Cantanhede International Airport",2.84615,-60.690648,276,"SA","BR","BR-RR","Boa Vista","yes","SBBV","BVB","SBBV","RR0001","https://www.boavista-airport.com.br/","https://en.wikipedia.org/wiki/Boa_Vista_International_Airport","Boa Vista International Airport"
 5876,"SBBW","medium_airport","Barra do Garças Airport",-15.861417,-52.389008,1147,"SA","BR","BR-MT","Barra do Garças","no","SBBW","BPG","SBBW","MT0008",,"https://en.wikipedia.org/wiki/Barra_do_Gar%C3%A7as_Airport",
 5877,"SBBZ","medium_airport","Umberto Modiano Airport",-22.770881,-41.96308,10,"SA","BR","BR-RJ","Cabo Frio","no",,"BZC","SSBZ","RJ0012",,"https://en.wikipedia.org/wiki/Umberto_Modiano_Airport","SBBZ"
 5878,"SBCA","medium_airport","Coronel Adalberto Mendes da Silva Airport",-25.000323,-53.501208,2481,"SA","BR","BR-PR","Cascavel","yes","SBCA","CAC","SBCA","PR0005",,"https://en.wikipedia.org/wiki/Cascavel_Airport",
@@ -57654,7 +57662,7 @@
 5890,"SBCR","medium_airport","Corumbá International Airport",-19.01193,-57.672772,463,"SA","BR","BR-MS","Corumbá","yes","SBCR","CMG","SBCR","MS0009",,"https://en.wikipedia.org/wiki/Corumb%C3%A1_International_Airport",
 5891,"SBCT","large_airport","Curitiba-Afonso Pena International Airport",-25.5285,-49.1758,2988,"SA","BR","BR-PR","Curitiba","yes","SBCT","CWB","SBCT","PR0001","https://www.ccraeroportos.com.br/curitiba-pr","https://en.wikipedia.org/wiki/Afonso_Pena_International_Airport",
 5892,"SBCV","medium_airport","Caravelas Airport",-17.6523,-39.253101,36,"SA","BR","BR-BA","Caravelas","no",,"CRQ","SSCV","BA0012",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Caravelas","SBCV"
-5893,"SBCX","medium_airport","Hugo Cantergiani Regional Airport",-29.197183,-51.187647,2472,"SA","BR","BR-RS","Caxias Do Sul","yes","SBCX","CXJ","SBCX","RS0007",,"https://en.wikipedia.org/wiki/Caxias_do_Sul_Airport","Campo dos Bugres Airport, Caxias do Sul Airport"
+5893,"SBCX","medium_airport","Hugo Cantergiani Regional Airport",-29.197183,-51.187647,2472,"SA","BR","BR-RS","Caxias do Sul","yes","SBCX","CXJ","SBCX","RS0007",,"https://en.wikipedia.org/wiki/Caxias_do_Sul_Airport","Campo dos Bugres Airport, Caxias do Sul Airport"
 5894,"SBCY","large_airport","Várzea Grande–Marechal Rondon International Airport",-15.6529,-56.116699,617,"SA","BR","BR-MT","Cuiabá","yes","SBCY","CGB","SBCY","MT0001","https://www.infraero.gov.br/index.php/aeroportos/mato-grosso/aeroporto-internacional-marechal-rondon","https://en.wikipedia.org/wiki/Marechal_Rondon_International_Airport",
 5895,"SBCZ","medium_airport","Cruzeiro do Sul Airport",-7.59991,-72.769501,637,"SA","BR","BR-AC","Cruzeiro Do Sul","yes","SBCZ","CZS","SBCZ","AC0002","http://www.infraero.gov.br/index.php/aeroportos/acre/aeroporto-cruzeiro-do-sul.html","https://en.wikipedia.org/wiki/Cruzeiro_do_Sul_International_Airport",
 44450,"SBDB","small_airport","Bonito Airport",-21.2473,-56.452399,1180,"SA","BR","BR-MS","Bonito","yes","SBDB","BYO","SBDB","MS0004",,"https://en.wikipedia.org/wiki/Bonito_Airport","SJDB"
@@ -62905,9 +62913,9 @@
 596609,"SNA7","small_airport","GFL Agro Airstrip",-10.259172,-55.365656,952,"SA","BR","BR-MT","Nova Guarita","no",,,"SNA7","MT1051",,,
 596611,"SNA8","small_airport","Fazenda Três Irmãos I Airstrip",-7.250256,-49.242853,558,"SA","BR","BR-PA","Floresta do Araguaia","no",,,"SNA8","PA0416",,,
 555220,"SNA9","small_airport","Fazenda Renata Airport",-11.260998,-52.553166,1122,"SA","BR","BR-MT","São Félix do Araguaia","no",,,"SNA9","MT1070",,,
-265,"SNAB","small_airport","Araripina Airport",-7.586417,-40.535431,2428,"SA","BR","BR-PE","Araripina","no",,"JAW","SNAB","PE0009",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Araripina",
-266,"SNAC","small_airport","Fazenda Santa Rosa Airport",-7.033812,-50.091425,699,"SA","BR","BR-PA","Xinguara","no",,,"SNAC","PA0081",,,
-37030,"SNAD","small_airport","Fazenda Águia Branca Airport",-3.327482,-46.777507,410,"SA","BR","BR-MA","Gurupi","no",,,"SNAD","MA0033",,,
+265,"SNAB","small_airport","Araripina Airport",-7.586417,-40.535431,2428,"SA","BR","BR-PE","Araripina","no",,"JAW","SNAB","PE0009",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Araripina","Cmte Mairson C. Bezerra"
+266,"SNAC","small_airport","Fazenda Santa Rosa Airport",-7.033812,-50.091425,699,"SA","BR","BR-PA","Xinguara","no","SNAC",,"SNAC","PA0081",,,
+37030,"SNAD","small_airport","Fazenda Águia Branca Airport",-3.327482,-46.777507,410,"SA","BR","BR-MA","Centro Novo do Maranhão","no",,,"SNAD","MA0033",,,"Gurupi"
 267,"SNAE","small_airport","Arcoverde Airport",-8.407778,-37.088333,2126,"SA","BR","BR-PE","Arcoverde","no",,,"SNAE","PE0007",,,
 268,"SNAG","small_airport","Araguari Airport",-18.668301,-48.190498,3107,"SA","BR","BR-MG","Araguari","no",,,"SNAG","MG0020",,,
 347372,"SNAI","small_airport","Fazenda Nossa Senhora das Graças Airport",-22.742494,-53.803235,997,"SA","BR","BR-MS","Jateí","no","SNAI",,"SNAI","MS0520",,,
@@ -63041,6 +63049,7 @@
 45605,"SNFW","small_airport","Benjamin de Moura Leal Airport",-8.391481,-42.247088,833,"SA","BR","BR-PI","São João do Piauí","no",,,"SD9C","PI0065",,,"SNFW"
 310,"SNFX","small_airport","São Félix do Xingu Airport",-6.6413,-51.9523,656,"SA","BR","BR-PA","São Félix do Xingu","no","SNFX","SXX","SNFX","PA0013",,"https://en.wikipedia.org/wiki/S%C3%A3o_F%C3%A9lix_do_Xingu_Airport",
 311,"SNFZ","small_airport","Fazenda Villa Terezinha Airport",-17.405837,-43.939852,2765,"SA","BR","BR-MG","Bocaíuva","no","SNFZ",,"SNFZ","MG0145",,,
+613435,"SNG1","small_airport","Rio dos Bois Airport",-17.681303,-49.983944,1686,"SA","BR","BR-GO","Vicentinópolis","no",,,"SNG1","GO0451",,,
 563062,"SNG2","small_airport","Fazenda Nossa Senhora do Carmo II",-14.022742,-59.571329,1867,"SA","BR","BR-MT","Comodoro","no",,,"SNG2","MT1032",,,
 563063,"SNG3","small_airport","Estância Bahia Airport",-13.878284,-52.61457,1378,"SA","BR","BR-MT","Água Boa","no",,,"SNG3","MT1077",,,
 563104,"SNG4","small_airport","Fazenda Iguaçu Airport",-7.33462,-56.620045,938,"SA","BR","BR-PA","Itaituba","no",,,"SNG4","PA0421",,,
@@ -63288,7 +63297,7 @@
 37221,"SNQA","small_airport","Fazenda Tracajá Airport",-2.6405560970306396,-47.862220764160156,138,"SA","BR","BR-PA","Paragominas","no",,,"SNQA",,,,
 327410,"SNQC","heliport","IGESP Heliport",-23.561111,-46.650833,2890,"SA","BR","BR-SP","São Paulo","no",,,"SNQC",,,,
 377,"SNQD","small_airport","Sousa Airport",-6.78544,-38.233398,745,"SA","BR","BR-PB","Sousa","no",,,"SNQD","SNQD",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Sousa",
-37223,"SNQE","small_airport","Fazenda Serra Grande Airport",-6.068889141082764,-49.84000015258789,682,"SA","BR","BR-PA","Parauapebas","no",,,"SNQE",,,,
+37223,"SNQE","small_airport","Fazenda Serra Grande Airport",-6.068889,-49.84,682,"SA","BR","BR-PA","Parauapebas","no","SNQE",,"SNQE",,,,
 378,"SNQG","small_airport","Cangapara Airport",-6.84639,-43.077301,689,"SA","BR","BR-PI","Floriano","no","SNQG","FLB","SNQG","SNQG",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Floriano",
 327412,"SNQH","heliport","Wheaton Heliport",-23.715128,-46.567035,2605,"SA","BR","BR-SP","São Bernardo do Campo","no",,,"SNQH",,,,
 37225,"SNQI","small_airport","Fazenda Camagril Agropecuária Airport",-14.117619,-57.34145,2008,"SA","BR","BR-MT","Diamantino","no",,,"SI20","MT0264",,,"SNQI"
