@@ -57667,7 +57667,7 @@
 5895,"SBCZ","medium_airport","Cruzeiro do Sul Airport",-7.59991,-72.769501,637,"SA","BR","BR-AC","Cruzeiro Do Sul","yes","SBCZ","CZS","SBCZ","AC0002","http://www.infraero.gov.br/index.php/aeroportos/acre/aeroporto-cruzeiro-do-sul.html","https://en.wikipedia.org/wiki/Cruzeiro_do_Sul_International_Airport",
 44450,"SBDB","small_airport","Bonito Airport",-21.2473,-56.452399,1180,"SA","BR","BR-MS","Bonito","yes","SBDB","BYO","SBDB","MS0004",,"https://en.wikipedia.org/wiki/Bonito_Airport","SJDB"
 5896,"SBDN","medium_airport","Presidente Prudente Airport",-22.1751,-51.424599,1477,"SA","BR","BR-SP","Presidente Prudente","yes","SBDN","PPB","SBDN","SP0005","http://www.daesp.sp.gov.br/aeroporto-detalhe/?id=879","https://en.wikipedia.org/wiki/Presidente_Prudente_Airport",
-447,"SBDO","small_airport","Dourados Airport",-22.2019,-54.926601,1503,"SA","BR","BR-MS","Dourados","no",,"DOU","SBDO","MS0008",,"https://en.wikipedia.org/wiki/Dourados_Airport","SSDO"
+447,"SBDO","small_airport","Dourados Airport",-22.203355,-54.928049,1503,"SA","BR","BR-MS","Dourados","yes","SBDO","DOU","SBDO","MS0008","https://aeroportodourados.com.br/","https://en.wikipedia.org/wiki/Dourados_Airport","SSDO, Francisco de Matos Pereira"
 342811,"SBEA","heliport","DIRAD Heliport",-22.867886,-43.370934,61,"SA","BR","BR-RJ","Rio de Janeiro","no",,,"SBEA","RJ9011",,,
 5897,"SBEG","large_airport","Eduardo Gomes International Airport",-3.03861,-60.049702,264,"SA","BR","BR-AM","Manaus","yes","SBEG","MAO","SBEG","AM0001","https://airport-manaus.com.br/","https://en.wikipedia.org/wiki/Eduardo_Gomes_International_Airport",
 510249,"SBEI","heliport","Plataforma Petrobrás PRA-1 Helipad",-22.171507,-40.122036,128,"SA","BR","BR-RJ","Macaé","no",,,"SBEI",,,,
@@ -57678,7 +57678,7 @@
 5901,"SBFL","large_airport","Hercílio Luz International Airport",-27.670279,-48.552502,16,"SA","BR","BR-SC","Florianópolis","yes","SBFL","FLN","SBFL","SC0001","http://www.infraero.gov.br/usa/aero_prev_home.php?ai=228","https://en.wikipedia.org/wiki/Herc%C3%ADlio_Luz_International_Airport","http://www.infraero.gov.br/usa/aero_prev_home.php?ai=228"
 5902,"SBFN","medium_airport","Fernando de Noronha Airport",-3.854534,-32.423017,193,"SA","BR","BR-PE","Fernando de Noronha","yes","SBFN","FEN","SBFN","PE0003","http://www.ilhadenoronha.com.br/ailha/aviacao_em_noronha.php","https://en.wikipedia.org/wiki/Fernando_de_Noronha_Airport",
 35416,"SBFS","heliport","Farol de São Tomé Heliport",-22.030589,-41.068623,10,"SA","BR","BR-RJ","Campos dos Goytacazes","no",,,"SBFS","RJ0028",,,
-5905,"SBFZ","large_airport","Pinto Martins International Airport",-3.775833,-38.532222,83,"SA","BR","BR-CE","Fortaleza","yes","SBFZ","FOR","SBFZ","CE0001","https://fortaleza-airport.com.br/en","https://en.wikipedia.org/wiki/Pinto_Martins_International_Airport",
+5905,"SBFZ","large_airport","Pinto Martins International Airport",-3.776177,-38.533197,83,"SA","BR","BR-CE","Fortaleza","yes","SBFZ","FOR","SBFZ","CE0001","https://fortaleza-airport.com.br/en","https://en.wikipedia.org/wiki/Pinto_Martins_International_Airport",
 5906,"SBGL","large_airport","Rio de Janeiro Galeão – Tom Jobim International Airport",-22.809999,-43.250557,28,"SA","BR","BR-RJ","Rio De Janeiro","yes","SBGL","GIG","SBGL","RJ0001","https://www.riogaleao.com/passageiros","https://en.wikipedia.org/wiki/Rio_de_Janeiro-Gale%C3%A3o_International_Airport","Galeão - Antônio Carlos Jobim International Airport"
 5907,"SBGM","medium_airport","Guajará-Mirim Airport",-10.78641,-65.28486,478,"SA","BR","BR-RO","Guajará-Mirim","no","SBGM","GJM","SBGM","RO0006",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Guajar%C3%A1-Mirim",
 5908,"SBGO","large_airport","Santa Genoveva International Airport",-16.632,-49.220699,2450,"SA","BR","BR-GO","Goiânia","yes","SBGO","GYN","SBGO","GO0001","https://www4.infraero.gov.br/aeroportos/aeroporto-de-goiania-santa-genoveva/","https://en.wikipedia.org/wiki/Santa_Genoveva_Airport",
@@ -60860,6 +60860,7 @@
 430383,"SJ32","small_airport","Fazenda Santa Marta Airstrip",-30.502993,-54.279663,673,"SA","BR","BR-RS","São Gabriel","no",,,"SJ32","RS0187",,,
 506386,"SJ33","small_airport","Fazenda Pica Pau Airstrip",-9.421111,-65.556111,587,"SA","BR","BR-AM","Lábrea","no",,,"SJ33","AM0106",,,
 506387,"SJ34","small_airport","Fazenda Alta Vista Airport",-14.962778,-59.709167,741,"SA","BR","BR-MT","Vila Bela da Santíssima Trindade","no",,,"SJ34","MT0799",,,
+613463,"SJ35","small_airport","Fazenda Europa Airport",-3.690883,-43.164183,335,"SA","BR","BR-MA","Mata Roma","no",,,"SJ35","MA0222",,,"Europa Farm Aerodrome"
 353892,"SJ36","small_airport","Mekdessi Airport",-12.622778,-51.765833,1234,"SA","BR","BR-MT","Ribeirão Cascalheira","no",,,"SJ36","MT0804",,,
 429893,"SJ37","small_airport","Fazenda Colina Verde Airstrip",-6.255833,-44.160278,1496,"SA","BR","BR-MA","Colinas","no",,,"SJ37","MA0139",,,
 430386,"SJ39","small_airport","Aero Jerusalém Airport",-14.114444,-52.191667,1473,"SA","BR","BR-MT","Água Boa","no",,,"SJ39","MT0865",,,
@@ -60910,7 +60911,7 @@
 355710,"SJ4M","small_airport","Fazenda São Jorge",-28.872859,-53.914382,1362,"SA","BR","BR-RS","Tupanciretã","no",,,"SJ4M","RS0186",,,
 354587,"SJ4N","small_airport","Aldeia Ananapiare Airport",0.62,-54.427222,978,"SA","BR","BR-PA","Almeirim","no",,,"SJ4N","PA0279",,,
 534212,"SJ4O","heliport","Cofer Atacadista Heliport",-20.152848,-44.759408,2648,"SA","BR","BR-MG","Carmo do Cajuru","no",,,"SJ4O","MG0606",,,
-429699,"SJ4P","small_airport","Fazenda Agroprudente Airport",-10.901857,-56.613084,1096,"SA","BR","BR-MT","Tabaporã","no",,,"SJ4P","MT0841",,,
+429699,"SJ4P","small_airport","Fazenda Agroprudente Airport",-10.906123,-56.606334,1129,"SA","BR","BR-MT","Tabaporã","no",,,"SJ4P","MT0841",,,"Agroprudente Farm Aerodrome"
 355709,"SJ4R","small_airport","Fazenda Santa Catarina Airport",-20.309371,-56.166923,663,"SA","BR","BR-MS","Aquidauana","no",,,"SJ4R","MS0574",,,
 429698,"SJ4S","small_airport","Fazenda Candoara Airstrip",-25.678056,-52.258889,2372,"SA","BR","BR-PR","Candói","no",,,"SJ4S","PR0191",,,
 354855,"SJ4T","small_airport","Anabela Airport",-15.688056,-51.486944,1040,"SA","BR","BR-GO","Jussara","no",,,"SJ4T","GO0336",,,
@@ -60920,6 +60921,8 @@
 354590,"SJ4X","small_airport","Fazenda Caiçara Airstrip",-18.468611,-45.291944,1985,"SA","BR","BR-MG","Três Marias","no",,,"SJ4X","MG0541",,,
 354697,"SJ4Z","small_airport","Paes Landim - Vale do Fidalgo Airport",-7.737562,-42.303877,935,"SA","BR","BR-PI","Paes Landim","no",,,"SJ4Z","PI0072",,,
 610384,"SJ51","heliport","Marista Helistop",-16.692377,-49.266064,3062,"SA","BR","BR-GO","Goiânia","no",,,"SJ51","GO0251",,,
+613464,"SJ52","heliport","CTA Centro Tático Aéreo Caxias Heliport",-4.869367,-43.351833,371,"SA","BR","BR-MA","Caxias","no",,,"SJ52","MA0223",,,
+613466,"SJ53","small_airport","Fazenda Vale do Imperador Airport",-4.723058,-48.582256,1142,"SA","BR","BR-PA","Rondon do Pará","no",,,"SJ53","PA0462",,,"Vale do Imperador Farm Aerodrome"
 610844,"SJ54","small_airport","Fazenda Aconchego Airport",-9.248953,-50.005819,549,"SA","BR","BR-PA","Santana do Araguaia","no",,,"SJ54","PA0454",,,
 609218,"SJ56","heliport","Helifor Heliport",-3.810593,-38.612253,85,"SA","BR","BR-CE","Fortaleza","no",,,"SJ56","CE0156",,,
 610385,"SJ57","heliport","Grupo NSA Helipad",-7.204571,-48.216539,722,"SA","BR","BR-TO","Fortaleza","no",,,"SJ57","TO0157",,,
@@ -64947,10 +64950,13 @@
 40347,"SVYI","small_airport","El Yavi Airport",5.4583330154418945,-65.89833068847656,557,"SA","VE","VE-Z",,"no",,,"SVYI",,,,
 40348,"SVYP","small_airport","Yopita Airport",7.199999809265137,-69.31666564941406,360,"SA","VE","VE-C",,"no",,,"SVYP",,,,
 40349,"SVYT","small_airport","Yutaje Airport",5.60978,-66.110397,722,"SA","VE","VE-Z",,"no",,,"SVYU",,,,
+613468,"SW19","small_airport","Fazenda Nossa Senhora Auxiliadora Airport",-14.986667,-59.2275,919,"SA","BR","BR-MT","Pontes e Lacerda","no",,,"SW19","MT1193",,,"Nossa Senhora Auxiliadora Farm Aerodrome."
 613291,"SW1A","small_airport","Fazenda Água Limpa Airport",-10.788006,-47.495149,1284,"SA","BR","BR-TO","Ponte Alta do Tocantins","no",,,"SW1A","TO0184",,,
 602481,"SW1B","heliport","Sítio Bela Vista Heliport",-22.670706,-45.881206,5282,"SA","BR","BR-U-A","Paraisópolis","no",,,"SW1B","MG0660",,,
 613292,"SW1C","small_airport","Fazenda Rio Grande Airport",-14.310812,-60.273029,699,"SA","BR","BR-MT","Vila Bela da Santíssima Trindade","no",,,"SW1C","MT1195",,,
+613469,"SW1D","small_airport","Fazenda Paraíso Airport",-12.00162,-61.975635,1224,"SA","BR","BR-RO","Alta Floresta d'Oeste","no",,,"SW1D","RO0126",,,"Paraíso Ranch Aerodrome"
 613295,"SW1E","small_airport","Santa Cruz Airport",-14.916533,-51.744884,873,"SA","BR","BR-MT","Araguaiana","no",,,"SW1E","MT1214",,,
+613471,"SW1F","small_airport","Fazenda Alvorada Airport",-12.287724,-61.711256,1464,"SA","BR","BR-RO","Santa Luzia d'Oeste","no",,,"SW1F","RO0125",,,"Alvorada Ranch Aerodrome"
 604794,"SW1G","heliport","Vila Galé Heliport",-20.365594,-43.659472,3576,"SA","BR","BR-MG","Ouro Preto","no",,,"SW1G","MG0666",,,
 607514,"SW1H","small_airport","Fazenda Belo Horizonte Airstrip",-15.396,-53.1566,1473,"SA","BR","BR-MT","Barra do Garças","no",,,"SW1H","MT1177",,,
 608987,"SW1L","small_airport","Fazenda São Lourenço Airstrip",-22.90979,-54.771556,1119,"SA","BR","BR-MS","Amambai","no",,,"SW1L","MS0809",,,
@@ -71970,6 +71976,7 @@
 613333,"US-13088","small_airport","Serenity Field",30.389029,-98.57296,1701,"NA","US","US-TX","Johnson City","no",,,"39TS","39TS",,,
 613349,"US-13089","small_airport","Flying D & D Airport",40.8815,-80.579292,1240,"NA","US","US-OH","East Palestine","no",,,"56OH","56OH",,,
 334445,"US-1309","small_airport","Salome Emergency Airfield",33.58057,-113.58721,,"NA","US","US-AZ","Salome","no",,,,,,,
+613473,"US-13090","medium_airport","Red Mill Ranch Airport",30.315235,-102.824295,,"NA","US","US-TX",,"yes",,,,,,,"9MTC"
 334446,"US-1310","small_airport","75E Airport",33.63726,-113.34238,,"NA","US","US-AZ","Salome","no",,,,,,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
 334453,"US-1312","heliport","US Border Patrol Ajo Station Helipad",32.27764,-112.73965,,"NA","US","US-AZ","Why","no",,,,,,,
