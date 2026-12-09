@@ -17890,7 +17890,7 @@
 46614,"CA-1151","closed","Grand Valley (Madill Field)",43.861886,-80.266671,1530,"NA","CA","CA-ON","East Garafraxa","no",,,,,,,"CGV4"
 298663,"CA-1152","closed","Mont-Tremblant / Lac Ouimet Water Aerodrome",46.162354,-74.585495,761,"NA","CA","CA-QC",,"no",,,,,,"https://en.wikipedia.org/wiki/Mont-Tremblant/Lac_Ouimet_Water_Aerodrome","ST9, CST9"
 299183,"CA-1153","closed","Caroline Airfield",52.104317,-114.77535,3540,"NA","CA","CA-AB",,"no",,,,,,,"CCN3"
-301274,"CA-1154","closed","Tasu Water Aerodrome",52.7630555556,-132.04,0,"NA","CA","CA-BC","Tasu","no",,,,,,"https://en.wikipedia.org/wiki/Tasu_Water_Aerodrome","YTU, YTU, AP4"
+301274,"CA-1154","closed","Tasu Water Aerodrome",52.763056,-132.04,,"NA","CA","CA-BC","Tasu","no",,,,,,"https://en.wikipedia.org/wiki/Tasu_Water_Aerodrome","YTU, AP4"
 313805,"CA-1155","closed","Canton Aerodrome",44.002807,-78.361816,520,"NA","CA","CA-ON","Port Hope","no",,,,,,"https://en.wikipedia.org/wiki/Canton_Aerodrome","CTN7"
 316106,"CA-1156","closed","Brabant Lodge Water Aerodrome",61.059,-116.6005,514,"NA","CA","CA-NT","Fort Providence","no",,,,,,"https://en.wikipedia.org/wiki/Hay_River/Brabant_Lodge_Water_Aerodrome","EA8, CEA8, CEA8"
 316119,"CA-1157","closed","Fitzgerald Water Aerodrome",59.858,-111.597,653,"NA","CA","CA-AB","Fort Smith","no",,,,,,"https://en.wikipedia.org/wiki/Fitzgerald_(Fort_Smith)_Water_Aerodrome","EJ7, CEJ7, CEJ7"
@@ -18092,6 +18092,8 @@
 613446,"CA-1354","closed","Niagara Falls Airport",43.034031,-79.125989,,"NA","CA","CA-ON","Niagara Falls","no",,,,,,,
 613447,"CA-1355","seaplane_base","Esnagami Lake Water Aerodrome,",50.2943,-86.8932,,"NA","CA","CA-ON",,"no",,,,"NX5",,,
 613459,"CA-1367","seaplane_base","Esnagami Lake Water Aerodrome",50.2943,-86.8935,966,"NA","CA","CA-ON",,"no",,,,"NX5",,,
+613482,"CA-1368","closed","St-Jean-de-Matha Aerodrome",46.261247,-73.517976,,"NA","CA","CA-QC","St-Jean-de-Matha","no",,,,,,,
+613483,"CA-1369","closed","St-Leonard-de-Portneuf Aerodrome",46.852766,-71.921203,,"NA","CA","CA-QC","St-Leonard-de-Portneuf","no",,,,,,,"SP6"
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -20785,9 +20787,9 @@
 298389,"CST2","heliport","Montreal / Marina Venise",45.6322408462,-73.7810871005,65,"NA","CA","CA-QC",,"no",,,"CST2","ST2",,,
 1560,"CST3","small_airport","Montreal / St-Lazare Airport",45.3903282887,-74.1340041161,175,"NA","CA","CA-QC","Montréal","no",,,"CST3","CST3",,"https://en.wikipedia.org/wiki/Montr%C3%A9al/St-Lazare_Airport","ST3"
 1561,"CST5","heliport","Sable Island Heliport",43.933101654052734,-60.00559997558594,15,"NA","CA","CA-NS","Sable Island","no",,,"CST5","CST5",,,"ST5"
-28195,"CST6","seaplane_base","Clova/Lac Duchamp Seaplane Base",48.110001,-75.365799,1375,"NA","CA","CA-QC",,"no",,,"CST6","CST6",,"https://en.wikipedia.org/wiki/Clova/Lac_Duchamp_Water_Aerodrome",
-1562,"CST7","small_airport","St-Lambert-De-Lauzon Airport",46.560298919677734,-71.18250274658203,475,"NA","CA","CA-QC","St-Lambert-De-Lauzon","no",,,"CST7","CST7",,"https://en.wikipedia.org/wiki/St-Lambert-de-Lauzon_Airport","ST7"
-28324,"CST8","seaplane_base","Montreal / Marina Venise Seaplane Base",45.632856,-73.782409,65,"NA","CA","CA-QC","Montréal","no",,,"CST8","CST8",,"https://en.wikipedia.org/wiki/Montr%C3%A9al/Marina_Venise_Water_Airport",
+28195,"CST6","seaplane_base","Clova/Lac Duchamp Seaplane Base",48.110144,-75.363938,1375,"NA","CA","CA-QC",,"no",,,"CST6","CST6",,"https://en.wikipedia.org/wiki/Clova/Lac_Duchamp_Water_Aerodrome","ST6"
+1562,"CST7","small_airport","St-Lambert-de-Lauzon Airport",46.560299,-71.182503,475,"NA","CA","CA-QC","St-Lambert-de-Lauzon","no",,,"CST7","CST7",,"https://en.wikipedia.org/wiki/St-Lambert-de-Lauzon_Airport","ST7"
+28324,"CST8","seaplane_base","Marina Venise Water Aerudrome",45.632856,-73.782409,65,"NA","CA","CA-QC","Montréal","no",,,"CST8","CST8",,"https://en.wikipedia.org/wiki/Montr%C3%A9al/Marina_Venise_Water_Airport","ST8"
 1563,"CSU2","small_airport","Chisasibi Airport",53.805599212646484,-78.91690063476562,43,"NA","CA","CA-QC","Chisasibi","yes",,"YKU","CSU2","CSU2",,"https://en.wikipedia.org/wiki/Chisasibi_Airport","SU2"
 1564,"CSU3","small_airport","Saint-Hyacinthe Aerodrome",45.60687,-73.015146,115,"NA","CA","CA-QC","Saint-Hyacinthe","no",,,"CSU3","CSU3",,"https://en.wikipedia.org/wiki/Saint-Hyacinthe_Aerodrome","SU3"
 610612,"CSU4","heliport","Shubenacadie Heliport",45.093228,-63.396957,80,"NA","CA","CA-NS","Shubenacadie","no",,,"CSU4","CSU4",,"https://en.wikipedia.org/wiki/List_of_heliports_in_Canada#Shubenacadie",
@@ -34356,7 +34358,7 @@
 18254,"JMC","heliport","Commodore Center Heliport",37.87852,-122.51297,7,"NA","US","US-CA","Mill Valley","no",,,"KJMC","JMC",,,
 609525,"JN6","seaplane_base","Bathurst Inlet Water Aerodrome",66.841445,-108.027088,0,"NA","CA","CA-NU","Bathurst/Qingaut","no",,,"JN6","JN6",,,"ᕿᙵᐅᓐ"
 609523,"JN9","seaplane_base","Kenyon Lake Water Aerodrome",56.288,-104.903001,1489,"NA","CA","CA-SK",,"no",,,"JN9","JN9",,,
-30598,"JO-0001","heliport","King Abdullah II Air Base",31.997999,36.219501,,"AS","JO","JO-AZ",,"no","OJKA",,"OJKA",,,"https://en.wikipedia.org/wiki/King_Abdullah_II_Air_Base",
+30598,"JO-0001","small_airport","King Abdullah II Air Base",32.005455,36.22373,2270,"AS","JO","JO-AZ",,"no","OJKA",,"OJKA",,,"https://en.wikipedia.org/wiki/King_Abdullah_II_Air_Base",
 30599,"JO-0002","medium_airport","King Feisal Air Base",30.3435,36.147701,2884,"AS","JO","JO-MN","Al-Jafr","no","OJKF",,"OJKF",,,"https://en.wikipedia.org/wiki/King_Faisal_Air_Base_(Jordan)",
 30600,"JO-0003","small_airport","Al Jafr 2 Air Base",30.01919937133789,36.12590026855469,,"AS","JO","JO-MN",,"no",,,,,,,
 44987,"JO-0004","small_airport","Azraq Highway Strip",32.0267062933,36.4086914062,,"AS","JO","JO-AZ",,"no",,,,,,,
@@ -48383,7 +48385,7 @@
 335012,"MX-1206","closed","El Camaron Airstrip",23.060967,-97.871243,249,"NA","MX","MX-TAM","Aldama","no",,,,,,,"CMT, CMT"
 335013,"MX-1207","small_airport","Rancho Maria 4 Airport",30.425085,-107.769184,5085,"NA","MX","MX-CHH","Nuevo Casas Grandes","no",,,,"RMQ",,,
 335014,"MX-1208","closed","La Mision Airport",23.831886,-99.180386,942,"NA","MX","MX-TAM","Ciudad Victoria","no",,,,,,,"LMK, LMK"
-335015,"MX-1209","heliport","Helipuerto Francisco Garza",25.648708,-100.412148,2484,"NA","MX","MX-NLE","San Pedro Garza García","no",,,,"HFG",,,"Casa Verde"
+335015,"MX-1209","small_airport","Francisco Garza Airport/Heliport",25.650056,-100.414083,2484,"NA","MX","MX-NLE","San Pedro Garza García","no",,,,"HFG",,,"Casa Verde"
 335016,"MX-1210","small_airport","El Caimanero Airport",25.621944,-108.445278,62,"NA","MX","MX-SIN","Guasave","no",,,,"CRO",,,
 335017,"MX-1211","heliport","Helipuerto Club de Golf Cuernavaca",18.910189,-99.237807,4902,"NA","MX","MX-MOR","Cuernavaca","no",,,,"HCV",,,
 335018,"MX-1212","heliport","Hospital San Javier Helipad",20.687923,-103.389818,5331,"NA","MX","MX-JAL","Guadalajara","no",,,,"HJG",,,
@@ -51755,7 +51757,7 @@
 605007,"NZRD","heliport","Rosedale Heliport",-36.742492,174.715866,,"OC","NZ","NZ-AUK","Rosedale","no","NZRD",,"NZRD",,"https://heletranz.co.nz/",,
 32077,"NZRI","small_airport","Rangitata Island Airport",-44.084999084472656,171.41600036621094,288,"OC","NZ","NZ-CAN","Rangitata Island","no",,,"NZRI",,"http://www.mothmanor.co.nz/","https://en.wikipedia.org/wiki/Rangitata_Island",
 30321,"NZRK","small_airport","Rangitaiki Airfield",-38.88639831542969,176.36399841308594,2323,"OC","NZ","NZ-BOP",,"no",,,"NZRK",,,,
-44829,"NZRL","seaplane_base","Rotorua Lakes Water Aerodrome",-38.08330154418945,176.26699829101562,,"OC","NZ","NZ-BOP","Lake Rotorua","no",,,"NZRL",,,,
+44829,"NZRL","seaplane_base","Rotorua Lakes Water Aerodrome",-38.129,176.2531,,"OC","NZ","NZ-BOP","Lake Rotorua","no",,,"NZRL",,,,
 605006,"NZRN","heliport","Ranfurly Medical Centre Heliport",-45.129662,170.110686,,"OC","NZ","NZ-OTA","Ranfurly","no","NZRN",,"NZRN",,,,"Ranfurly"
 5052,"NZRO","medium_airport","Rotorua Regional Airport",-38.1092,176.317001,935,"OC","NZ","NZ-BOP","Rotorua","yes","NZRO","ROT","NZRO",,"https://www.rotorua-airport.co.nz/","https://en.wikipedia.org/wiki/Rotorua_Regional_Airport",
 525303,"NZRR","small_airport","Ruatoria Airfield",-37.882951,178.289723,250,"OC","NZ","NZ-GIS",,"no",,,"NZRR",,,,
@@ -52730,7 +52732,7 @@
 5303,"OSDI","large_airport","Damascus International Airport",33.4114990234375,36.51559829711914,2020,"AS","SY","SY-DI","Damascus","yes","OSDI","DAM","OSDI",,,"https://en.wikipedia.org/wiki/Damascus_International_Airport","مطار دمشق الدولي"
 5304,"OSDZ","medium_airport","Deir ez-Zor Airport",35.2854,40.175999,700,"AS","SY","SY-DY","Deir ez-Zor","no","OSDZ","DEZ","OSDZ",,,"https://en.wikipedia.org/wiki/Deir_ez-Zor_Airport","Al Jafrah Airport, مطار دير الزور"
 5305,"OSKL","medium_airport","Qamishli International Airport",37.020599,41.191399,1480,"AS","SY","SY-HA","Qamishli","yes","OSKL","KAC","OSKL",,,"https://en.wikipedia.org/wiki/Qamishli_International_Airport","مطار القامشلي‎, Kamishly, Kamishly International Airport"
-5306,"OSLK","medium_airport","Latakia International Airport",35.4011,35.9487,157,"AS","SY","SY-LA","Latakia","yes","OSLK","LTK","OSLK",,"https://aerotur.aero/en/airport/ltk","https://en.wikipedia.org/wiki/Bassel_Al-Assad_International_Airport","مطار الشهيد باسل الأسد الدولي, Hmeimim Air Base"
+5306,"OSLK","medium_airport","Latakia International Airport",35.4011,35.9487,157,"AS","SY","SY-LA","Latakia","no","OSLK","LTK","OSLK",,"https://aerotur.aero/en/airport/ltk","https://en.wikipedia.org/wiki/Latakia_International_Airport","مطار الشهيد باسل الأسد الدولي, Hmeimim Air Base"
 5307,"OSPR","medium_airport","Palmyra Airport",34.5574,38.316898,1322,"AS","SY","SY-HI","Tadmur","no","OSPR","PMS","OSPR",,,"https://en.wikipedia.org/wiki/Palmyra_Airport",
 341073,"OT62","small_airport","Umm Al-Shokhot Airport",25.700539,51.36303,40,"AS","QA","QA-SH","Al-Shahaniya","no",,,"OT62","OT62",,,
 5308,"OTBD","medium_airport","Doha International Airport",25.259431,51.565528,35,"AS","QA","QA-DA","Doha","no","OTBD","DIA","OTBD",,,"https://en.wikipedia.org/wiki/Doha_International_Airport","مطار الدوحة الدولى"
@@ -71977,6 +71979,7 @@
 613349,"US-13089","small_airport","Flying D & D Airport",40.8815,-80.579292,1240,"NA","US","US-OH","East Palestine","no",,,"56OH","56OH",,,
 334445,"US-1309","small_airport","Salome Emergency Airfield",33.58057,-113.58721,,"NA","US","US-AZ","Salome","no",,,,,,,
 613473,"US-13090","medium_airport","Red Mill Ranch Airport",30.315235,-102.824295,,"NA","US","US-TX",,"yes",,,,,,,"9MTC"
+613485,"US-13091","closed","Ursone Airport",44.805757,-74.511616,,"NA","US","US-NY","Brushton","no",,,,,,,
 334446,"US-1310","small_airport","75E Airport",33.63726,-113.34238,,"NA","US","US-AZ","Salome","no",,,,,,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
 334453,"US-1312","heliport","US Border Patrol Ajo Station Helipad",32.27764,-112.73965,,"NA","US","US-AZ","Why","no",,,,,,,
