@@ -5567,7 +5567,7 @@
 12102,"56OR","heliport","Mount Hood Medical Center Heliport",45.515936687,-122.406449318,338,"NA","US","US-OR","Gresham","no",,,"56OR","56OR",,"https://en.wikipedia.org/wiki/Mount_Hood_Medical_Center_Heliport",
 12103,"56PA","small_airport","Hoge Farm Airport",40.46950149536133,-75.08209991455078,430,"NA","US","US-PA","Tinicum","no",,,"56PA","56PA",,,
 12104,"56PN","heliport","Atlantic Refining & Marketing Corp Heliport",39.9197998046875,-75.19660186767578,30,"NA","US","US-PA","Philadelphia","no",,,"56PN","56PN",,,
-12105,"56S","small_airport","Seaside Municipal Airport",46.01649857,-123.9049988,12,"NA","US","US-OR","Seaside","no",,,"56S","56S",,"https://en.wikipedia.org/wiki/Seaside_Municipal_Airport",
+12105,"56S","small_airport","Seaside Municipal Airport",46.014705,-123.907712,12,"NA","US","US-OR","Seaside","no",,,"56S","56S",,"https://en.wikipedia.org/wiki/Seaside_Municipal_Airport",
 12106,"56TA","heliport","Dallas/Fort Worth Medical Center Heliport",32.73210144042969,-97.04889678955078,578,"NA","US","US-TX","Grand Prairie","no",,,"56TA","56TA",,,
 12107,"56TE","heliport","Air Evac Lifeteam Base 57 Heliport",28.71335,-100.453981,871,"NA","US","US-TX","Eagle Pass","no",,,"56TE","56TE",,,
 557962,"56TN","heliport","THP District 1 Headquarters Heliport",35.997034,-83.784862,938,"NA","US","US-TN","Knoxville","no",,,"56TN","56TN",,,
@@ -5591,7 +5591,7 @@
 12130,"57IN","heliport","IU Health Bedford Hospital Heliport",38.858149,-86.512656,660,"NA","US","US-IN","Bedford","no",,,"57IN","57IN",,,"Bedford Medical Center"
 12131,"57IS","small_airport","Dozier Airport",38.31669998168945,-88.27230072021484,420,"NA","US","US-IL","Fairfield","no",,,"57IS","57IS",,,
 345655,"57KS","small_airport","Get Away Runway",39.315047,-95.993467,1135,"NA","US","US-KS","Emmett","no",,,"57KS","57KS",,,
-12133,"57KY","small_airport","Belcher Regional Airport",37.36940002441406,-82.32420349121094,1700,"NA","US","US-KY","Belcher","no",,,"57KY","57KY",,,
+12133,"57KY","closed","Belcher Regional Airport",37.3694,-82.324203,1700,"NA","US","US-KY","Belcher","no",,,,,,,"57KY"
 12134,"57LA","heliport","Acadia Saint Landry Hospital Heliport",30.395147,-92.210568,41,"NA","US","US-LA","Church Point","no",,,"57LA","57LA",,,"ASLH Helipad"
 345546,"57LS","small_airport","Prairie Creek Airport",31.205025,-93.277166,245,"NA","US","US-LA","Leesville","no",,,"57LS","57LS",,,
 332085,"57MA","heliport","Nantucket Cottage Hospital Helipad",41.275778,-70.101833,38,"NA","US","US-MA","Nantucket","no",,,"57MA","57MA",,,
@@ -18090,10 +18090,12 @@
 613444,"CA-1352","heliport","Smoke Lake Heliport",45.541675,-78.695176,,"NA","CA","CA-ON","Algonquin Park","no",,,,,,,
 613445,"CA-1353","closed","Niagara Falls Airport",43.034031,-79.125989,,"NA","CA","CA-ON","Niagara Falls","no",,,,,,,
 613446,"CA-1354","closed","Niagara Falls Airport",43.034031,-79.125989,,"NA","CA","CA-ON","Niagara Falls","no",,,,,,,
-613447,"CA-1355","seaplane_base","Esnagami Lake Water Aerodrome,",50.2943,-86.8932,,"NA","CA","CA-ON",,"no",,,,"NX5",,,
-613459,"CA-1367","seaplane_base","Esnagami Lake Water Aerodrome",50.2943,-86.8935,966,"NA","CA","CA-ON",,"no",,,,"NX5",,,
+613447,"CA-1355","seaplane_base","Esnagami Lake Water Aerodrome",50.2943,-86.8932,,"NA","CA","CA-ON",,"no",,,,"NX5",,,
 613482,"CA-1368","closed","St-Jean-de-Matha Aerodrome",46.261247,-73.517976,,"NA","CA","CA-QC","St-Jean-de-Matha","no",,,,,,,
 613483,"CA-1369","closed","St-Leonard-de-Portneuf Aerodrome",46.852766,-71.921203,,"NA","CA","CA-QC","St-Leonard-de-Portneuf","no",,,,,,,"SP6"
+613498,"CA-1370","heliport","Mirabel Hélico Support Heliport",45.701717,-73.960891,,"NA","CA","CA-QC","Montreal","no",,,,"CMS5",,,
+613499,"CA-1371","heliport","Héli-Fix Heliport",45.715075,-73.93496,,"NA","CA","CA-QC","Montreal","no",,,,"CHF6",,,
+613500,"CA-1372","heliport","Verger des Cèdres Heliport",45.531131,-74.044326,,"NA","CA","CA-QC","St-Joseph-du-Lac","no",,,,"CVC3",,,
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -19629,7 +19631,7 @@
 562122,"CMR4","heliport","Mountain Road Heliport",44.495,-80.2925,735,"NA","CA","CA-ON","Collingwood","no",,,"CMR4","CMR4",,,
 1283,"CMR6","heliport","Camrose / St Mary's Hospital Heliport",53.0151382454,-112.830169201,2413,"NA","CA","CA-AB","Camrose","no",,,"CMR6","CMR6",,,"MR6"
 1284,"CMS2","heliport","Middleton (Soldiers Memorial Hospital) Heliport",44.94619,-65.058841,53,"NA","CA","CA-NS","Middleton","no",,,"CMS2","CMS2",,"https://en.wikipedia.org/wiki/Soldiers_Memorial_Hospital",
-320781,"CMS3","seaplane_base","Marina le Nautique Water Aerodrome",46.69,-73.898702,1177,"NA","CA","CA-QC","St-Michel-des-Saints","no",,,"CMS3","CMS3",,"https://en.wikipedia.org/wiki/Saint-Michel-des-Saints_(Marina_Le_Nautique)_Water_Aerodrome",
+320781,"CMS3","seaplane_base","Marina le Nautique Water Aerodrome",46.69,-73.898702,1177,"NA","CA","CA-QC","St-Michel-des-Saints","no",,,"CMS3","CMS3",,"https://en.wikipedia.org/wiki/List_of_airports_in_Quebec#Saint-Michel-des-Saints/Port_Saint_Michel_Water_Aerodrome",
 316486,"CMT","small_airport","New Cametá Airport",-2.2468,-49.56,60,"SA","BR","BR-PA","Cametá","no",,"CMT",,,,,
 321889,"CMT2","seaplane_base","Mont-Tremblant (Lac Maskinongé) Seaplane Base",46.087825,-74.608452,790,"NA","CA","CA-QC","Mont-Tremblant","no",,,"CMT2","CMT2",,"https://en.wikipedia.org/wiki/Mont-Tremblant_(Lac_Maskinong%C3%A9)_Water_Aerodrome",
 46498,"CMW3","small_airport","Matawatchan Aerodrome",45.163709,-77.095356,990,"NA","CA","CA-ON","Matawatchan","no",,,"CMW3",,,"https://en.wikipedia.org/wiki/Matawatchan_Aerodrome",
@@ -32902,6 +32904,7 @@
 18165,"IN96","heliport","Memorial Hospital Heliport",40.76359939575195,-86.36109924316406,676,"NA","US","US-IN","Logansport","no",,,"IN96","IN96",,,
 18168,"IN99","small_airport","Donica Field",39.407019,-86.305697,870,"NA","US","US-IN","Morgantown","no",,,"IN99","IN99",,,
 311991,"INE","small_airport","Chinde Airport",-18.59,36.4489,22,"AF","MZ","MZ-Q","Chinde","no",,,,,,,"INE"
+613496,"IO90","heliport","Needles Lighthouse Helipad",50.66228,-1.59181,105,"EU","GB","GB-ENG",,"no",,,"IO90","ENG083",,"https://en.wikipedia.org/wiki/Needles_Lighthouse",
 313294,"IOK","small_airport","Iokea Airport",-8.401,146.277,39,"OC","PG","PG-GPK","Iokea","no",,"IOK",,"IOK",,,
 313299,"IOP","small_airport","Ioma Airport",-8.3614,147.84,95,"OC","PG","PG-NPP","Ioma","no",,"IOP",,"IOMA",,,
 44494,"IQ-0001","small_airport","Al Fathah Air Base",35.135398864746094,43.72520065307617,,"AS","IQ","IQ-TS",,"no",,,,,,,
@@ -63732,7 +63735,7 @@
 348619,"SR-0006","small_airport","Ramnath Agro Airstrip",5.88091,-56.81213,3,"SA","SR","SR-NI","Middenstandspolder","no",,,,,,,
 348620,"SR-0007","small_airport","Hazard Airstrip",5.881552,-56.956718,10,"SA","SR","SR-NI","Oostelijke Polders","no",,,,,,,
 348621,"SR-0008","small_airport","Manglie Airport",5.88444,-56.97911,10,"SA","SR","SR-NI","Nieuw-Nickerie","no",,,,,,,
-598609,"SR-0009","small_airport","Eduard Alexander Gummels Airport",5.863807,-55.189504,49,"SA","SR","SR-PM","Kwatta","yes","SMEG","EAX","SMEG",,"https://eagairport.sr/","https://en.wikipedia.org/wiki/Eduard_Alexander_Gummels_Airport",
+598609,"SR-0009","medium_airport","Eduard Alexander Gummels Airport",5.863807,-55.189504,49,"SA","SR","SR-PM","Kwatta","yes","SMEG","EAX","SMEG",,"https://eagairport.sr/","https://en.wikipedia.org/wiki/Eduard_Alexander_Gummels_Airport",
 314712,"SRL","small_airport","Palo Verde Airport",27.0927,-112.0985,127,"NA","MX","MX-BCS","Mulegé","yes",,"SRL",,"CIB",,"https://en.wikipedia.org/wiki/Palo_Verde_Airport","CIB, PVP, Chivato Bay, San Bruno"
 314728,"SRM","small_airport","Sandringham Airport",-24.0568,139.0821,313,"OC","AU","AU-QLD","Sandringham Station","no",,"SRM",,,,,
 24676,"SRV","small_airport","Stony River 2 Airport",61.7897,-156.589005,230,"NA","US","US-AK","Stony River","yes",,"SRV","SRV","SRV",,"https://en.wikipedia.org/wiki/Stony_River_Airport",
