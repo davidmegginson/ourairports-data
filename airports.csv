@@ -18073,7 +18073,7 @@
 613401,"CA-1335","closed","Stirling (Old Private Field)",44.255166,-77.562586,,"NA","CA","CA-ON","Stirling","no",,,,,,,
 613402,"CA-1336","heliport","Campbellford (Memorial Hospital) Heliport",44.286918,-77.802676,,"NA","CA","CA-ON","Campbellford","no",,,,,,,
 613403,"CA-1337","closed","Cosy Cove Airport",44.487911,-77.270333,,"NA","CA","CA-ON","Tweed","no",,,,,,,
-613404,"CA-1338","closed","Armstrongs Lake Airport",44.986747,-77.000438,,"NA","CA","CA-U-A","Plenva","no",,,,,,,
+613404,"CA-1338","closed","Armstrongs Lake Airport",44.986747,-77.000438,,"NA","CA","CA-ON","Plenva","no",,,,,,,
 613405,"CA-1339","closed","Petawawa Airport",45.919334,-77.310963,,"NA","CA","CA-ON","Petawawa","no",,,,,,,
 613406,"CA-1340","heliport","Deep River (District Hospital) Heliport",46.090677,-77.476123,,"NA","CA","CA-ON","Deep River","no",,,,,,,
 613407,"CA-1341","closed","McCann Island Airport",44.376248,-77.821934,,"NA","CA","CA-ON","Campbellford","no",,,,,,,
@@ -18096,6 +18096,7 @@
 613498,"CA-1370","heliport","Mirabel Hélico Support Heliport",45.701717,-73.960891,,"NA","CA","CA-QC","Montreal","no",,,,"CMS5",,,
 613499,"CA-1371","heliport","Héli-Fix Heliport",45.715075,-73.93496,,"NA","CA","CA-QC","Montreal","no",,,,"CHF6",,,
 613500,"CA-1372","heliport","Verger des Cèdres Heliport",45.531131,-74.044326,,"NA","CA","CA-QC","St-Joseph-du-Lac","no",,,,"CVC3",,,
+613504,"CA-1373","seaplane_base","Gogama Water Aerodrome",47.672,-81.713,1142,"NA","CA","CA-ON","Gogama","no",,,,"NB6",,,
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -20179,12 +20180,12 @@
 1286,"CNA3","small_airport","Barrie Executive Airport",44.407066,-79.731655,963,"NA","CA","CA-ON","Barrie","no",,,"CNA3","CNA3",,"https://en.wikipedia.org/wiki/Springwater_(Barrie_Airpark)","NA3, Springwater Barrie Airpark"
 1287,"CNA4","small_airport","Emsdale Airport",45.546196,-79.344233,1150,"NA","CA","CA-ON","Katrine","no",,,"CNA4","CNA4",,"https://en.wikipedia.org/wiki/Emsdale_Airport","NA4"
 1288,"CNA5","heliport","Uxbridge (Cottage Hospital) Heliport",44.1024562729,-79.1285777092,900,"NA","CA","CA-ON","Uxbridge","no",,,"CNA5","CNA5",,,"NA5"
-1290,"CNA9","small_airport","Tomvale Airport",44.916528,-76.936655,890,"NA","CA","CA-ON","Arioch","no",,,"CNA9","CNA9",,"https://en.wikipedia.org/wiki/Plevna/Tomvale_Airport","NA9, Plevna"
+1290,"CNA9","small_airport","Tomvale Airport",44.916528,-76.936655,890,"NA","CA","CA-ON","Ardoch","no",,,"CNA9","CNA9",,"https://en.wikipedia.org/wiki/Plevna/Tomvale_Airport","Plevna"
 1291,"CNB2","heliport","Bolton Heliport",43.8521607791,-79.6948215365,700,"NA","CA","CA-ON","Bolton","no",,,"CNB2","CNB2",,,"NB2"
 298384,"CNB3","heliport","North Bay Regional Health Centre Helipad",46.334854,-79.495869,715,"NA","CA","CA-ON","North Bay","no",,,"CNB3","CNB3",,,
-1292,"CNB4","heliport","Cobourg (Northumberland Hills Hospital) Heliport",43.97719955444336,-78.19999694824219,343,"NA","CA","CA-ON","Cobourg","no",,,"CNB4","CNB4",,,"NB4"
-28162,"CNB5","seaplane_base","Arnprior Seaplane Base",45.407501,-76.359703,330,"NA","CA","CA-ON","Arnprior","no",,,"CNB5","CNB5",,"https://en.wikipedia.org/wiki/Arnprior_Water_Aerodrome",
-28327,"CNB7","seaplane_base","Moosonee Seaplane Base",51.266701,-80.650002,,"NA","CA","CA-ON",,"no",,,"CNB7","CNB7",,"https://en.wikipedia.org/wiki/Moosonee_Water_Aerodrome",
+1292,"CNB4","heliport","Northumberland Hills Hospital Heliport",43.977259,-78.199731,343,"NA","CA","CA-ON","Cobourg","no",,,"CNB4","CNB4","https://nhh.ca/","https://en.wikipedia.org/wiki/List_of_heliports_in_Canada#Cobourg_(Northumberland_Hills_Hospital)",
+28162,"CNB5","seaplane_base","Arnprior Seaplane Base",45.407781,-76.360664,330,"NA","CA","CA-ON","Arnprior","no",,,"CNB5","CNB5",,"https://en.wikipedia.org/wiki/Arnprior_Water_Aerodrome","NB5"
+28327,"CNB7","seaplane_base","Moosonee Seaplane Base",51.259479,-80.655389,,"NA","CA","CA-ON","Moosonee","no",,,"CNB7","CNB7",,"https://en.wikipedia.org/wiki/Moosonee_Water_Aerodrome","NB7"
 28431,"CNB8","seaplane_base","Sudbury/Ramsey Lake Seaplane Base",46.48,-80.985298,810,"NA","CA","CA-ON",,"no",,,"CNB8","CNB8",,"https://en.wikipedia.org/wiki/Sudbury/Ramsey_Lake_Water_Aerodrome",
 508467,"CNC2","heliport","Cornwall (DEV Centre) Heliport",45.027671,-74.679447,185,"NA","CA","CA-ON","Cornwall","no",,,"CNC2",,,,
 1294,"CNC3","medium_airport","Brampton-Caledon Airport",43.7603,-79.875,935,"NA","CA","CA-ON",,"no",,,"CNC3","CNC3",,"https://en.wikipedia.org/wiki/Brampton_Airport","NC3"
@@ -21488,7 +21489,7 @@
 1888,"CYRJ","medium_airport","Roberval Airport",48.519665,-72.265735,586,"NA","CA","CA-QC","Roberval","yes","CYRJ","YRJ","CYRJ",,,"https://en.wikipedia.org/wiki/Roberval_Airport",
 1889,"CYRL","medium_airport","Red Lake Airport",51.066898345947266,-93.79309844970703,1265,"NA","CA","CA-ON","Red Lake","yes","CYRL","YRL","CYRL",,,"https://en.wikipedia.org/wiki/Red_Lake_Airport",
 1890,"CYRM","small_airport","Rocky Mountain House Airport",52.4296989441,-114.903999329,3244,"NA","CA","CA-AB","Rocky Mountain House","no","CYRM","YRM","CYRM",,,"https://en.wikipedia.org/wiki/Rocky_Mountain_House_Airport","YRM"
-1891,"CYRO","medium_airport","Ottawa / Rockcliffe Airport",45.460496,-75.644001,188,"NA","CA","CA-ON","Ottawa","yes","CYRO","YRO","CYRO","CYRO","http://www.rfc.ca/","https://en.wikipedia.org/wiki/Ottawa/Rockcliffe_Airport","YRO"
+1891,"CYRO","medium_airport","Ottawa / Rockcliffe Airport",45.460496,-75.644001,188,"NA","CA","CA-ON","Ottawa","no","CYRO","YRO","CYRO","CYRO","http://www.rfc.ca/","https://en.wikipedia.org/wiki/Ottawa/Rockcliffe_Airport","YRO"
 1892,"CYRP","medium_airport","Ottawa / Carp Airport",45.3191986084,-76.0222015381,382,"NA","CA","CA-ON","Ottawa","no",,,"CYRP","YRP","http://www.cyrp.ca/","https://en.wikipedia.org/wiki/Ottawa/Carp_Airport","YRP"
 1893,"CYRQ","medium_airport","Trois-Rivières Airport",46.35279846191406,-72.67939758300781,199,"NA","CA","CA-QC","Trois-Rivières","no","CYRQ","YRQ","CYRQ",,,"https://en.wikipedia.org/wiki/Trois-Rivi%C3%A8res_Airport",
 1894,"CYRS","small_airport","Red Sucker Lake Airport",54.167198,-93.557198,729,"NA","CA","CA-MB","Red Sucker Lake","yes","CYRS","YRS","CYRS",,,"https://en.wikipedia.org/wiki/Red_Sucker_Lake_Airport",
@@ -30662,6 +30663,7 @@
 601166,"GR-0108","heliport","Sani Resort Helicopter Landing Spot",40.100461,23.310443,,"EU","GR","GR-B",,"no",,,,,,,
 604508,"GR-0109","medium_airport","(*)Kasteli Hellenic Air Force Base",35.191341,25.326588,1180,"EU","GR","GR-M","Kasteli","no","LGTL",,,,,"https://en.wikipedia.org/wiki/Kasteli_Airport#History_as_an_Air_Force_Base",
 607799,"GR-0110","closed","Old Paros National Airport",37.010581,25.12879,,"EU","GR","GR-L",,"no",,,,,,"https://en.wikipedia.org/wiki/Old_Paros_National_Airport","LGPA, PAS"
+613506,"GR-0111","heliport","Ano Poroia Heliport",41.26838,23.028099,608,"EU","GR","GR-B","Ano Poroia","no",,,,,,,
 311387,"GRC","small_airport","Grand Cess Airport",4.571,-8.2076,28,"AF","LR","LR-GK","Grand Cess","no",,"GRC",,,,,
 342429,"GS-0001","heliport","Grytviken Emergency Helipad",-54.2824,-36.5095,27,"AN","GS","GS-U-A","Grytviken","no",,,,,,,
 42230,"GT-0001","small_airport","Chiquimula Airport",14.83092,-89.520938,1484,"NA","GT","GT-CQ","Chiquimula","no",,"CIQ","MGCQ",,,"https://en.wikipedia.org/wiki/Chiquimula_Airport",
@@ -54934,6 +54936,7 @@
 609008,"PT-0165","small_airport","Pista Agricola de Azambuja",39.065756,-8.857362,15,"EU","PT","PT-11","Azambuja","no",,,,,,,
 611531,"PT-0166","heliport","Quinta do Tagus Helipad",38.672603,-9.215321,367,"EU","PT","PT-15","Monte de Caparica, Almada","no",,,,,,,
 611533,"PT-0167","heliport","Setúbal Heliport",38.529507,-8.894976,13,"EU","PT","PT-15","Setúbal","no",,,,,,,
+613505,"PT-0168","heliport","Troia Naval Base Heliport",38.473402,-8.872302,34,"EU","PT","PT-15","Soltroia","no",,,,,,,
 5499,"PTKK","large_airport","Chuuk International Airport",7.46187,151.843002,11,"OC","FM","FM-TRK","Weno Island","yes","PTKK","TKK","PTKK","TKK","https://tci.gov.fm/civilaviation/chuuk.html","https://en.wikipedia.org/wiki/Chuuk_International_Airport","Erhart Aten International Airport"
 5500,"PTPN","medium_airport","Pohnpei International Airport",6.985082,158.20992,10,"OC","FM","FM-PNI","Pohnpei Island","yes","PTPN","PNI","PTPN","PNI","http://www.ppa.fm/en/","https://en.wikipedia.org/wiki/Pohnpei_International_Airport","Ponape"
 5501,"PTRO","large_airport","Roman Tmetuchl International Airport",7.366965,134.544085,176,"OC","PW","PW-004","Babelthuap Island","yes","PTRO","ROR","PTRO","ROR","https://palau-airport.com","https://en.wikipedia.org/wiki/Palau_International_Airport","Babelthuap Airport, Palau International Airport"
