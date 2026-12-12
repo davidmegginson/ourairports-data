@@ -674,7 +674,7 @@
 7169,"0FD9","small_airport","Joy Farms Airport",30.652099609375,-86.1093978881836,290,"NA","US","US-FL","Defuniak Springs","no",,,"0FD9","0FD9",,,
 7170,"0FL0","small_airport","Harper's Fly-In Ranch Airport",26.707834,-81.175549,30,"NA","US","US-FL","Clewiston","no",,,"0FL0","0FL0",,,
 596703,"0FL1","heliport","Tampa General Hospital South Helipad",27.93805,-82.460367,97,"NA","US","US-FL","Tampa","no",,,"0FL1","0FL1",,,
-7172,"0FL2","seaplane_base","Alligator Drink Seaplane Base",28.787799835205078,-81.16419982910156,19,"NA","US","US-FL","Geneva","no",,,"0FL2","0FL2",,,
+7172,"0FL2","seaplane_base","Alligator Drink Seaplane Base",28.7878,-81.1642,19,"NA","US","US-FL","Geneva","no",,,"0FL2","0FL2",,,
 7173,"0FL3","heliport","Old Town Ems Heliport",29.602800369262695,-82.98169708251953,25,"NA","US","US-FL","Old Town","no",,,"0FL3","0FL3",,,
 7174,"0FL4","closed","Jackson Heliport",30.704999,-85.378304,110,"NA","US","US-FL","Alford","no",,,,,,,
 7175,"0FL5","closed","Lake Conway South Seaplane Base",28.458599,-81.349701,80,"NA","US","US-FL","Belle Isle","no",,,,,,,"0FL5"
@@ -11146,7 +11146,7 @@
 16379,"AR92","heliport","Unity Health Harris Medical Center Heliport",35.609766,-91.26446,225,"NA","US","US-AR","Newport","no",,,"AR92","AR92",,,"Harris Hospital and Clinic Heliport"
 16380,"AR93","small_airport","Ark-Mo Airport",36.48613,-90.27755,308,"NA","US","US-AR","Pollard","no",,,"AR93","AR93",,,
 16382,"AR95","heliport","Arkansas Methodist Hospital Heliport",36.050899505615234,-90.49819946289062,326,"NA","US","US-AR","Paragould","no",,,"AR95","AR95",,,
-16383,"AR97","small_airport","Chael Airport",35.22010040283203,-92.49649810791016,320,"NA","US","US-AR","Wooster","no",,,"AR97","AR97",,,
+16383,"AR97","closed","Chael Airport",35.21996,-92.498988,320,"NA","US","US-AR","Wooster","no",,,,,,,"AR97"
 301707,"ARP","small_airport","Aragip Airport",-9.88333333333,149.483333333,1750,"OC","PG","PG-MBA",,"no",,"ARP",,"AGP",,,
 32422,"AS-0001","closed","Tau Airport",-14.23178,-169.51101,185,"OC","AS","AS-MA","Tau","no",,,,,,"https://en.wikipedia.org/wiki/Tau_Airport","TAV, TAV, HI36"
 598948,"AS04","small_airport","Hubbards Airport",34.566206,-90.998872,183,"NA","US","US-AR","Marvell","no",,,"AS04","AS04",,,
@@ -20127,6 +20127,7 @@
 611511,"CN-0515","small_airport","Suining Anju Airport",30.394385,105.424785,,"AS","CN","CN-51","Suining","no",,,,,,,"Suining"
 611591,"CN-0516","closed","Hengyang Bajialing Airport / Airbase",26.90529,112.628038,,"AS","CN","CN-43","Zhuhui District","no",,,,,,"https://en.wikipedia.org/wiki/Hengyang_Bajialing_Airport","ZGHY, HNY"
 611607,"CN-0517","small_airport","Military Test Base",42.108419,87.151419,,"AS","CN","CN-65",,"no",,,,,,,
+613520,"CN-0518","heliport","Huangpu GHM Heliport",23.05483,113.525254,4,"AS","CN","CN-44","Guangzhou","no",,,,,"https://www.eguangzhou.gov.cn/gztieswithhkmacao/content/post_28531.html",,
 43974,"CN-JNZ","medium_airport","Sanshilipu Air Base",39.289671,121.762195,,"AS","CN","CN-21","Dalian (Jinzhou)","no",,,,,,,"Shilipu"
 16821,"CN01","heliport","Mendocino Coast District Hospital Heliport",39.431876,-123.799621,108,"NA","US","US-CA","Fort Bragg","no",,,"CN01","CN01",,,
 45313,"CN02","heliport","San Francisco VA Medical Center Heliport",37.783331,-122.506389,350,"NA","US","US-CA","San Francisco","no",,,"CN02","CN02",,,
@@ -23380,6 +23381,7 @@
 312615,"DZ-0054","closed","Skikda Airport",36.8641,6.9516,27,"AF","DZ","DZ-21","Skikda","no",,,,,,"https://en.wikipedia.org/wiki/Skikda_Airport","DABP, SKI, Philippeville Airfield"
 602984,"DZ-0055","small_airport","Tinzaouten North Airport",20.056657,3.026991,,"AF","DZ","DZ-58",,"no",,,,"DATZ",,,
 608119,"DZ-0056","heliport","1st November University Hospital Heliport",35.701086,-0.582824,459,"AF","DZ","DZ-31","Oran","no",,,,,"http://www.ehuoran.dz/",,
+613522,"DZ-0057","heliport","Dr. Amir Mohamed Benaissa Military Hospital Heliport",35.670321,-0.670802,430,"AF","DZ","DZ-31",,"no",,,,,,,
 17156,"E07","small_airport","Tatum Airport",33.2611999512,-103.277000427,3986,"NA","US","US-NM","Tatum","no",,,"18T","18T",,"https://en.wikipedia.org/wiki/Tatum_Airport","NM18, E07"
 17157,"E20","seaplane_base","Lake Berryessa Seaplane Base",38.550979,-122.227682,440,"NA","US","US-CA","Napa","no",,,,"E20",,,
 17159,"E32","small_airport","Lindrith Airpark",36.29140090942383,-107.05599975585938,7202,"NA","US","US-NM","Lindrith","no",,,"E32","E32",,,
@@ -24045,13 +24047,13 @@
 30985,"EE-0002","closed","Haapsalu Air Base",58.911098,23.488899,69,"EU","EE","EE-57","Haapsalu","no",,,,,,"https://en.wikipedia.org/wiki/Tokhaapsalu","EEHU, Tokhaapsalu Air Base"
 43200,"EE-0003","closed","Nässuma Airstrip",58.2836,22.817801,,"EU","EE","EE-74","Nässuma","no",,,,,,,
 299535,"EE-0004","closed","Jägala Highway Strip",59.397778,25.290556,150,"EU","EE","EE-37","Partsaare","no",,,,,,,
-321322,"EE-0005","seaplane_base","Roomassaare Seaplane Base",58.213254,22.50854,,"EU","EE","EE-74","Kuressaare","no",,,,"EE0005",,,
+321322,"EE-0005","seaplane_base","Roomassaare Seaplane Base",58.213254,22.50854,,"EU","EE","EE-74","Kuressaare","no",,,,,,,
 323980,"EE-0006","closed","Piirissaar Airfield",58.378889,27.523333,105,"EU","EE","EE-7B","Piirissaar","no",,,,,,"https://en.wikipedia.org/wiki/Piirissaare_Airfield","EEPR"
 329150,"EE-0007","closed","Kagul Air Base",58.3121457,22.2644062,,"EU","EE","EE-74",,"no",,,,,,"http://ru.wikipedia.org/Бомбардировки Берлина советской авиацией в 1941 году",
 333440,"EE-0008","closed","Lasnamäe Airfield",59.45,24.86333,,"EU","EE","EE-37","Tallinn","no",,,,,,"https://en.wikipedia.org/wiki/Lasnam%C3%A4e_Airfield",
 343880,"EE-0009","closed","Avaste Airfield",58.707634,24.221667,84,"EU","EE","EE-70","Avaste","no",,,,,,"https://en.wikipedia.org/wiki/Avaste_Airfield",
-505154,"EE-0010","small_airport","Kaavi Airfield",57.984603,22.195027,,"EU","EE","EE-74","Kaavi","no",,,,"EE0010",,,
-517877,"EE-0011","small_airport","Piibe Airfield",59.40601,25.26657,,"EU","EE","EE-37",,"no",,,,"EE0011",,,"Regalia Aeroklub"
+505154,"EE-0010","small_airport","Kaavi Airfield",57.985318,22.195017,10,"EU","EE","EE-74","Kaavi","no",,,,,,,
+517877,"EE-0011","small_airport","Piibe Airfield",59.405552,25.267896,,"EU","EE","EE-37",,"no",,,,,,,"Regalia Aeroklub"
 538412,"EE-0012","heliport","Tallinn Hospital Helipad",59.396414,24.702914,,"EU","EE","EE-37","Tallinn","no",,,,,,,
 538842,"EE-0013","heliport","Kuressaare Hospital Helipad",58.252856,22.468708,,"EU","EE","EE-74","Kuressaare","no",,,,,,,
 538843,"EE-0014","heliport","Hiiumaa Hospital Helipad",58.999432,22.756878,,"EU","EE","EE-39","Kärdla","no",,,,,,,
@@ -28931,7 +28933,7 @@
 35149,"GB-0003","closed","Alexandra Park Aerodrome",53.436401,-2.2502,105,"EU","GB","GB-ENG","Manchester, Greater Manchester","no",,,,,,"https://en.wikipedia.org/wiki/Alexandra_Park_Aerodrome",
 39560,"GB-0004","heliport","RAF Molesworth",52.386867,-0.425613,,"EU","GB","GB-ENG","Huntingdon, Cambridgeshire","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Molesworth",
 42268,"GB-0005","small_airport","Kirkbride Airfield",54.882099,-3.204731,16,"EU","GB","GB-ENG","Wigton, Cumbria","no",,,,,"http://kirkbrideairfield.weebly.com/",,"RAF Kirkbride, EGZF, EG37, EG60"
-44081,"GB-0006","small_airport","Draycot Farm Aerodrome",51.493401,-1.74382,498,"EU","GB","GB-ENG","Swindon, Wiltshire","no",,,,,,,
+44081,"GB-0006","small_airport","Draycot Farm Aerodrome",51.493401,-1.74382,498,"EU","GB","GB-ENG","Swindon, Wiltshire","no",,,,"GB0006","http://www.draycotaerodrome.com/",,
 45167,"GB-0007","small_airport","Enstone Aerodrome",51.928167,-1.4285,550,"EU","GB","GB-ENG","Chipping Norton, Oxfordshire","no","EGTN",,"EGTN",,"http://www.enstoneaerodrome.co.uk/","https://en.wikipedia.org/wiki/Enstone_Airfield",
 46501,"GB-0008","small_airport","Causeway Airfield",55.058817,-6.58439,33,"EU","GB","GB-NIR","Coleraine, Londonderry","no",,,,,,,
 299582,"GB-0009","small_airport","Aboyne Airfield",57.075003,-2.839832,463,"EU","GB","GB-SCT","Aboyne, Aberdeenshire","no",,,,,"https://www.deesideglidingclub.co.uk/",,"EGZM"
@@ -28970,7 +28972,7 @@
 307392,"GB-0042","small_airport","Lower Upham Airfield",50.972508,-1.248493,203,"EU","GB","GB-ENG","Southampton, Hampshire","no",,,,,"https://www.solentflight.co.uk/",,"Bishops Waltham, Phoenix Farm, Solent Flight"
 331364,"GB-0043","closed","RAF Dallachy Air Base",57.656957,-3.065902,,"EU","GB","GB-SCT","Fochabers, Moray","no",,,,,,,
 307395,"GB-0044","small_airport","Lower Upham Farm Aerodrome",51.496695,-1.712708,450,"EU","GB","GB-ENG","Marlborough, Wiltshire","no",,,,,,,
-307401,"GB-0045","small_airport","Clench Common Airfield",51.390238,-1.733427,623,"EU","GB","GB-ENG","Marlborough, Wiltshire","no",,,,,"https://www.gsaviation.co.uk/airfield-information/",,"GS Aviation, EG20"
+307401,"GB-0045","small_airport","Clench Common Airfield",51.390238,-1.733427,623,"EU","GB","GB-ENG","Marlborough, Wiltshire","no",,,,"GB0045","https://www.gsaviation.co.uk/airfield-information/",,"GS Aviation, EG20"
 307406,"GB-0046","small_airport","Keyston Airfield",52.367395,-0.478239,230,"EU","GB","GB-ENG","Huntingdon, Cambridgeshire","no",,,,,,,
 307624,"GB-0047","small_airport","Northrepps Aerodrome",52.893807,1.32106,181,"EU","GB","GB-ENG","Cromer, Norfolk","no",,,,,"http://www.northreppsaerodrome.co.uk/","https://en.wikipedia.org/wiki/Northrepps_Aerodrome",
 307412,"GB-0048","small_airport","Easter Airfield",57.753343,-3.94279,22,"EU","GB","GB-SCT","Tain, Ross","no",,,,,,,
@@ -29337,7 +29339,7 @@
 320499,"GB-0409","small_airport","Skydive Strathallan",56.324852,-3.746366,120,"EU","GB","GB-SCT","Auchterarder, Perth and Kinross","no",,,,,"http://skydivestrathallan.co.uk",,
 320500,"GB-0410","small_airport","Tandragee Airstrip",54.3865651,-6.4001751,,"EU","GB","GB-NIR","Craigavon","no",,,,,"http://kernanaviation.co.uk",,
 320506,"GB-0411","small_airport","Husbands Bosworth Airfield",52.438656,-1.041789,525,"EU","GB","GB-ENG","Lutterworth, Leicestershire","no",,,,,,,"Gliding Centre, RAF Husbands Bosworth"
-320507,"GB-0412","small_airport","Membury Airfield",51.479812,-1.560453,,"EU","GB","GB-ENG","Hungerford, Berkshire","no",,,,,,,"RAF Membury"
+320507,"GB-0412","small_airport","Membury Airfield",51.479812,-1.560453,,"EU","GB","GB-ENG","Hungerford, Berkshire","no",,,,"GB0412",,,"RAF Membury"
 320508,"GB-0413","small_airport","Nether Huntlywood Airstrip",55.676638,-2.60787,,"EU","GB","GB-SCT",,"no",,,,,,,
 320548,"GB-0414","small_airport","RAF Weston-on-the-Green",51.878712,-1.218775,282,"EU","GB","GB-ENG","Bicester, Oxfordshire","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Weston-on-the-Green","Weston-on-the-Green"
 320551,"GB-0415","small_airport","RAF Keevil",51.3129023,-2.111585,,"EU","GB","GB-ENG","Keevil","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Keevil",
@@ -34331,6 +34333,7 @@
 610598,"IT-1017","heliport","elisuperficie Lauriano",45.167152,7.984883,,"EU","IT","IT-21","Comune di Lauriano","no",,,,,,,
 610600,"IT-1018","heliport","Ferrero Heliport",45.049308,7.773791,1844,"EU","IT","IT-21","Pino Torinese, (TO)","no",,,,,,,
 610602,"IT-1019","closed","Elisuperficie Pininfarina",44.970521,7.765167,,"EU","IT","IT-25","Comune di Cambiano","no",,,,,,,
+613508,"IT-1020","heliport","Aremogna",41.820455,14.03748,,"EU","IT","IT-65",,"no",,,,,,,
 35275,"IT-TQR","heliport","San Domino Island Heliport",42.117775,15.490655,121,"EU","IT","IT-75","Tremiti Islands","yes","LINI","TQR","LINI",,"https://alidaunia.it/company-pages/en/apulian-heli-network","https://de.wikipedia.org/wiki/Heliport_San_Domino",
 308235,"ITK","small_airport","Itokama Airport",-9.201527,148.264261,2563,"OC","PG","PG-NPP","Itokama","no",,"ITK","AYIK","ITK",,,
 316549,"IVI","small_airport","Viveros Island Airport",8.4693,-79.0016,100,"NA","PA","PA-8","Isla Viveros","no",,"IVI",,,,,
@@ -58337,6 +58340,7 @@
 318069,"SD-0028","closed","Wad Medani Airport",14.383451,33.526679,1350,"AF","SD","SD-07","Wad Medani","no",,,,,,"https://en.wikipedia.org/wiki/Wad_Medani_Airport","HSWD, HSWD, DNI"
 594843,"SD-0029","small_airport","Sennar Sugar Factory Airfield",13.76607,33.42155,1470,"AF","SD","SD-25","Barqu","no",,,,,,,
 594844,"SD-0030","heliport","Wad Madani Heliport",14.40665,33.53447,1322,"AF","SD","SD-07","Wad Madani","no",,,,,,,
+613523,"SD-0031","heliport","Jabal Awliya Heliport",15.210278,32.508846,1256,"AF","SD","SD-08","Al Gutaina","no",,,,,,"https://en.wikipedia.org/wiki/Jabal_Awliya#Jabal_Awliya_Airport",
 24498,"SD00","small_airport","MJ Aviation II Airport",42.679885,-96.699218,1115,"NA","US","US-SD","Elk Point","no",,,,"SD00",,,
 24499,"SD01","small_airport","MJ Aviation Airport I",43.89971,-98.11102,1305,"NA","US","US-SD","Letcher","no",,,,"SD01",,,
 337231,"SD02","closed","Mogensmark Heliport",45.1843,-96.78121,1283,"NA","US","US-SD","Twin Brooks","no",,,,,,,"SD02"
@@ -66352,6 +66356,10 @@
 611177,"TR-0361","heliport","Bozyazi Port Helipad",36.097528,32.936774,,"AS","TR","TR-33",,"no",,,,,,,
 611178,"TR-0362","heliport","Mut Ömerağa Firefighting Heliport",36.744381,33.3731,,"AS","TR","TR-33",,"no",,,,,,,
 611779,"TR-0363","heliport","Kırklareli Helibase",41.716074,27.247145,563,"AS","TR","TR-39","Kırklareli","no",,,,,,,
+613510,"TR-0364","heliport","Tofaş Helipad",40.262214,29.060869,,"AS","TR","TR-16",,"no",,,,,,,
+613511,"TR-0365","heliport","Smnmez Airlines Inc. Helipad",40.257522,29.064673,,"AS","TR","TR-U-A",,"no",,,,,,,
+613512,"TR-0366","heliport","Yıldırım Municipality Directorate of Technical Affairs Helipad",40.189178,29.160258,,"AS","TR","TR-16",,"no",,,,,,,
+613514,"TR-0367","heliport","Bursa Acibadem Hospital Helipad",40.212666,28.976279,,"AS","TR","TR-U-A",,"no",,,,,,,
 43074,"TRPG","large_airport","John A. Osborne Airport",16.791835,-62.193204,550,"NA","MS","MS-SP","Gerald's Park","yes","TRPG","MNI","TRPG",,,"https://en.wikipedia.org/wiki/John_A._Osborne_Airport","Gerald's Airport, Brades"
 25017,"TS00","small_airport","Fuller Airport",32.787314,-97.180499,490,"NA","US","US-TX","Fort Worth","no",,,"TS00","TS00",,,
 25019,"TS02","small_airport","One Sixty Four Place Airport",33.119598388671875,-98.23059844970703,1200,"NA","US","US-TX","Jacksboro","no",,,"TS02","TS02",,,
@@ -81145,6 +81153,7 @@
 606159,"UZ-0166","heliport","Jizzakh Military Heliport",40.08628,67.90183,1191,"AS","UZ","UZ-JI","Jizzakh","no",,,,,,,"UT8FW"
 607133,"UZ-0167","heliport","Karakalpakia Heliport",44.77798,56.19314,397,"AS","UZ","UZ-QR","Karakalpakia","no",,,,,,,
 607748,"UZ-0168","heliport","NMMC Heliport",40.15125,65.342393,1117,"AS","UZ","UZ-NW","Karmana","no",,,,,"https://ngmk.org/en/",,"Navoi, Кармана, Навои"
+613521,"UZ-0169","small_airport","Kunkhodzha Airport",43.071871,58.51909,366,"AS","UZ","UZ-QR","Elobod","no",,,,,,,
 26427,"UZ-UT73","small_airport","Maymanak Airport",39.137798,65.165298,1047,"AS","UZ","UZ-QA","Maynanak","no",,,,"UT73",,,
 26429,"UZ-UT77","small_airport","Kungirot Airport",43.082662,58.885077,180,"AS","UZ","UZ-QR","Kungirot","no",,,,"UT77",,,"Kungrad"
 313332,"UZM","small_airport","Hope Bay Aerodrome",68.156,-106.618,150,"NA","CA","CA-NU","Hope Bay","no",,"UZM",,"CHB3",,"https://en.wikipedia.org/wiki/Hope_Bay_Aerodrome",
