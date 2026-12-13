@@ -9870,7 +9870,7 @@
 35353,"AF-0002","small_airport","Dehdadi Airport",36.646099,67.032303,1378,"AS","AF","AF-BAL","Dehdadi","no",,,,,,,"Camp Shaheen"
 35354,"AF-0003","small_airport","Charikar Airport",35.142523,69.304742,5569,"AS","AF","AF-KAP","Golbahar","no",,,,,,,
 35355,"AF-0004","closed","Dostmohammadkhan Kalay Airport",31.043942,64.153919,2333,"AS","AF","AF-HEL","Dostmohammadkhan Kalay","no",,,,,,,
-341243,"AF-0006","small_airport","Mohammad Agha Wuluswali Airport",34.171971,69.035309,,"AS","AF","AF-LOW","Mohammad Agha","no",,,,,,,
+341243,"AF-0006","small_airport","Mohammad Agha Wuluswali Airport",34.171971,69.035309,,"AS","AF","AF-LOG","Mohammad Agha","no",,,,,,,
 341247,"AF-0007","heliport","Forward Operating Base Bostick Heliport",35.208583,71.523219,,"AS","AF","AF-KNR","Naray","no",,,,,,,
 341248,"AF-0008","heliport","Camp Qargha North Heliport",34.548535,69.06869,,"AS","AF","AF-KAB","Kabul","no",,,,,,,"Camp Phoenix"
 341249,"AF-0009","heliport","Camp Qargha South Heliport",34.539752,69.071963,,"AS","AF","AF-KAB","Kabul","no",,,,,,,"Camp Phoenix"
@@ -9885,7 +9885,7 @@
 35366,"AF-0018","closed","Sarhawdza Landing Zone Airport",33.159585,68.821332,7060,"AS","AF","AF-PKA","Sharana","no",,,,,,,"AF12"
 35370,"AF-0019","heliport","Toorghodi Heliport",35.222198,62.2906,2600,"AS","AF","AF-HER","Kara Tapa","no","OATD",,,,,,
 35371,"AF-0020","small_airport","Andkhoy Airport",36.942659,65.206746,900,"AS","AF","AF-FYB","Andkhoy","no","OAAK",,"OAAK",,,,"Andkhoi"
-35375,"AF-0021","small_airport","Logar Airport",33.9865,69.023102,6333,"AS","AF","AF-LOW",,"no","OALG",,"OALG",,,,
+35375,"AF-0021","small_airport","Logar Airport",33.9865,69.023102,6333,"AS","AF","AF-LOG",,"no","OALG",,"OALG",,,,
 35376,"AF-0022","small_airport","Lal (Sarjangal) Airport",34.506716,66.298068,9220,"AS","AF","AF-GHO","Lal","no",,,"OALL",,,,
 35377,"AF-0023","small_airport","Muqur Airport",32.879601,67.848602,6600,"AS","AF","AF-GHA","Muqur","no","OAMK",,"OAMK",,,,
 35380,"AF-0024","small_airport","Panjab Airport",34.391726,67.020445,8800,"AS","AF","AF-BAM","Panjab","no","OAPJ",,"OAPJ",,,,"Panyab, Panjao, Pan Jao"
@@ -9895,7 +9895,7 @@
 35359,"AF04","small_airport","Helmand Airport",30.303216,61.868904,,"AS","AF","AF-NIM","Tofangca","no",,,,"AF04",,,
 35360,"AF06","small_airport","Khwaja Ghar North Airport",37.071098,69.495003,1645,"AS","AF","AF-TAK","Khwaja Ghar","no",,,,,,,"Khvej Ghar North"
 35361,"AF07","small_airport","Khwaja Ghar South Airport",37.061623,69.487765,1645,"AS","AF","AF-TAK","Khwaja Ghar","no",,,,,,,"Khvej Ghar South"
-35362,"AF08","small_airport","Kutub Khel Airport",34.192902,69.135696,6273,"AS","AF","AF-LOW","Kutub Khel","no",,,,,,,"Kotubkhel"
+35362,"AF08","small_airport","Kutub Khel Airport",34.192902,69.135696,6273,"AS","AF","AF-LOG","Kutub Khel","no",,,,,,,"Kotubkhel"
 35363,"AF09","small_airport","Nayak Airport",34.687099,66.893204,8650,"AS","AF","AF-BAM","Yakawlang","no",,,,,,,
 35367,"AF13","small_airport","Shebartu Landing Zone Airport",34.778601,67.489557,10490,"AS","AF","AF-BAM","Bum-e Shebar","no",,,,,,,"Sheber Too"
 35368,"AF14","small_airport","Tapa Airport",32.745098,62.598701,2622,"AS","AF","AF-FRA","Farah Rud","no",,,,,,,
@@ -28540,7 +28540,7 @@
 29599,"FYON","small_airport","Okahandja Airstrip",-22.013900756835938,16.897499084472656,4321,"AF","NA","NA-OD","Okahandja","no",,,"FYON",,,,
 29600,"FYOO","small_airport","Okaukuejo Airport",-19.1492,15.9119,3911,"AF","NA","NA-KU","Okaukuejo","no","FYOO","OKF","FYOO",,,"https://en.wikipedia.org/wiki/Okaukuejo_Airport",
 318394,"FYOP","small_airport","Opuwa Airport",-18.056022,13.852061,3770,"AF","NA","NA-KU","Opuwa","no","FYOP","OPW","FYOP",,,"https://en.wikipedia.org/wiki/Opuwa_Airport",
-315376,"FYOS","small_airport","Oshakati Airport",-17.797,15.6993,3616,"AF","NA","NA-ON","Oshakati","no","FYOS","OHI","FYOS",,,"https://en.wikipedia.org/wiki/Oshakati_Airport",
+315376,"FYOS","small_airport","Oshakati Airport",-17.797,15.6993,3616,"AF","NA","NA-ON","Oshakati","no","FYOS",,"FYOS",,,"https://en.wikipedia.org/wiki/Oshakati_Airport","OHI"
 29608,"FYOU","small_airport","Operet Airport",-18.609399795532227,17.149700164794922,3625,"AF","NA","NA-OT","Operet","no",,,"FYOU",,,,
 29610,"FYOW","small_airport","Otjiwarongo Airport",-20.433012,16.660801,4859,"AF","NA","NA-OD","Otjiwarongo","no","FYOW","OTJ","FYOW",,,"https://en.wikipedia.org/wiki/Otjiwarongo_Airport",
 29612,"FYPO","small_airport","Pokweni Glider Airport",-23.649999618530273,17.729999542236328,4177,"AF","NA","NA-HA",,"no",,,"FYPO",,,,
@@ -28972,7 +28972,7 @@
 307392,"GB-0042","small_airport","Lower Upham Airfield",50.972508,-1.248493,203,"EU","GB","GB-ENG","Southampton, Hampshire","no",,,,,"https://www.solentflight.co.uk/",,"Bishops Waltham, Phoenix Farm, Solent Flight"
 331364,"GB-0043","closed","RAF Dallachy Air Base",57.656957,-3.065902,,"EU","GB","GB-SCT","Fochabers, Moray","no",,,,,,,
 307395,"GB-0044","small_airport","Lower Upham Farm Aerodrome",51.496695,-1.712708,450,"EU","GB","GB-ENG","Marlborough, Wiltshire","no",,,,,,,
-307401,"GB-0045","small_airport","Clench Common Airfield",51.390238,-1.733427,623,"EU","GB","GB-ENG","Marlborough, Wiltshire","no",,,,"GB0045","https://www.gsaviation.co.uk/airfield-information/",,"GS Aviation, EG20"
+307401,"GB-0045","small_airport","Clench Common Airfield",51.390238,-1.733427,623,"EU","GB","GB-ENG","Marlborough, Wiltshire","no",,,,,"https://www.gsaviation.co.uk/airfield-information/",,"GS Aviation, EG20"
 307406,"GB-0046","small_airport","Keyston Airfield",52.367395,-0.478239,230,"EU","GB","GB-ENG","Huntingdon, Cambridgeshire","no",,,,,,,
 307624,"GB-0047","small_airport","Northrepps Aerodrome",52.893807,1.32106,181,"EU","GB","GB-ENG","Cromer, Norfolk","no",,,,,"http://www.northreppsaerodrome.co.uk/","https://en.wikipedia.org/wiki/Northrepps_Aerodrome",
 307412,"GB-0048","small_airport","Easter Airfield",57.753343,-3.94279,22,"EU","GB","GB-SCT","Tain, Ross","no",,,,,,,
@@ -29339,7 +29339,7 @@
 320499,"GB-0409","small_airport","Skydive Strathallan",56.324852,-3.746366,120,"EU","GB","GB-SCT","Auchterarder, Perth and Kinross","no",,,,,"http://skydivestrathallan.co.uk",,
 320500,"GB-0410","small_airport","Tandragee Airstrip",54.3865651,-6.4001751,,"EU","GB","GB-NIR","Craigavon","no",,,,,"http://kernanaviation.co.uk",,
 320506,"GB-0411","small_airport","Husbands Bosworth Airfield",52.438656,-1.041789,525,"EU","GB","GB-ENG","Lutterworth, Leicestershire","no",,,,,,,"Gliding Centre, RAF Husbands Bosworth"
-320507,"GB-0412","small_airport","Membury Airfield",51.479812,-1.560453,,"EU","GB","GB-ENG","Hungerford, Berkshire","no",,,,"GB0412",,,"RAF Membury"
+320507,"GB-0412","small_airport","Membury Airfield",51.479812,-1.560453,,"EU","GB","GB-ENG","Hungerford, Berkshire","no",,,,,,,"RAF Membury"
 320508,"GB-0413","small_airport","Nether Huntlywood Airstrip",55.676638,-2.60787,,"EU","GB","GB-SCT",,"no",,,,,,,
 320548,"GB-0414","small_airport","RAF Weston-on-the-Green",51.878712,-1.218775,282,"EU","GB","GB-ENG","Bicester, Oxfordshire","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Weston-on-the-Green","Weston-on-the-Green"
 320551,"GB-0415","small_airport","RAF Keevil",51.3129023,-2.111585,,"EU","GB","GB-ENG","Keevil","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Keevil",
@@ -31384,7 +31384,7 @@
 338043,"HT-0007","small_airport","Dame-Marie Airport",18.616667,-74.416667,,"NA","HT","HT-GA","Dame-Marie","no",,,,"DMM",,,
 338044,"HT-0008","small_airport","Fond-des-Blancs Airport",18.286235,-73.111922,,"NA","HT","HT-SD","Fond-des-Blancs","no",,,,,,,
 338045,"HT-0009","small_airport","Môle-Saint-Nicolas Airport",19.834269,-73.358116,69,"NA","HT","HT-NO","Môle-Saint-Nicolas","no",,,,,,,
-338046,"HT-0010","small_airport","Ouanaminthe Airport",19.5375,-71.72861,,"NA","HT","HT-NE","Ouanaminthe","no",,,,"OAN",,,
+338046,"HT-0010","small_airport","Ouanaminthe Airport",19.5375,-71.72861,124,"NA","HT","HT-NE","Ouanaminthe","no",,,,"OAN",,"https://en.wikipedia.org/wiki/Ouanaminthe_Airport",
 338047,"HT-0011","small_airport","Phaeton Airport",19.68055,-71.90555,,"NA","HT","HT-NE","Phaeton","no",,,,"FLT",,,
 338048,"HT-0012","small_airport","Pignon Airport",19.32361,-72.11666,,"NA","HT","HT-ND","Pignon","no",,,,,,,
 338049,"HT-0013","small_airport","Port-Salut Airport",18.06444,-73.9125,,"NA","HT","HT-SD","Port-Salut","no",,,,,,,
@@ -51745,7 +51745,7 @@
 429845,"NZOR","heliport","Oamaru Hospital Heliport",-45.099344,170.967479,13,"OC","NZ","NZ-OTA","Oamaru","no",,,"NZOR",,,,
 605003,"NZOS","heliport","Otehei Bay Helibarge",-35.22242,174.230833,,"OC","NZ","NZ-NTL","Otehei Bay","no","NZOS",,"NZOS",,,,"Otehei Bay Restaurant, Otehei Bay"
 329325,"NZOT","small_airport","Otaki Airport",-40.785582,175.1513,114,"OC","NZ","NZ-WGN","Otaki","yes","NZOT",,"NZOT",,,,
-5047,"NZOU","medium_airport","Oamaru Airport",-44.970001,171.082001,99,"OC","NZ","NZ-OTA",,"no","NZOU","OAM","NZOU",,,"https://en.wikipedia.org/wiki/Oamaru_Aerodrome",
+5047,"NZOU","medium_airport","Oamaru Airport",-44.970001,171.082001,99,"OC","NZ","NZ-OTA","Oamaru","no","NZOU",,"NZOU",,"https://www.waitaki.govt.nz/Council/Council-Property/Oamaru-Airport","https://en.wikipedia.org/wiki/Oamaru_Aerodrome","OAM"
 605002,"NZOW","heliport","Onetangi Heliport",-36.805277,175.07086,,"OC","NZ","NZ-NTL","Onetangi","no","NZOW",,"NZOW",,,,"Onetangi"
 30208,"NZOX","small_airport","Okiwi Station Airport",-36.1464,175.419006,10,"OC","NZ","NZ-AUK",,"no","NZOX",,"NZOX",,,"https://en.wikipedia.org/wiki/Okiwi_Airfield",
 30232,"NZPA","heliport","Paihia HEMS Heliport",-35.283742,174.090478,20,"OC","NZ","NZ-NTL",,"no",,,"NZPA",,,,
@@ -51907,7 +51907,7 @@
 32081,"OASA","small_airport","Sharana Airstrip",33.12575,68.838517,7340,"AS","AF","AF-PKA","Sharana","no","OASA","OAS","OASA",,,"https://en.wikipedia.org/wiki/Sharana_Airstrip","Sharana Air Base"
 5076,"OASD","small_airport","Shindand Air Base",33.3913,62.261002,3773,"AS","AF","AF-FRA","Shindand","no","OASD","OAH","OASD",,,"https://en.wikipedia.org/wiki/Shindand_Air_Base",
 5077,"OASG","small_airport","Sheberghan Airport",36.751076,65.913038,1053,"AS","AF","AF-JOW","Sheberghan","no","OASG",,"OASG",,,"https://en.wikipedia.org/wiki/Sheberghan_Airfield",
-301188,"OASH","small_airport","Shank Air Base",33.922217,69.07794,6890,"AS","AF","AF-LOW","Baraki Barak","no","OASH","OAA","OASH",,,"https://en.wikipedia.org/wiki/Forward_Operating_Base_Shank","Camp Dahlke, Camp Maiwand"
+301188,"OASH","small_airport","Shank Air Base",33.922217,69.07794,6890,"AS","AF","AF-LOG","Baraki Barak","no","OASH","OAA","OASH",,,"https://en.wikipedia.org/wiki/Forward_Operating_Base_Shank","Camp Dahlke, Camp Maiwand"
 35365,"OASL","small_airport","Salerno Airport",33.3638,69.9561,3780,"AS","AF","AF-KHO","Khost","no","OASL","OLR","OASL",,,"https://en.wikipedia.org/wiki/FOB_Salerno","FOB Salerno"
 32288,"OASN","small_airport","Sheghnan Airport",37.497642,71.508484,6700,"AS","AF","AF-BDS","Shiveh","no","OASN","SGA","OASN",,,"https://en.wikipedia.org/wiki/Sheghnan_Airport",
 32449,"OATN","small_airport","Tarinkot Airport",32.604198,65.865799,4429,"AS","AF","AF-URU","Tarinkot","no","OATN","TII","OATN",,,"https://en.wikipedia.org/wiki/Tarinkot_Airport","Tarin Kowt"
@@ -57574,7 +57574,7 @@
 5823,"SAVE","medium_airport","Esquel Brigadier Antonio Parodi International Airport",-42.908001,-71.139503,2621,"SA","AR","AR-U","Esquel","yes","SAVE","EQS","SAVE","ESQ",,"https://en.wikipedia.org/wiki/Esquel_Airport",
 5824,"SAVH","medium_airport","Las Heras Airport",-46.538517,-68.965323,1082,"SA","AR","AR-Z","Las Heras","yes","SAVH","LHS","SAVH","CLH",,"https://en.wikipedia.org/wiki/Colonia_Las_Heras_Airport",
 5825,"SAVJ","small_airport","Ingeniero Jacobacci - Captain H R Bordón Airport",-41.3209,-69.574898,2925,"SA","AR","AR-R","Ingeniero Jacobacci","no","SAVJ","IGB","SAVJ","IJC",,"https://en.wikipedia.org/wiki/Ingeniero_Jacobacci_Airport",
-39074,"SAVM","small_airport","Lago Musters Airport",-45.5752,-69.077,889,"SA","AR","AR-U","Sarmiento","no","SAVM","OLN","SAVM","LGM",,"https://en.wikipedia.org/wiki/Lago_Musters_Airport",
+39074,"SAVM","small_airport","Lago Musters Airport",-45.5752,-69.077,889,"SA","AR","AR-U","Sarmiento","no","SAVM",,"SAVM","LGM",,"https://en.wikipedia.org/wiki/Lago_Musters_Airport","OLN"
 5826,"SAVN","small_airport","Antoine de Saint Exupéry Airport",-40.7512,-65.0343,85,"SA","AR","AR-R","San Antonio Oeste","yes","SAVN","OES","SAVN","SAN",,"https://en.wikipedia.org/wiki/Antoine_de_Saint_Exupéry_Airport",
 39075,"SAVP","small_airport","Paso De Los Indios Airport",-43.8666992188,-69.05000305179999,575,"SA","AR","AR-U","Paso de los Indios","no",,,"SAVP","IND",,,
 30113,"SAVQ","small_airport","Maquinchao Airport",-41.2430992126,-68.7078018188,2912,"SA","AR","AR-R","Maquinchao","no","SAVQ","MQD","SAVQ","MAQ",,,
@@ -63392,7 +63392,7 @@
 327415,"SNTE","heliport","Terras II Heliport",-23.342778,-47.306111,2139,"SA","BR","BR-SP","Itu","no",,,"SNTE","SP0731",,,
 399,"SNTF","small_airport","9 de Maio - Teixeira de Freitas Airport",-17.524392,-39.668499,344,"SA","BR","BR-BA","Teixeira de Freitas","no","SNTF","TXF","SNTF","BA0016",,"https://en.wikipedia.org/wiki/Teixeira_de_Freitas_Airport",
 327413,"SNTH","heliport","Fazenda São Francisco Heliport",-3.211666,-45.033333,49,"SA","BR","BR-MA","Viana","no",,,"SNTH",,,,
-400,"SNTI","small_airport","Óbidos Municipal Airport",-1.867981,-55.514596,328,"SA","BR","BR-PA","Óbidos","no","SNTI","OBI","SNTI","PA0016",,"https://en.wikipedia.org/wiki/Óbidos_Airport",
+400,"SNTI","small_airport","Óbidos Municipal Airport",-1.867981,-55.514596,328,"SA","BR","BR-PA","Óbidos","no","SNTI",,"SNTI","PA0016",,"https://en.wikipedia.org/wiki/Óbidos_Airport",
 30155,"SNTK","small_airport","Monte Carmelo Airport",-18.718712,-47.485187,2969,"SA","BR","BR-MG","Monte Carmelo","no",,,"SD4L","MG0067",,,"SNTK"
 401,"SNTL","small_airport","Brigadeiro Sampaio Airport",-4.857619,-40.37473,1207,"SA","BR","BR-CE","Tamboril","no",,,"SNXA","CE0132",,,"SNTL, Tamboril Airport"
 37267,"SNTM","closed","Turmalina Regional Airport",-17.267198,-42.726794,2629,"SA","BR","BR-MG","Turmalina","no",,,,,,,"SNTM, MG0068"
