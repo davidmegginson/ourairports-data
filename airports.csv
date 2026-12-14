@@ -18097,6 +18097,8 @@
 613499,"CA-1371","heliport","Héli-Fix Heliport",45.715075,-73.93496,,"NA","CA","CA-QC","Montreal","no",,,,"CHF6",,,
 613500,"CA-1372","heliport","Verger des Cèdres Heliport",45.531131,-74.044326,,"NA","CA","CA-QC","St-Joseph-du-Lac","no",,,,"CVC3",,,
 613504,"CA-1373","seaplane_base","Gogama Water Aerodrome",47.672,-81.713,1142,"NA","CA","CA-ON","Gogama","no",,,,"NB6",,,
+613562,"CA-1374","heliport","Gros Cap Reefs Light Helipad",46.511667,-84.614722,,"NA","CA","CA-ON",,"no",,,,,,"https://en.wikipedia.org/wiki/Gros_Cap_Reefs_Light",
+613563,"CA-1375","heliport","Colchester Reef Light Helipad",41.932194,-82.891,,"NA","CA","CA-ON","Colchester","no",,,,,,"https://en.wikipedia.org/wiki/Colchester_Reef_Light_(Lake_Erie,_West)",
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -24346,10 +24348,10 @@
 29127,"EGEF","small_airport","Fair Isle Airport",59.534721,-1.628509,223,"EU","GB","GB-SCT","Fair Isle","yes","EGEF","FIE","EGEF",,"http://www.fairisle.org.uk/egef/index.htm","https://en.wikipedia.org/wiki/Fair_Isle_Airport",
 43213,"EGEG","closed","Glasgow City Heliport",55.861389,-4.296944,,"EU","GB","GB-SCT","Glasgow","no",,,,,"http://www.bondairservices.com/","https://en.wikipedia.org/wiki/Glasgow_City_Heliport","EGEG"
 29128,"EGEH","small_airport","Whalsay Airstrip",60.376835,-0.927229,100,"EU","GB","GB-SCT","Whalsay, Shetlands","no","EGEH","WHS","EGEH",,,"https://en.wikipedia.org/wiki/Whalsay_Airstrip",
-41918,"EGEI","small_airport","Broadford Airstrip",57.253131,-5.827755,24,"EU","GB","GB-SCT","Ashaig, Highland","no","EGEI","SKL","EGEI",,,"https://en.wikipedia.org/wiki/Broadford_Airfield","Ashaig Airstrip, Isle of Sky Airstrip, Broadford"
+41918,"EGEI","small_airport","Broadford Airstrip",57.253131,-5.827755,24,"EU","GB","GB-SCT","Ashaig, Highland","no","EGEI","SKL","EGEI",,"https://www.skyeflyingclub.co.uk/ashaig.html","https://en.wikipedia.org/wiki/Broadford_Airfield","Ashaig Airstrip, Isle of Sky Airstrip, Broadford"
 44408,"EGEL","small_airport","Coll Airport",56.601898,-6.61778,21,"EU","GB","GB-SCT","Coll Island","yes","EGEL","COL","EGEL",,,"https://en.wikipedia.org/wiki/Coll_Airport",
 29129,"EGEN","small_airport","North Ronaldsay Airport",59.3675003052,-2.43443989754,40,"EU","GB","GB-SCT","North Ronaldsay","yes","EGEN","NRL","EGEN",,,"https://en.wikipedia.org/wiki/North_Ronaldsay_Airport",
-2412,"EGEO","small_airport","Oban Airport",56.463501,-5.39967,20,"EU","GB","GB-SCT","North Connel","yes","EGEO","OBN","EGEO",,"http://obanandtheislesairports.com/","https://en.wikipedia.org/wiki/Oban_Airport",
+2412,"EGEO","small_airport","Oban Airport",56.463501,-5.39967,20,"EU","GB","GB-SCT","North Connel, Argyll and Bute","yes","EGEO","OBN","EGEO",,"http://obanandtheislesairports.com/","https://en.wikipedia.org/wiki/Oban_Airport",
 29130,"EGEP","small_airport","Papa Westray Airport",59.351012,-2.900353,91,"EU","GB","GB-SCT","Papa Westray, Orkney Islands","yes","EGEP","PPW","EGEP",,,"https://en.wikipedia.org/wiki/Papa_Westray_Airport","Papay"
 29131,"EGER","small_airport","Stronsay Airport",59.1553,-2.64139,39,"EU","GB","GB-SCT","Stronsay","yes","EGER","SOY","EGER",,,"https://en.wikipedia.org/wiki/Stronsay_Airport",
 29132,"EGES","small_airport","Sanday Airport",59.250301,-2.57667,68,"EU","GB","GB-SCT","Sanday","yes","EGES","NDY","EGES",,,"https://en.wikipedia.org/wiki/Sanday_Airport",
@@ -28933,7 +28935,7 @@
 35149,"GB-0003","closed","Alexandra Park Aerodrome",53.436401,-2.2502,105,"EU","GB","GB-ENG","Manchester, Greater Manchester","no",,,,,,"https://en.wikipedia.org/wiki/Alexandra_Park_Aerodrome",
 39560,"GB-0004","heliport","RAF Molesworth",52.386867,-0.425613,,"EU","GB","GB-ENG","Huntingdon, Cambridgeshire","no",,,,,,"https://en.wikipedia.org/wiki/RAF_Molesworth",
 42268,"GB-0005","small_airport","Kirkbride Airfield",54.882099,-3.204731,16,"EU","GB","GB-ENG","Wigton, Cumbria","no",,,,,"http://kirkbrideairfield.weebly.com/",,"RAF Kirkbride, EGZF, EG37, EG60"
-44081,"GB-0006","small_airport","Draycot Farm Aerodrome",51.493401,-1.74382,498,"EU","GB","GB-ENG","Swindon, Wiltshire","no",,,,"GB0006","http://www.draycotaerodrome.com/",,
+44081,"GB-0006","small_airport","Draycot Farm Aerodrome",51.493401,-1.74382,498,"EU","GB","GB-ENG","Swindon, Wiltshire","no",,,,,"http://www.draycotaerodrome.com/",,
 45167,"GB-0007","small_airport","Enstone Aerodrome",51.928167,-1.4285,550,"EU","GB","GB-ENG","Chipping Norton, Oxfordshire","no","EGTN",,"EGTN",,"http://www.enstoneaerodrome.co.uk/","https://en.wikipedia.org/wiki/Enstone_Airfield",
 46501,"GB-0008","small_airport","Causeway Airfield",55.058817,-6.58439,33,"EU","GB","GB-NIR","Coleraine, Londonderry","no",,,,,,,
 299582,"GB-0009","small_airport","Aboyne Airfield",57.075003,-2.839832,463,"EU","GB","GB-SCT","Aboyne, Aberdeenshire","no",,,,,"https://www.deesideglidingclub.co.uk/",,"EGZM"
@@ -30371,6 +30373,7 @@
 598672,"GE-0039","heliport","Saberio Heliport",42.63606,41.914624,607,"AS","GE","GE-AB","Nadzhikhuri","no",,,,"HGS8",,,"ХГС8, Нажихури, ნაჯიხური"
 598682,"GE-0040","heliport","Tskhinvali Heliport",42.232158,43.936895,3182,"AS","GE","GE-SO","Tskhinvali","no",,,,"HEN2",,,"ХЕН2, Цхинвал"
 598683,"GE-0041","heliport","Vaziani Barracks Heliport",41.67794,45.056194,1887,"AS","GE","GE-KK","Vaziani","no",,,,,,,
+613538,"GE-0042","small_airport","Ambassadori Aviation Village",41.629992,45.676042,,"AS","GE","GE-KA","Kachreti","no",,,,,"https://ambassadoriaviation.com/",,
 17578,"GE00","seaplane_base","Morris Seaplane Base",33.60969924926758,-82.13580322265625,102,"NA","US","US-GA","Evans","no",,,"GE00","GE00",,,
 17579,"GE01","small_airport","Christians Folly Airport",30.930423,-83.079386,208,"NA","US","US-GA","Naylor","no",,,"GE01","GE01",,,
 17580,"GE02","heliport","Adventhealth Gordon Heliport",34.51035,-84.927729,711,"NA","US","US-GA","Calhoun","no",,,"GE02","GE02",,,"Gordon Hospital"
@@ -53352,7 +53355,7 @@
 316676,"PG-0153","closed","Pureni Airport",-5.8429,142.8279,5512,"OC","PG","PG-HLA","Pureni","no",,,,,,,"PUI, PUI"
 316934,"PG-0154","closed","Usino Airport",-5.5276,145.371,430,"OC","PG","PG-MPM","Usino","no",,,,,,,"Usini, USO"
 319725,"PG-0155","closed","Garuahi Airport",-10.225149,150.487667,50,"OC","PG","PG-MBA","Garuahi","no",,,,,,,"Taupota Mission, GRH"
-321987,"PG-0156","closed","Abau Airport",-10.1956,148.7389,10,"OC","PG","PG-CPM","Abau","no",,,,,,"https://en.wikipedia.org/wiki/Abau_Airport","ABW, ABW"
+321987,"PG-0156","small_airport","Abau Airport [CLOSED]",-10.1956,148.7389,10,"OC","PG","PG-CPM","Abau","no",,"ABW",,,,"https://en.wikipedia.org/wiki/Abau_Airport",
 325366,"PG-0157","closed","Lehu Airport",-6.527493,155.712442,1770,"OC","PG","PG-NSB","Lehu","no",,,,,,,"LHP, LHP, LEHU"
 343858,"PG-0158","closed","Amboin Airstrip",-4.605642,143.485308,87,"OC","PG","PG-ESW","Amboin","no",,,,,,,"AMG, AMG"
 355167,"PG-0159","closed","Nutuve Airport",-5.35485,151.6695,1100,"OC","PG","PG-EBR","Parakaman","no",,,,,,,"Nuiuve, NUT"
@@ -56801,7 +56804,7 @@
 353431,"RU-0896","small_airport","Ulekchin Airport",50.50104,104.27745,2861,"EU","RU","RU-BU","Ulekchin","no",,,,,,,
 353432,"RU-0897","closed","Zakamensk Airport",50.43445,103.36997,3451,"EU","RU","RU-BU","Dutulur","no",,,,,,,
 353433,"RU-0898","heliport","Kholtoson Heliport",50.28685,103.31613,4033,"EU","RU","RU-BU","Kholtoson","no",,,,,,,
-353434,"RU-0899","heliport","Mondy Heliport",51.66803,100.98303,4341,"EU","RU","RU-BU","Mondy","no",,,,,,,
+353434,"RU-0899","heliport","Mondy Heliport",51.66803,100.98303,4341,"AS","RU","RU-BU","Mondy","no",,,,"HBK8",,,"ХБК8, Монды"
 353453,"RU-0900","heliport","Ak-Kalakha Heliport",49.27255,87.49247,7221,"EU","RU","RU-AL","Ak-Kalakha","no",,,,,,,
 353454,"RU-0901","heliport","Karagay Heliport",50.39452,84.63358,3957,"EU","RU","RU-AL","Karagay","no",,,,,,,
 353456,"RU-0902","closed","Mikhailovskoye Airport",51.8328,79.7091,571,"AS","RU","RU-ALT","Mikhailovskoye","no",,,,,,,"ZEC3"
@@ -57126,6 +57129,7 @@
 613321,"RU-10202","heliport","Pioner Heliport",53.461821,126.48886,1118,"AS","RU","RU-AMU","Pioner","no",,,,"HD6H",,,"ХД6Х, Пионер"
 613324,"RU-10203","heliport","Sutara HLS",48.831005,131.233133,934,"AS","RU","RU-YEV","Sutara","no",,,,"HE0H",,,"ХЕ0Х, Сутара"
 613414,"RU-10204","small_airport","Terekhovo Private Airfield",55.73385,36.54008,,"EU","RU","RU-MOS",,"no",,,,,,,
+613564,"RU-10205","heliport","Tulun NPS Helipad",54.609959,100.557679,1574,"EU","RU","RU-IRK","Tulun","no",,,,"HBZ7",,,"ХБЗ7, Тулун"
 528462,"RU-1021","heliport","Roman Trebs field",68.609969,57.715387,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
 528463,"RU-1022","heliport","Roman Trebs field",68.655715,57.699562,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
 528464,"RU-1023","heliport","Roman Trebs field",68.573372,57.632571,,"EU","RU","RU-NEN","Varandey","no",,,,,,,"Oil & Gas, GazpromNeft Shelf, HELIOPS"
@@ -57830,7 +57834,7 @@
 5984,"SBTK","medium_airport","Tarauacá Airport",-8.155534,-70.782985,646,"SA","BR","BR-AC","Tarauacá","no","SBTK","TRQ","SBTK","AC0004",,"https://en.wikipedia.org/wiki/Tarauac%C3%A1_Airport",
 5985,"SBTL","medium_airport","Telêmaco Borba Airport",-24.317801,-50.6516,2610,"SA","BR","BR-PR","Telêmaco Borba","no",,"TEC","SSVL","PR0007",,"https://en.wikipedia.org/wiki/Tel%C3%AAmaco_Borba_Airport","SBTL"
 5986,"SBTR","small_airport","Torres Airport",-29.4149,-49.810001,30,"SA","BR","BR-RS","Torres","no",,"TSQ","SSTE","RS0011",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Torres","SBTR"
-5987,"SBTS","medium_airport","Tiriós Airport",2.224537,-55.944711,1127,"SA","BR","BR-PA","Aldeia Tiriós","no",,,"SBTS","PA9002",,,"Óbidos, Base das Canoas"
+5987,"SBTS","medium_airport","Tiriós Airport",2.224537,-55.944711,1127,"SA","BR","BR-PA","Aldeia Tiriós","no",,"OBI","SBTS","PA9002",,,"Óbidos, Base das Canoas"
 5988,"SBTT","medium_airport","Tabatinga International Airport",-4.25567,-69.935799,263,"SA","BR","BR-AM","Tabatinga","yes","SBTT","TBT","SBTT","AM0005",,"https://en.wikipedia.org/wiki/Tabatinga_International_Airport",
 5989,"SBTU","medium_airport","Tucuruí Airport",-3.78601,-49.720299,830,"SA","BR","BR-PA","Tucuruí","yes","SBTU","TUR","SBTU","PA0007",,"https://en.wikipedia.org/wiki/Tucuru%C3%AD_Airport",
 42738,"SBTV","small_airport","Terravista Airport",-16.541416,-39.10811,164,"SA","BR","BR-BA","Porto Seguro","no",,,"SBTV","BA0068",,"https://pt.wikipedia.org/wiki/Aeroporto_Terravista",
@@ -67100,7 +67104,7 @@
 3549,"UA30","medium_airport","Batken Airport",40.042899,70.83784,3602,"AS","KG","KG-B","Batken","yes","UCFB",,"UCFB",,"http://www.airport.kg/index.php?option=com_content&view=article&id=4&Itemid=6","https://en.wikipedia.org/wiki/Batken_Airport","UAFB, Баткен"
 3964,"UA34","small_airport","Chardara Airport",41.2765007019043,67.97100067138672,709,"AS","KZ","KZ-YUZ","Shardara","no",,,"UA34","UA34",,,
 3966,"UA36","small_airport","Lugovoy Airport",42.972565,72.728051,2130,"AS","KZ","KZ-ZHA","Lugovoy","no",,,"UA36","XAAL",,,
-26413,"UA66","small_airport","Chirchik Air Base",41.512264,69.574699,2296,"AS","UZ","UZ-TO","Chirchik","no","UZTC",,"UZTC",,,,"UTTC, UA66"
+26413,"UA66","medium_airport","Chirchik Air Base",41.512264,69.574699,2296,"AS","UZ","UZ-TO","Chirchik","no","UZTC",,"UZTC",,,,"UTTC, UA66"
 6421,"UAAA","large_airport","Almaty International Airport",43.354267,77.042828,2234,"AS","KZ","KZ-ALA","Almaty","yes","UAAA","ALA","UAAA",,,"https://en.wikipedia.org/wiki/Almaty_International_Airport","Alma Ata"
 6422,"UAAH","medium_airport","Balkhash Airport",46.894246,75.004533,1446,"AS","KZ","KZ-KAR","Balkhash","yes","UAAH","BXH","UAAH",,,"https://en.wikipedia.org/wiki/Balkhash_Airport","Balqash"
 318380,"UAAL","small_airport","Usharal Airport",46.190767,80.830922,1288,"AS","KZ","KZ-JET","Usharal","yes","UAAL","USJ","UAAL",,,"https://en.wikipedia.org/wiki/Usharal_Airport","Enbekshi Airport"
@@ -67572,6 +67576,7 @@
 315363,"UODL","small_airport","Cape Chelyuskin Airfield",77.712,104.24,60,"AS","RU","RU-KYA","Chelyuskin Polar Station","no",,,"UODL","UODL",,,"УОДЛ, Челюскин"
 35041,"UODN","medium_airport","Nagurskoye Airfield",80.803207,47.663586,59,"AS","RU","RU-ARK","Alexandra Land","no","UODN",,"UODN",,,"https://en.wikipedia.org/wiki/Nagurskoye",
 35086,"UODS","small_airport","Sredniy Island Air Base",79.52958,91.07495,26,"AS","RU","RU-KYA","Khatanga","no","UODS",,"UODS","XODS",,"https://en.wikipedia.org/wiki/Sredny_Ostrov","УОДС, Sredniy Ostrov Air Base, Аэродром Средний Остров, ЬОДС"
+613561,"UOHE","heliport","Kheta Helipad",71.563264,99.65976,92,"EU","RU","RU-KYA","Kheta","no",,,"UOHE",,,,"УОХЕ, Хета"
 6509,"UOHH","medium_airport","Khatanga Airport",71.97810363769531,102.49099731445312,95,"AS","RU","RU-KYA","Khatanga","yes","UOHH","HTG","UOHH",,,"https://en.wikipedia.org/wiki/Khatanga_Airport",
 43002,"UOIC","small_airport","Snezhnogorsk Airport",68.07666778564453,87.6449966430664,102,"AS","RU","RU-KYA","Snezhnogorsk","no",,,"UOIC",,,"https://en.wikipedia.org/wiki/Snezhnogorsk_Airport",
 42958,"UOIG","medium_airport","Svetlogorsk Airport",66.839996,88.403336,394,"AS","RU","RU-KYA","Svetlogorsk","no",,"SES","UOIG",,,"https://en.wikipedia.org/wiki/Svetlogorsk_Airport",
@@ -71994,6 +71999,10 @@
 334445,"US-1309","small_airport","Salome Emergency Airfield",33.58057,-113.58721,,"NA","US","US-AZ","Salome","no",,,,,,,
 613473,"US-13090","medium_airport","Red Mill Ranch Airport",30.315235,-102.824295,,"NA","US","US-TX",,"yes",,,,,,,"9MTC"
 613485,"US-13091","closed","Ursone Airport",44.805757,-74.511616,,"NA","US","US-NY","Brushton","no",,,,,,,
+613531,"US-13092","heliport","Miccosukee Tribal Goverment Helipad",25.760102,-80.79817,,"NA","US","US-FL","Miccosukee Indian Village","no",,,,,,,"miccosukee,"
+613532,"US-13093","closed","(2nd) Marco Beach Airport",25.945687,-81.725586,,"NA","US","US-FL","Marco Island","no",,,,,,,"MRK, Marco Beach Airport, Marco Island Airways, Deltona, Old Marco Island Airport"
+613533,"US-13094","closed","(1st) Marco Beach Airport",25.930544,-81.725879,,"NA","US","US-FL","Marco Island","no",,,,,,,"old marco beach airport, marco island"
+613560,"US-13095","closed","Banyan R/C Club",25.759677,-80.330722,,"NA","US","US-FL","Miami","no",,,,,,,"Triple A R/C"
 334446,"US-1310","small_airport","75E Airport",33.63726,-113.34238,,"NA","US","US-AZ","Salome","no",,,,,,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
 334453,"US-1312","heliport","US Border Patrol Ajo Station Helipad",32.27764,-112.73965,,"NA","US","US-AZ","Why","no",,,,,,,
@@ -74328,7 +74337,7 @@
 343078,"US-3639","closed","Shepherd Field",34.01384,-118.05305,218,"NA","US","US-CA","City of Industry","no",,,,,,,
 343079,"US-3640","closed","Ashburn Airport",41.74225,-87.73136,620,"NA","US","US-IL","Chicago","no",,,,,,,
 343080,"US-3641","closed","Cicero Airport",41.85859,-87.74921,604,"NA","US","US-IL","Cicero","no",,,,,,,
-343081,"US-3642","closed","Clewiston Airport",26.7431,-80.94774,19,"NA","US","US-FL","Clewiston","no",,,,,,,
+343081,"US-3642","closed","Clewiston Municipal Airport",26.743282,-80.947762,19,"NA","US","US-FL","Clewiston","no",,,,,,,
 343082,"US-3643","closed","Wrights Farm Airport",39.25021,-84.504,766,"NA","US","US-OH","Cincinnati","no",,,,,,,
 343083,"US-3644","closed","Boston Ranch Airport",36.2221,-119.99945,281,"NA","US","US-CA","Huron","no",,,,,,,
 343084,"US-3645","closed","Boston Field",36.21781,-119.98572,279,"NA","US","US-CA","Huron","no",,,,,,,
@@ -78698,7 +78707,7 @@
 511012,"US-8007","closed","Willow Grove Airport",47.77818,-118.86203,2087,"NA","US","US-WA","Almira","no",,,,,,,
 511017,"US-8008","small_airport","Para-Tech Airport",43.26045,-77.99195,397,"NA","US","US-NY","Brockport","no",,,,,,,
 511018,"US-8009","closed","Lima Domestic Airport",42.93495,-77.59597,724,"NA","US","US-NY","Honeoye Falls","no",,,,,,,
-511019,"US-8010","closed","Tupper Lake Airport",44.23728,-74.45609,478,"NA","US","US-NY","Tupper Lake","no",,,,,,,
+511019,"US-8010","small_airport","Oval Wood Dish Field",44.23728,-74.45609,478,"NA","US","US-NY","Tupper Lake","no",,,,,,,
 511020,"US-8011","closed","Dorei Airport",39.19068,-95.17327,1141,"NA","US","US-KS","McLouth","no",,,,,,,
 511021,"US-8012","small_airport","Granite Peak Ranch Airport",38.72267,-114.07986,5512,"NA","US","US-NV","Baker","no",,,,,,,
 511022,"US-8013","small_airport","Big Creek Flying Service Airport",32.16511,-91.76585,71,"NA","US","US-LA","Winnsboro","no",,,,,,,
@@ -80765,7 +80774,7 @@
 25262,"UT19","heliport","Salt Lake Regional Medical Center Heliport",40.767515,-111.861894,4519,"NA","US","US-UT","Salt Lake City","no",,,"UT19","UT19",,,"Holy Cross Hospital Heliport"
 6371,"UT1A","small_airport","Isfara Airport",40.121545,70.667209,2814,"AS","TJ","TJ-SU","Isfara","no",,,,,,"https://en.wikipedia.org/wiki/Isfara_Airport","UT1A"
 6372,"UT1B","small_airport","Moskovskiy Pyandzh Airport",37.64039993286133,69.64659881591797,1624,"AS","TJ","TJ-KT","Ak-Mazar","no",,,,,,,"UT1B"
-6373,"UT1C","small_airport","Khorog Airport",37.502222,71.513333,6700,"AS","TJ","TJ-GB","Khorog","no",,,"UTOD",,,"https://en.wikipedia.org/wiki/Khorog_Airport","UT1C"
+6373,"UT1C","small_airport","Khorog Airport",37.502222,71.513333,6700,"AS","TJ","TJ-GB","Khorog","yes",,,"UTOD",,,"https://en.wikipedia.org/wiki/Khorog_Airport","UT1C"
 6390,"UT1E","small_airport","Gazadzhak Airport",41.124491,61.414614,358,"AS","TM","TM-L","Gazadzhak","no",,,,,,,"UT1E, Pitnyak Airport"
 6391,"UT1F","small_airport","Yangadzha Airport",40.038486,53.32868,-20,"AS","TM","TM-B","Yangadzha","no",,,,,,,"UT1F"
 6392,"UT1G","medium_airport","Ashgabat Bezmein Air Base",38.012001,58.195,920,"AS","TM","TM-S","Ashgabat","no",,,,,,,"Aktepe, Ak-Tepe, Ashkhabad Northwest, Актепе, Ак-Тепе, Безмеин, Ашхабад Северозападный, UT1G"
@@ -80845,26 +80854,26 @@
 6377,"UTDK","large_airport","Kulob International Airport",37.988098,69.805,2293,"AS","TJ","TJ-KT","Kulob","yes","UTDK","TJU","UTDK",,"https://airport-kulob.tj/en","https://en.wikipedia.org/wiki/Kulob_International_Airport","Kuylab"
 26386,"UTDL","large_airport","Khujand International Airport",40.215401,69.694702,1450,"AS","TJ","TJ-SU","Khujand","yes","UTDL","LBD","UTDL",,,"https://en.wikipedia.org/wiki/Khudzhand_Airport","Khodjend, Khodzhent, Leninabad, Khudzhand"
 32556,"UTDT","large_airport","Bokhtar International Airport",37.866315,68.864475,1473,"AS","TJ","TJ-KT","Bokhtar","yes","UTDT","KQT","UTDT",,,"https://en.wikipedia.org/wiki/Bokhtar_International_Airport","Kurgan-Tube, Qurghonteppa"
-32038,"UTFN","large_airport","Namangan International Airport",40.984622,71.5578,1555,"AS","UZ","UZ-NG","Namangan","yes","UZFN","NMA","UZFN",,,"https://en.wikipedia.org/wiki/Namangan_Airport","UTFN, UTKN"
+32038,"UTFN","medium_airport","Namangan International Airport",40.984622,71.5578,1555,"AS","UZ","UZ-NG","Namangan","yes","UZFN","NMA","UZFN",,,"https://en.wikipedia.org/wiki/Namangan_Airport","UTFN, UTKN"
 30672,"UTKA","medium_airport","Andijan International Airport",40.727699,72.293999,1515,"AS","UZ","UZ-AN","Andijan","yes","UZFA","AZN","UZFA",,,"https://en.wikipedia.org/wiki/Andizhan_Airport","UTFA, UTKA, Andijan Airport, Andizhan Airport, Andijon Airport"
 31118,"UTKF","medium_airport","Fergana International Airport",40.358799,71.745003,1980,"AS","UZ","UZ-FA","Fergana","yes","UZFF","FEG","UZFF",,,"https://en.wikipedia.org/wiki/Fergana_International_Airport","UTFF, UTKF"
-41794,"UTKK","small_airport","Kokand Airport",40.447781,70.991149,1357,"AS","UZ","UZ-FA","Kokand","no","UZKK","OQN","UZKK",,,,"UTKK, Kokand South"
+41794,"UTKK","small_airport","Kokand Airport",40.447781,70.991149,1357,"AS","UZ","UZ-FA","Kokand","yes","UZFK","OQN","UZFK",,,,"UTKK, UTFK, Kokand South"
 32558,"UTNM","small_airport","Muynak Airport",43.753636,59.029884,177,"AS","UZ","UZ-QR","Muynak","no","UZNM","MOK","UZNM",,,"https://en.wikipedia.org/wiki/Muynak_Airport","UTMM"
 32013,"UTNN","large_airport","Nukus International Airport",42.4884,59.623299,246,"AS","UZ","UZ-QR","Nukus","yes","UZNN","NCU","UZNN",,,"https://en.m.wikipedia.org/wiki/Nukus_Airport","Nokis, UTNN"
 32559,"UTNT","closed","Turtkul Airport",41.57487,60.966335,305,"AS","UZ","UZ-QR","Turtkul","no",,,,,,,"UTNT"
 26387,"UTNU","large_airport","Urgench International Airport",41.58274,60.64338,320,"AS","UZ","UZ-XO","Urgench","yes","UZNU","UGC","UZNU",,,"https://en.wikipedia.org/wiki/Urgench_Airport","UTNU"
 32561,"UTSA","medium_airport","Navoi International Airport",40.117599,65.172658,1140,"AS","UZ","UZ-NW","Navoi","yes","UZSA","NVI","UZSA",,,"https://en.wikipedia.org/wiki/Navoi_International_Airport","UTSA"
 26388,"UTSB","large_airport","Bukhara International Airport",39.775319,64.482279,751,"AS","UZ","UZ-BU","Bukhara","yes","UZSB","BHK","UZSB",,,"https://en.wikipedia.org/wiki/Bukhara_International_Airport","UTSB, Buhara, Buxoro"
-41812,"UTSH","small_airport","Shahrisabz Airport",39.068003,66.758388,1900,"AS","UZ","UZ-QA","Shahrisabz","no","UZSH",,"UZSH",,,,"UTSH"
-26417,"UTSK","small_airport","Karshi Airport",38.802246,65.773068,1230,"AS","UZ","UZ-QA","Karshi","yes","UZSK","KSQ","UZSK","UT1N",,"https://en.wikipedia.org/wiki/Karshi_Airport","Qarshi Airport, UTSK"
-26389,"UTSL","small_airport","Karshi-Khanabad Air Base",38.833599,65.921501,1365,"AS","UZ","UZ-QA","Khanabad","no","UZSL",,"UZSL",,,"https://en.wikipedia.org/wiki/Karshi-Khanabad_Air_Base","UTSL, K2 Air Base, Qarshi Khanabad Airport"
-41821,"UTSM","small_airport","Tandy Bulak Airport",41.76217,64.600304,716,"AS","UZ","UZ-NW","Tandy Bulak","no","UZSM",,"UZSM",,,,"UTSM"
+41812,"UTSH","closed","Shahrisabz Airport",39.068003,66.758388,1900,"AS","UZ","UZ-QA","Shahrisabz","no",,,,,,,"UTSH, UZSH"
+26417,"UTSK","medium_airport","Karshi Airport",38.802246,65.773068,1230,"AS","UZ","UZ-QA","Karshi","yes","UZSK","KSQ","UZSK","UT1N",,"https://en.wikipedia.org/wiki/Karshi_Airport","Qarshi Airport, UTSK"
+26389,"UTSL","medium_airport","Karshi-Khanabad Air Base",38.833599,65.921501,1365,"AS","UZ","UZ-QA","Khanabad","no","UZSL",,"UZSL",,,"https://en.wikipedia.org/wiki/Karshi-Khanabad_Air_Base","UTSL, K2 Air Base, Qarshi Khanabad Airport"
+41821,"UTSM","closed","Tandy Bulak Airport",41.76217,64.600304,716,"AS","UZ","UZ-NW","Tandy Bulak","no",,,,,,,"UZSM, UTSM"
 41685,"UTSN","small_airport","Sugraly Airport",41.613795,64.232963,1396,"AS","UZ","UZ-NW","Zarafshan","no","UZSN","AFS","UZSN",,,"https://en.wikipedia.org/wiki/Zarafshan_Airport","UTSN, UT76, Zarafshon"
-41686,"UTSR","small_airport","Sariasiya Airport",38.408006,67.94502,1949,"AS","UZ","UZ-SU","Sariasiya","no","UZSR",,"UZSR",,,,"UTSR"
+41686,"UTSR","small_airport","Sariasiya Airport",38.408006,67.94502,1949,"AS","UZ","UZ-SU","Sariasiya","yes","UZSR",,"UZSR",,,,"UTSR"
 26390,"UTSS","large_airport","Samarkand International Airport",39.701842,66.981467,2224,"AS","UZ","UZ-SA","Samarkand","yes","UZSS","SKD","UZSS",,,"https://en.wikipedia.org/wiki/Samarkand_Airport","UTSS"
 26391,"UTST","medium_airport","Termez Airport",37.287261,67.311869,1027,"AS","UZ","UZ-SU","Termez","yes","UZST","TMJ","UZST",,,"https://en.wikipedia.org/wiki/Termez_Airport","UTST"
-32562,"UTSU","small_airport","Uchkuduk Airport",42.083099,63.449299,416,"AS","UZ","UZ-NW","Uchkuduk","no","UZSU",,"UZSU",,,,"UTSU"
-41687,"UTTP","medium_airport","Tashkent-Khumo International Airport",41.312889,69.395535,1574,"AS","UZ","UZ-TO","Tashkent","yes","UZTP","TVT","UZTP",,,"https://uz.wikipedia.org/wiki/Toshkent-sharqiy_aerodromi","Tashkent Vostochny Airport, Tashkent East, Humo"
+32562,"UTSU","closed","Uchkuduk Airport",42.083099,63.449299,416,"AS","UZ","UZ-NW","Uchkuduk","no",,,,,,,"UTSU, UZSU"
+41687,"UTTP","medium_airport","Tashkent-Humo International Airport",41.312889,69.395535,1574,"AS","UZ","UZ-TO","Tashkent","no","UZTP","TVT","UZTP",,,"https://uz.wikipedia.org/wiki/Toshkent-sharqiy_aerodromi","Tashkent Vostochny Airport, Tashkent East, Khumo"
 26392,"UTTT","large_airport","Tashkent International Airport",41.2579,69.281197,1417,"AS","UZ","UZ-TO","Tashkent","yes","UZTT","TAS","UZTT",,,"https://en.wikipedia.org/wiki/Tashkent_International_Airport","UTTT"
 598248,"UTTZ","medium_airport","Zomin Airport",40.01402,68.41103,1760,"AS","UZ","UZ-JI","Zomin","yes","UZTZ","OMN","UZTZ",,,"https://en.wikipedia.org/wiki/Zomin_Airport","UTTZ, Zaamin"
 315193,"UTU","small_airport","Ustupu Airport",9.1283,-77.9337,9,"NA","PA","PA-GY","Ustupu","no",,"UTU","MPUP",,,"https://en.wikipedia.org/wiki/Ustupo_Airport","Ustupo"
@@ -80990,14 +80999,14 @@
 26418,"UZ-0003","closed","Jasliq Airfield",44.054254,57.54776,413,"AS","UZ","UZ-QR","Jasliq","no",,,,,,,"Beleuli North Airport, Аэропорт Белеули Северный, Аэропорт Жаслык, UT1O"
 41691,"UZ-0004","closed","Andizhan Northeast Airport",40.887563,72.406724,1585,"AS","UZ","UZ-AN","Andizhan","no",,,,,,,
 41692,"UZ-0005","closed","Balykchi Southwest Airport",40.827202,71.767998,1344,"AS","UZ","UZ-AN","Saryksu","no",,,,,,,
-41693,"UZ-0006","small_airport","Besh Kotan Airport",37.493271,66.978463,1063,"AS","UZ","UZ-SU","Besh Kotan","no",,,,,,,
+41693,"UZ-0006","closed","Besh Kotan Airport",37.493271,66.978463,1063,"AS","UZ","UZ-SU","Besh Kotan","no",,,,,,,
 41694,"UZ-0007","closed","Charkhin Airport",39.6665,66.7705,2200,"AS","UZ","UZ-SA","Charkhin","no",,,,,,,
 41695,"UZ-0008","closed","Chartak Airport",40.949405,69.043633,999,"AS","UZ","UZ-TO","Chartak","no",,,,,,,
-41696,"UZ-0009","small_airport","Chinaz Highway Airstrip",40.97949981689453,68.79219818115234,923,"AS","UZ","UZ-TO","Chinaz","no",,,,,,,
+41696,"UZ-0009","closed","Chinaz Highway Airstrip",40.9795,68.792198,923,"AS","UZ","UZ-TO","Chinaz","no",,,,,,,
 41697,"UZ-0010","closed","Dustlik North Airport",40.549809,68.08371,879,"AS","UZ","UZ-JI","Dustlik","no",,,,,,,
 41698,"UZ-0011","closed","Dutyr Airport",40.372501,71.370499,1473,"AS","UZ","UZ-FA","Rishtan","no",,,,,,,
-41699,"UZ-0012","small_airport","Kunkhodzha Airport",43.118801,58.3736,300,"AS","UZ","UZ-QR","Kunkhodzha","no",,,,,,,"Dzhangabirlyk West"
-41700,"UZ-0013","small_airport","Dzhar-Tepe Airport",39.16740036010742,66.7145004272461,2022,"AS","UZ","UZ-QA","Dzhar-Tepe","no",,,,,,,
+41699,"UZ-0012","closed","Kunkhodzha Airport",43.118801,58.3736,300,"AS","UZ","UZ-QR","Kunkhodzha","no",,,,,,,"Dzhangabirlyk West"
+41700,"UZ-0013","closed","Dzhar-Tepe Airport",39.1674,66.7145,2022,"AS","UZ","UZ-QA","Dzhar-Tepe","no",,,,,,,
 41701,"UZ-0014","closed","Fergana Southwest Airport",40.309101,71.7145,2327,"AS","UZ","UZ-FA","Fergana","no",,,,,,,"UTFE"
 41702,"UZ-0015","closed","Galyabita East Airport",38.419701,68.101097,1940,"AS","UZ","UZ-SU","Galyabita","no",,,,,,,
 41703,"UZ-0016","closed","Guzar Airport",38.634701,66.272797,1679,"AS","UZ","UZ-QA","Guzar","no",,,,,,,
@@ -81005,42 +81014,42 @@
 41705,"UZ-0018","closed","Ilich North Airport",40.939201,68.520203,835,"AS","UZ","UZ-JI","Ilich","no",,,,,,,
 41706,"UZ-0019","closed","Imeni Kirova Airport",40.633514,68.617562,875,"AS","UZ","UZ-SI","Imeni Kirova","no",,,,,,,
 41707,"UZ-0020","small_airport","Aranchi Airfield",41.026817,69.199536,1132,"AS","UZ","UZ-TO","Aranchi","no",,,,,,,"Angren, Kalinovka"
-41708,"UZ-0021","small_airport","Kamashi Airport",38.80440139770508,66.52960205078125,1780,"AS","UZ","UZ-QA","Kamashi","no",,,,,,,
-41709,"UZ-0022","small_airport","Kara Kalpak Airport",40.80339813232422,71.18920135498047,1229,"AS","UZ","UZ-NG","Kara Kalpak","no",,,,,,,
-41710,"UZ-0023","small_airport","Kayki Airport",41.078374,72.028289,1570,"AS","UZ","UZ-NG","Kayki","no",,,,,,,
+41708,"UZ-0021","closed","Kamashi Airport",38.804401,66.529602,1780,"AS","UZ","UZ-QA","Kamashi","no",,,,,,,
+41709,"UZ-0022","closed","Kara Kalpak Airport",40.803398,71.189201,1229,"AS","UZ","UZ-NG","Kara Kalpak","no",,,,,,,
+41710,"UZ-0023","closed","Kayki Airport",41.078374,72.028289,1570,"AS","UZ","UZ-NG","Kayki","no",,,,,,,
 41711,"UZ-0024","heliport","Dehqonobod Heliport",38.343389,66.447908,,"AS","UZ","UZ-QA","Dehqonobod","no",,,,,,,
 41712,"UZ-0025","closed","Kokand Southeast Airport",40.377905,71.093859,1890,"AS","UZ","UZ-FA","Kokand","no",,,,,,,
 41713,"UZ-0026","closed","Qo'shrabot Airport",39.766998,64.312103,715,"AS","UZ","UZ-BU","Chor Bakr","no",,,,,,,"Kosh Rabat"
 41714,"UZ-0027","closed","Kumushkent Airport",39.807999,66.844299,2025,"AS","UZ","UZ-SA","Kumushkent","no",,,,,,,"UTDA"
-41715,"UZ-0028","small_airport","Kuva Southeast Airport",40.483441,72.280825,1973,"AS","UZ","UZ-AN","Markhamat","no",,,,,,,"AG3808, FR38715, UTMA"
-41716,"UZ-0029","small_airport","Kuva West Airport",40.504785,71.902458,1591,"AS","UZ","UZ-FA","Ramadan","no",,,,,,,
-41717,"UZ-0030","small_airport","Muglan Airport",38.901798248291016,65.39669799804688,1050,"AS","UZ","UZ-QA","Muglan","no",,,,,,,
+41715,"UZ-0028","closed","Kuva Southeast Airport",40.483441,72.280825,1973,"AS","UZ","UZ-AN","Markhamat","no",,,,,,,"UTMA"
+41716,"UZ-0029","closed","Kuva West Airport",40.504785,71.902458,1591,"AS","UZ","UZ-FA","Ramadan","no",,,,,,,
+41717,"UZ-0030","closed","Muglan Airport",38.901798,65.396698,1050,"AS","UZ","UZ-QA","Muglan","no",,,,,,,
 41718,"UZ-0031","closed","Muruntau Southeast Airport",41.47037,64.667138,1340,"AS","UZ","UZ-NW","Muruntau","no",,,,,,,
-41719,"UZ-0032","small_airport","Namangan Northeast Airport",41.044891,71.786989,1591,"AS","UZ","UZ-NG","Namangan","no",,,,,,,
-41720,"UZ-0033","small_airport","Naubag Airport",37.65290069580078,66.97380065917969,1264,"AS","UZ","UZ-SU","Akkurgan","no",,,,,,,
-41721,"UZ-0034","small_airport","Nishan Airport",38.58919906616211,65.60970306396484,1165,"AS","UZ","UZ-QA","Nishan","no",,,,,,,
-41722,"UZ-0035","small_airport","Nukus South Airport",42.36360168457031,59.516998291015625,240,"AS","UZ","UZ-QR","Nukus","no",,,,,,,
+41719,"UZ-0032","closed","Namangan Northeast Airport",41.044891,71.786989,1591,"AS","UZ","UZ-NG","Namangan","no",,,,,,,
+41720,"UZ-0033","closed","Naubag Airport",37.652901,66.973801,1264,"AS","UZ","UZ-SU","Akkurgan","no",,,,,,,
+41721,"UZ-0034","closed","Nishan Airport",38.589199,65.609703,1165,"AS","UZ","UZ-QA","Nishan","no",,,,,,,
+41722,"UZ-0035","closed","Nukus South Airport",42.363602,59.516998,240,"AS","UZ","UZ-QR","Nukus","no",,,,,,,
 41723,"UZ-0036","closed","Obi Kiik Airport",38.249298,67.721703,2213,"AS","UZ","UZ-SU","Khodzhi Sagat","no",,,,,,,
-41724,"UZ-0037","small_airport","Ostrov Vozrozhdeniya Airport",45.159148,59.301882,232,"AS","UZ","UZ-QR","Kantubek","no",,,,,,,
+41724,"UZ-0037","closed","Ostrov Vozrozhdeniya Airport",45.159148,59.301882,232,"AS","UZ","UZ-QR","Kantubek","no",,,,,,,
 41725,"UZ-0038","closed","Ostrov Vozrozhdeniya Southwest Airport",45.089666,59.220406,194,"AS","UZ","UZ-QR","Kantubek","no",,,,,,,
 41726,"UZ-0039","closed","Pap Airport",40.888599,71.091301,1516,"AS","UZ","UZ-NG","Khalkabad","no",,,,,,,
 41727,"UZ-0040","closed","Payark Airport",39.937801361083984,66.8666000366211,1990,"AS","UZ","UZ-SA","Payark","no",,,,,,,
 41728,"UZ-0041","closed","Saybui Airport",40.636002,71.700699,1391,"AS","UZ","UZ-FA","Saybui","no",,,,,,,"Soybuyi"
-41729,"UZ-0042","small_airport","Shirabad Northeast Airport",37.690399169921875,67.05039978027344,1313,"AS","UZ","UZ-SU","Shirabad","no",,,,,,,
-41730,"UZ-0043","small_airport","Shur Ob East Airport",37.39509963989258,67.03990173339844,936,"AS","UZ","UZ-SU","Shur Ob","no",,,,,,,
+41729,"UZ-0042","closed","Shirabad Northeast Airport",37.690399,67.0504,1313,"AS","UZ","UZ-SU","Shirabad","no",,,,,,,
+41730,"UZ-0043","closed","Shur Ob East Airport",37.3951,67.039902,936,"AS","UZ","UZ-SU","Shur Ob","no",,,,,,,
 41731,"UZ-0044","closed","Shurchi North Airport",38.030998,67.792198,1483,"AS","UZ","UZ-SU","Shurchi","no",,,,,,,
 41732,"UZ-0045","closed","Soldatskiy Southeast Airport",40.789132,68.977414,960,"AS","UZ","UZ-TO","Soldatskiy","no",,,,,,,
-41733,"UZ-0046","small_airport","Statsiya Yakkabag Airport",38.975366,66.726805,1970,"AS","UZ","UZ-QA","Yakkabag","no",,,,,,,
-41734,"UZ-0047","small_airport","Syrdarya Airport",40.807524,68.686263,858,"AS","UZ","UZ-SI","Syrdarya","no",,,,,,,
+41733,"UZ-0046","closed","Statsiya Yakkabag Airport",38.975366,66.726805,1970,"AS","UZ","UZ-QA","Yakkabag","no",,,,,,,
+41734,"UZ-0047","small_airport","Syrdarya Airport",40.807524,68.686263,858,"AS","UZ","UZ-SI","Syrdarya","no","UZTS",,"UZTS",,,,
 41735,"UZ-0048","small_airport","Syrdarya Highway Southwest Airstrip",40.772983,68.562562,864,"AS","UZ","UZ-JI","Maktazhan","no",,,,,,,
 41736,"UZ-0049","closed","Tallimarjon Airport",38.317592,65.565767,1257,"AS","UZ","UZ-QA","Tallimarjon","no",,,,,,,
 41737,"UZ-0050","closed","Tardzhilga Airport",39.248299,66.266098,1616,"AS","UZ","UZ-QA","Tardzhilga","no",,,,,,,
-41738,"UZ-0051","small_airport","Tashkent Angor Airport",37.464258,67.078743,1041,"AS","UZ","UZ-SU","Tashkent","no",,,,,,,
+41738,"UZ-0051","closed","Tashkent Angor Airport",37.464258,67.078743,1041,"AS","UZ","UZ-SU","Tashkent","no",,,,,,,
 41739,"UZ-0052","closed","Termez East Airport",37.2808,67.365501,1024,"AS","UZ","UZ-SU","Termez","no",,,,,,,
 41740,"UZ-0053","closed","Toytepa Airport",41.0755,69.345123,1265,"AS","UZ","UZ-TO","Nurafshon","no",,,,,,,
-41741,"UZ-0054","small_airport","Uchkurgan Southeast Airport",41.046854,72.116494,1562,"AS","UZ","UZ-NG","Uchkurgan","no",,,,,,,
+41741,"UZ-0054","closed","Uchkurgan Southeast Airport",41.046854,72.116494,1562,"AS","UZ","UZ-NG","Uchkurgan","no",,,,,,,
 41742,"UZ-0055","closed","Udurgi Airport",39.726809,64.390273,718,"AS","UZ","UZ-BU","Udurgi","no",,,,,,,
-41743,"UZ-0056","small_airport","Uychi Southeast Airport",41.00979995727539,71.94869995117188,1440,"AS","UZ","UZ-NG","Uychi","no",,,,,,,
+41743,"UZ-0056","closed","Uychi Southeast Airport",41.0098,71.9487,1440,"AS","UZ","UZ-NG","Uychi","no",,,,,,,
 41744,"UZ-0057","closed","Yangi-Kent Airport",38.688099,66.0868,1510,"AS","UZ","UZ-QA","Yangi-Kent","no",,,,,,,
 41745,"UZ-0058","closed","Yaypan Northeast Airport",40.383145,70.926544,1790,"AS","UZ","UZ-FA","Yaypan","no",,,,,,,"Яыпан, Yaydan"
 41746,"UZ-0059","closed","Zar Chob Airport",38.515999,67.846603,2530,"AS","UZ","UZ-SU","Zar Chob","no",,,,,,,
@@ -81050,7 +81059,7 @@
 41750,"UZ-0063","closed","Bakht Southeast Airport",40.706402,68.688797,864,"AS","UZ","UZ-SI","Bakht","no",,,,,,,
 41751,"UZ-0064","closed","Bayaut Pervyy West Airport",40.425999,68.967102,936,"AS","UZ","UZ-SI","Bayaut Pervyy","no",,,,,,,
 41752,"UZ-0065","closed","Beruni Airport",41.685322,60.715794,318,"AS","UZ","UZ-QR","Beruni","no",,,,,,,
-41753,"UZ-0066","small_airport","Chambel Airport",40.023572,67.143373,2198,"AS","UZ","UZ-JI","Khatcha","no",,,,,,,
+41753,"UZ-0066","heliport","Chambel Airport",40.023572,67.143373,2198,"AS","UZ","UZ-JI","Khatcha","no",,,,,,,
 41754,"UZ-0067","closed","Chim Airport",38.8302,66.262497,1480,"AS","UZ","UZ-QA","Chim","no",,,,,,,
 41755,"UZ-0068","closed","Chimkurgan Airport",40.3797,67.664101,925,"AS","UZ","UZ-JI","Chimkurgan","no",,,,,,,
 41756,"UZ-0069","closed","Chimkurgan Northwest Airport",40.4104,67.784203,890,"AS","UZ","UZ-JI","Chimkurgan","no",,,,,,,
@@ -81061,9 +81070,9 @@
 41761,"UZ-0074","closed","Dustlik East Airport",40.468533,68.13723,900,"AS","UZ","UZ-JI","Dustlik","no",,,,,,,
 41762,"UZ-0075","closed","Dustlik Northeast Airport",40.477516,68.088692,900,"AS","UZ","UZ-JI","Dustlik","no",,,,,,,
 41763,"UZ-0076","closed","Dustlik Southeast Airport",40.391499,68.033203,941,"AS","UZ","UZ-JI","Dustlik","no",,,,,,,
-41764,"UZ-0077","small_airport","Dzharkurgan East Airport",37.50899887084961,67.47229766845703,1138,"AS","UZ","UZ-SU","Dzharkurgan","no",,,,,,,
+41764,"UZ-0077","closed","Dzharkurgan East Airport",37.508999,67.472298,1138,"AS","UZ","UZ-SU","Dzharkurgan","no",,,,,,,
 41765,"UZ-0078","closed","Faizabad Airport",38.744911,65.780071,1238,"AS","UZ","UZ-QA","Faizabad","no",,,,,,,
-41766,"UZ-0079","small_airport","Gilyambor Airport",37.40700149536133,67.18370056152344,1024,"AS","UZ","UZ-SU","Gilyambor","no",,,,,,,
+41766,"UZ-0079","closed","Gilyambor Airport",37.407001,67.183701,1024,"AS","UZ","UZ-SU","Gilyambor","no",,,,,,,
 41767,"UZ-0080","closed","Golodnaya Step Southeast Airport",40.415798,68.414902,916,"AS","UZ","UZ-SI","Golodnaya","no",,,,,,,
 41768,"UZ-0081","closed","Gulistan North Airport",40.512625,68.799248,893,"AS","UZ","UZ-SI","Gulistan","no",,,,,,,
 41769,"UZ-0082","closed","Imeni Chkalova Airport",40.553902,68.9216,898,"AS","UZ","UZ-SI","Imeni Chkalova","no",,,,,,,
@@ -81079,8 +81088,8 @@
 41779,"UZ-0092","closed","Karakoy Southwest Airport",40.816101,68.1604,843,"AS","UZ","UZ-JI","Karakoy","no",,,,,,,
 41780,"UZ-0093","closed","Qorako'l Airport",39.5131,63.8592,658,"AS","UZ","UZ-BU","Qorako'l","no",,,,,,,"Karakul"
 41781,"UZ-0094","closed","Karshi East Airport",38.867298,65.841499,1258,"AS","UZ","UZ-QA","Karshi","no",,,,,,,
-41782,"UZ-0095","small_airport","Karyz Airport",39.01860046386719,66.5188980102539,1674,"AS","UZ","UZ-QA","Ayman","no",,,,,,,
-41783,"UZ-0096","small_airport","Kasan Southwest Airport",39.02119827270508,65.53369903564453,1113,"AS","UZ","UZ-QA","Kasan","no",,,,,,,
+41782,"UZ-0095","closed","Karyz Airport",39.0186,66.518898,1674,"AS","UZ","UZ-QA","Ayman","no",,,,,,,
+41783,"UZ-0096","closed","Kasan Southwest Airport",39.021198,65.533699,1113,"AS","UZ","UZ-QA","Kasan","no",,,,,,,
 41784,"UZ-0097","closed","Kattakurgan East Airport",39.909,66.305397,1730,"AS","UZ","UZ-SA","Kattakurgan","no",,,,,,,
 41785,"UZ-0098","closed","Kattaming Airport",39.940601,66.094704,1454,"AS","UZ","UZ-SA","Kattaming","no",,,,,,,"UTPS"
 41786,"UZ-0099","closed","Kazakly Baudark Airport",38.985699,65.823097,1283,"AS","UZ","UZ-QA","Kazakly Baudark","no",,,,,,,
@@ -81103,18 +81112,18 @@
 41804,"UZ-0116","closed","Nadezhdinskoye Airport",40.623501,68.939903,886,"AS","UZ","UZ-SI","Obetovanni","no",,,,,,,
 41805,"UZ-0117","closed","Namangan Southwest Airport",40.945801,71.515099,1544,"AS","UZ","UZ-NG","Namangan","no",,,,,,,
 41806,"UZ-0118","closed","Naukent Airport",40.2369,71.729698,2617,"AS","UZ","UZ-FA","Naukent","no",,,,,,,
-41807,"UZ-0119","small_airport","Pap East Airport",40.88519,71.181217,1410,"AS","UZ","UZ-NG","Khalkabad","no",,,,,,,
+41807,"UZ-0119","closed","Pap East Airport",40.88519,71.181217,1410,"AS","UZ","UZ-NG","Khalkabad","no",,,,,,,
 41808,"UZ-0120","closed","Put'k Sotsialismu Airport",40.692299,68.3237,861,"AS","UZ","UZ-JI","Put'k Sotsialismu","no",,,,,,,
 41809,"UZ-0121","closed","Shabskiy North Airport",40.249729,68.982325,1089,"AS","UZ","UZ-SI","Shabskiy","no",,,,,,,
 41810,"UZ-0122","closed","Shakhrikhan South Airport",40.622501,72.025497,1481,"AS","UZ","UZ-AN","Shakhrikhan","no",,,,,,,
 41811,"UZ-0123","closed","Shakhrikhan West Airport",40.702801,71.901199,1398,"AS","UZ","UZ-AN","Shakhrikhan","no",,,,,,,
-41813,"UZ-0124","small_airport","Shahrisabz Southwest Airport",39.030067,66.775825,1940,"AS","UZ","UZ-QA","Shahrisabz","no",,"RBZ",,,,,
+41813,"UZ-0124","small_airport","Shahrisabz Southwest Airport",39.030067,66.775825,1940,"AS","UZ","UZ-QA","Shahrisabz","yes",,"RBZ",,,,,
 41814,"UZ-0125","closed","Shamaldy Say Southeast Airport",41.144699,72.186897,1720,"AS","UZ","UZ-AN","Shamaldy Say","no",,,,,,,
-41815,"UZ-0126","small_airport","Shamenay Airport",42.63859939575195,58.917198181152344,218,"AS","UZ","UZ-QR","Shamenay","no",,,,,,,
+41815,"UZ-0126","closed","Shamenay Airport",42.638599,58.917198,218,"AS","UZ","UZ-QR","Shamenay","no",,,,,,,
 41816,"UZ-0127","closed","Shurchi West Airport",37.9132,67.753502,1477,"AS","UZ","UZ-SU","Shurchi","no",,,,,,,
 41817,"UZ-0128","closed","Siyazy/Pa Yan Airport",39.8242,64.595001,751,"AS","UZ","UZ-NW","Char-Khana","no",,,,,,,
 41818,"UZ-0129","closed","Srentenka Airport",40.302556,69.153363,930,"AS","UZ","UZ-TO","Srentenka","no",,,,,,,
-41819,"UZ-0130","small_airport","Surkhany Airport",37.73059844970703,67.5770034790039,1305,"AS","UZ","UZ-SU","Surkhany","no",,,,,,,
+41819,"UZ-0130","closed","Surkhany Airport",37.730598,67.577003,1305,"AS","UZ","UZ-SU","Surkhany","no",,,,,,,
 41820,"UZ-0131","closed","Syrdar Northwest Airport",40.9408,68.622101,839,"AS","UZ","UZ-SI","Syrdarya","no",,,,,,,
 41822,"UZ-0132","closed","Tmeni Telmana Airport",40.7318,68.222,865,"AS","UZ","UZ-JI","Gagarin","no",,,,,,,
 41823,"UZ-0133","closed","Ulmas Airport",38.886398,66.362,1560,"AS","UZ","UZ-QA","Karabag","no",,,,,,,
@@ -81131,7 +81140,7 @@
 41834,"UZ-0144","closed","Yerzhar Southwest Airport",40.623699,68.090599,867,"AS","UZ","UZ-JI","Yerzhar","no",,,,,,,
 41835,"UZ-0145","closed","Zolotaya Orda Airport",40.577999,68.699402,865,"AS","UZ","UZ-SI","Zolotaya","no",,,,,,,
 44863,"UZ-0146","closed","Tashkent Sergeli Airport",41.199796,69.239141,,"AS","UZ","UZ-TO","Tashkent","no",,,,,,,"Toshkent Sergeli Airport"
-319901,"UZ-0147","small_airport","Tomar Ozek Airport",43.615,59.267,185,"AS","UZ","UZ-QR","Potlatau","no",,,,,,,
+319901,"UZ-0147","closed","Tomar Ozek Airport",43.615,59.267,185,"AS","UZ","UZ-QR","Potlatau","no",,,,,,,
 329015,"UZ-0148","closed","Komsomolsk-na-Ustyurte Airport",44.025821,58.254701,524,"AS","UZ","UZ-QR","Qubla-ustyurt","no",,,,,,,
 337752,"UZ-0149","closed","Oktyabrskoye Airstrip",40.187119,67.844567,1160,"AS","UZ","UZ-JI","Jizzax","no",,,,,,,"Dzhizak, Jizzakh, Жиззах, جىززﻩخ"
 351309,"UZ-0150","heliport","Tahtakupir Heliport",43.03831,60.25968,190,"AS","UZ","UZ-QR","Tahtakupir","no",,,,,,,
@@ -81153,9 +81162,12 @@
 606159,"UZ-0166","heliport","Jizzakh Military Heliport",40.08628,67.90183,1191,"AS","UZ","UZ-JI","Jizzakh","no",,,,,,,"UT8FW"
 607133,"UZ-0167","heliport","Karakalpakia Heliport",44.77798,56.19314,397,"AS","UZ","UZ-QR","Karakalpakia","no",,,,,,,
 607748,"UZ-0168","heliport","NMMC Heliport",40.15125,65.342393,1117,"AS","UZ","UZ-NW","Karmana","no",,,,,"https://ngmk.org/en/",,"Navoi, Кармана, Навои"
-613521,"UZ-0169","small_airport","Kunkhodzha Airport",43.071871,58.51909,366,"AS","UZ","UZ-QR","Elobod","no",,,,,,,
-26427,"UZ-UT73","small_airport","Maymanak Airport",39.137798,65.165298,1047,"AS","UZ","UZ-QA","Maynanak","no",,,,"UT73",,,
-26429,"UZ-UT77","small_airport","Kungirot Airport",43.082662,58.885077,180,"AS","UZ","UZ-QR","Kungirot","no",,,,"UT77",,,"Kungrad"
+613521,"UZ-0169","small_airport","Kunkhodzha Airport",43.071871,58.51909,366,"AS","UZ","UZ-QR","Elobod","no","UZNK",,"UZNK",,,,"UTNK"
+613557,"UZ-0170","heliport","Mediapark Rohat heliport",41.264355,69.366819,,"AS","UZ","UZ-TK",,"no",,,,,,,
+613558,"UZ-0171","heliport","Amirsoy Heliport",41.487881,69.938697,,"AS","UZ","UZ-TO",,"no",,,,,,,
+613559,"UZ-0172","heliport","Zaamin National Park Heliport",39.625263,68.469435,,"AS","UZ","UZ-JI",,"no",,,,,,,
+26427,"UZ-UT73","closed","Maymanak Airport",39.137798,65.165298,1047,"AS","UZ","UZ-QA","Maynanak","no",,,,,,,"UT73"
+26429,"UZ-UT77","closed","Kungirot Airport",43.082662,58.885077,180,"AS","UZ","UZ-QR","Kungirot","no",,,,,,,"Kungrad, UT77"
 313332,"UZM","small_airport","Hope Bay Aerodrome",68.156,-106.618,150,"NA","CA","CA-NU","Hope Bay","no",,"UZM",,"CHB3",,"https://en.wikipedia.org/wiki/Hope_Bay_Aerodrome",
 313684,"UZR","small_airport","Urzhar Airport",47.091786,81.668216,,"AS","KZ","KZ-ABA","Urzhar","yes","UASU","UZR","UASU",,,"https://en.wikipedia.org/wiki/Urzhar_Airport","Urdzhar, Үржар, Урджар"
 44551,"VA-0001","heliport","Eliporto Internazionale della Città del Vaticano",41.902,12.4465,221,"EU","VA","VA-U-A",,"no",,,,,,"https://en.wikipedia.org/wiki/Vatican_City_Heliport",
