@@ -10691,7 +10691,7 @@
 42863,"AR-0441","small_airport","Las Lilas Airport",-35.1328,-62.2175,350,"SA","AR","AR-B","Pasteur","no",,,,"PAS",,,
 42864,"AR-0442","small_airport","Malabrigo Airport",-29.35,-59.9667,177,"SA","AR","AR-S","Malabrigo","no",,,,"MLA",,,
 42865,"AR-0443","closed","Match Point Airport",-34.5161,-59.1339,82,"SA","AR","AR-B","Luján","no",,,,,,,"LMP, LMP"
-42866,"AR-0444","small_airport","Montes De Oca Airport",-32.5811,-61.8408,62,"SA","AR","AR-S","Montes de Oca","no",,,,"OCA",,,
+42866,"AR-0444","small_airport","Montes de Oca Airport",-32.582971,-61.842124,62,"SA","AR","AR-S","Montes de Oca","no",,,,"OCA",,,
 42867,"AR-0445","small_airport","Ñancu Airport",-35.6161,-63.7508,446,"SA","AR","AR-L","General Pico","no",,,,,,,
 42868,"AR-0446","small_airport","Pedro Ferrari Airport",-32.9278,-62.4336,354,"SA","AR","AR-X","Monte Buey","no",,,,"MBF",,,
 42869,"AR-0447","small_airport","Petrazzini Airport",-38.3478,-60.2761,350,"SA","AR","AR-B","Tres Arroyos","no",,,,"YOP",,,
@@ -18182,7 +18182,7 @@
 20291,"CA92","small_airport","Paradise Skypark Airport",39.71029,-121.616528,1300,"NA","US","US-CA","Paradise","no",,"PYS","CA92","CA92","http://paradiseairport.com/index.php","https://en.wikipedia.org/wiki/Paradise_Skypark","Formerly L24"
 16625,"CA95","heliport","St Joseph Medical Center Heliport",34.155314,-118.327759,568,"NA","US","US-CA","Burbank","no",,,"CA95","CA95",,,
 16627,"CA97","small_airport","Christy Airstrip",34.01888,-119.851625,250,"NA","US","US-CA","Santa Cruz Island","no",,,"CA97","CA97",,,
-16628,"CA98","heliport","Platform Ocs P-0188 Hondo Heliport",34.39070129394531,-120.12200164794922,142,"NA","US","US-CA","Santa Barbara","no",,,"CA98","CA98",,,
+16628,"CA98","heliport","Platform OCS-P 0188 Hondo Helideck",34.390701,-120.122002,142,"NA","US","US-CA","Santa Barbara Channel","no",,,"CA98","CA98","https://www.bsee.gov/stats-facts/ocs-regions/pacific/pacific-ocs-platforms/exxonmobil",,
 16629,"CA99","heliport","Aero Long Beach 8 Helipad",33.807162,-118.144573,121,"NA","US","US-CA","Long Beach","no",,,"CA99","CA99",,,
 306929,"CAA2","small_airport","St. André-Avellin Aerodrome",45.744319,-75.070267,550,"NA","CA","CA-QC","St. Andre Avellin","no",,,"CAA2","CAA2",,"https://en.wikipedia.org/wiki/Saint-Andr%C3%A9-Avellin_Aerodrome",
 335911,"CAA3","heliport","Westlock Healthcare Centre Heliport",54.1466,-113.854998,2153,"NA","CA","CA-AB","Westloc","no",,,"CAA3","CAA3","https://www.albertahealthservices.ca/findhealth/facility.aspx?id=1044401",,
@@ -18316,7 +18316,7 @@
 661,"CBB5","heliport","Port Alice (Hospital) Heliport",50.425754,-127.488595,50,"NA","CA","CA-BC","Port Alice","no",,,"CBB5","CBB5",,"https://en.wikipedia.org/wiki/List_of_heliports_in_Canada#196",
 508531,"CBB6","small_airport","Bowser Aerodrome",56.395182,-129.945021,1452,"NA","CA","CA-BC","Brucejack Mine","no",,,"CBB6","CBB6",,"https://en.wikipedia.org/wiki/Brucejack/Bowser_Aerodrome",
 508532,"CBB8","heliport","Ste-Barbe Heliport",45.17681,-74.219633,150,"NA","CA","CA-QC","Sainte-Barbe","no",,,"CBB8","CBB8",,"https://en.wikipedia.org/wiki/List_of_heliports_in_Canada#345",
-663,"CBB9","small_airport","Osoyoos Airport",49.0372009277,-119.488998413,1100,"NA","CA","CA-BC","Osoyoos","no",,,"CBB9","CBB9","http://www.sunnyosoyoos.com/webpages1/airport.htm","https://en.wikipedia.org/wiki/Osoyoos_Airport","BB9"
+663,"CBB9","small_airport","Osoyoos Airport",49.037201,-119.488998,1100,"NA","CA","CA-BC","Osoyoos","no",,,"CBB9","CBB9","http://www.sunnyosoyoos.com/webpages1/airport.htm","https://en.wikipedia.org/wiki/Osoyoos_Airport",
 664,"CBBC","medium_airport","Bella Bella (Campbell Island) Airport",52.185001,-128.156994,141,"NA","CA","CA-BC","Bella Bella","yes","CBBC","ZEL","CBBC","CBBC",,"https://en.wikipedia.org/wiki/Bella_Bella_(Campbell_Island)_Airport","BBC"
 301825,"CBC","small_airport","Cherrabun Airport",-18.917777777800005,125.537777778,540,"OC","AU","AU-WA",,"no",,"CBC",,,,,
 665,"CBC2","small_airport","Ford Bay Airport",66.0374984741211,-124.71499633789062,673,"NA","CA","CA-NT","Ford Bay","no",,,"CBC2","CBC2",,"https://en.wikipedia.org/wiki/Ford_Bay_Airport","BC2"
@@ -26415,7 +26415,7 @@
 31113,"FEFE","small_airport","Mobaye Mbanga Airport",4.37465,21.131901,1332,"AF","CF","CF-BK","Mobaye Mbanga","no","FEFE",,"FEFE",,,"https://en.wikipedia.org/wiki/Mobaye_Mbanga_Airport",
 2873,"FEFF","large_airport","Bangui M'Poko International Airport",4.39848,18.518801,1208,"AF","CF","CF-MP","Bangui","yes","FEFF","BGF","FEFF",,,"https://en.wikipedia.org/wiki/Bangui_M'Poko_International_Airport",
 30703,"FEFG","small_airport","Bangassou Airport",4.784999847412109,22.7810001373291,1706,"AF","CF","CF-MB","Bangassou","no","FEFG","BGU","FEFG",,,"https://en.wikipedia.org/wiki/Bangassou_Airport",
-31687,"FEFI","small_airport","Birao Airport",10.23639965057373,22.716899871826172,1696,"AF","CF","CF-VR","Birao","no","FEFI","IRO","FEFI",,,"https://en.wikipedia.org/wiki/Birao_Airport",
+31687,"FEFI","small_airport","Birao Airport",10.23639965057373,22.716899871826172,1696,"AF","CF","CF-VK","Birao","no","FEFI","IRO","FEFI",,,"https://en.wikipedia.org/wiki/Birao_Airport",
 31114,"FEFK","small_airport","Kembé Airport",4.6,21.867001,1913,"AF","CF","CF-BK","Kembé","no","FEFK",,"FEFK",,,"https://en.wikipedia.org/wiki/Kemb%C3%A9_Airport",
 30684,"FEFM","small_airport","Bambari Airport",5.847012,20.64992,1549,"AF","CF","CF-UK","Bambari","no","FEFM","BBY","FEFM",,,"https://en.wikipedia.org/wiki/Bambari_Airport",
 32016,"FEFN","small_airport","N'Délé Airport",8.427206039428711,20.635156631469727,1631,"AF","CF","CF-BB","N'Délé","no","FEFN","NDL","FEFN",,,"https://en.wikipedia.org/wiki/N%27D%C3%A9l%C3%A9_Airport","Ndele"
@@ -26438,7 +26438,7 @@
 31123,"FEGI","small_airport","Grimari Airport",5.683000087738037,20.049999237060547,1312,"AF","CF","CF-UK","Grimari","no",,,"FEGI",,,,
 31124,"FEGL","small_airport","Gordil Airport",9.581117,21.728172,1427,"AF","CF","CF-BB","Melle","no","FEGL","GDI","FEGL",,,"https://en.wikipedia.org/wiki/Gordil_Airport","Gourdil, Manovo-Gounda St. Floris National Park"
 30775,"FEGM","small_airport","Bakouma Airport",5.693999767303467,22.801000595092773,1640,"AF","CF","CF-MB","Bakouma","no","FEGM","BMF","FEGM",,,"https://en.wikipedia.org/wiki/Bakouma_Airport",
-32084,"FEGO","small_airport","Ouanda Djallé Airport",8.899999618530273,22.783000946044922,1985,"AF","CF","CF-VR","Ouanda Djallé","no","FEGO","ODJ","FEGO",,,"https://en.wikipedia.org/wiki/Ouanda_Djall%C3%A9_Airport",
+32084,"FEGO","small_airport","Ouanda Djallé Airport",8.899999618530273,22.783000946044922,1985,"AF","CF","CF-VK","Ouanda Djallé","no","FEGO","ODJ","FEGO",,,"https://en.wikipedia.org/wiki/Ouanda_Djall%C3%A9_Airport",
 32204,"FEGR","small_airport","Rafaï Airport",4.988609790802002,23.927799224853516,1759,"AF","CF","CF-MB","Rafaï","no","FEGR","RFA","FEGR",,,"https://en.wikipedia.org/wiki/Rafa%C3%AF_Airport",
 30686,"FEGU","small_airport","Bouca Airport",6.517000198364258,18.267000198364258,1532,"AF","CF","CF-AC","Bouca","no","FEGU","BCF","FEGU",,,"https://en.wikipedia.org/wiki/Bouca_Airport",
 30787,"FEGZ","small_airport","Bozoum Airport",6.344170093536377,16.3218994140625,2215,"AF","CF","CF-OP","Bozoum","no","FEGZ","BOZ","FEGZ",,,"https://en.wikipedia.org/wiki/Bozoum_Airport",
@@ -32360,6 +32360,7 @@
 17991,"IL12","small_airport","Kinsey Airport",39.880001,-90.465103,455,"NA","US","US-IL","Arenzville","no",,,"IL12","IL12",,,"Kinsey RLA"
 17993,"IL14","heliport","Stark Heliport",40.47999954223633,-89.02169799804688,750,"NA","US","US-IL","Bloomington","no",,,"IL14","IL14",,,
 17994,"IL15","small_airport","Runyan Aviation Airport",40.569400787353516,-90.54869842529297,660,"NA","US","US-IL","Bushnell","no",,,"IL15","IL15",,,
+613568,"IL16","small_airport","Klein-O'Neal Airport",38.685204,-87.542923,413,"NA","US","US-IL","Lawrenceville","no",,,"IL16","IL16",,,
 610827,"IL17","heliport","Toler RLA Heliport",37.971146,-89.222458,416,"NA","US","US-IL","Villa Grove","no",,,"IL17","IL17",,,
 17998,"IL19","heliport","Shawnee Community College Heliport",37.2672004699707,-89.0322036743164,440,"NA","US","US-IL","Ullin","no",,,"IL19","IL19",,,
 17999,"IL20","heliport","Il Emergency Operations Center Heliport",39.61140060424805,-89.60440063476562,590,"NA","US","US-IL","Springfield","no",,,"IL20","IL20",,,
@@ -41203,10 +41204,10 @@
 20712,"KOCF","small_airport","Ocala International Airport - Jim Taylor Field",29.17259979,-82.22419739,90,"NA","US","US-FL","Ocala","no","KOCF","OCF","KOCF","OCF","http://www.ocalafl.org/airport/","https://en.wikipedia.org/wiki/Ocala_International_Airport",
 20713,"KOCH","small_airport","A L Mangham Jr. Regional Airport",31.57799911,-94.70950317,355,"NA","US","US-TX","Nacogdoches","no","KOCH","OCH","KOCH","OCH","http://www.ci.nacogdoches.tx.us/index.aspx?nid=634",,
 20714,"KOCQ","small_airport","J. Douglas Bake Memorial Airport",44.874286,-87.91171,604,"NA","US","US-WI","Oconto","no",,,"KOCQ","OCQ",,"https://en.wikipedia.org/wiki/Oconto_%E2%80%93_J._Douglas_Bake_Municipal_Airport",
-20715,"KOCW","small_airport","Warren Field",35.570499420166,-77.049797058105,38,"NA","US","US-NC","Washington","no","KOCW","OCW","KOCW","OCW","http://www.washingtonnc.gov/airport",,
+20715,"KOCW","small_airport","Warren Field",35.570499,-77.049797,38,"NA","US","US-NC","Washington","no","KOCW","OCW","KOCW","OCW","https://flykocw.com/","https://en.wikipedia.org/wiki/Washington%E2%80%93Warren_Airport",
 20716,"KODO","small_airport","Odessa Schlemeyer Field",31.920601,-102.387001,3004,"NA","US","US-TX","Odessa","no",,"ODT","KODO","ODO","https://www.ectorcountytx.gov/Directory.aspx?DID=23","https://en.wikipedia.org/wiki/Odessa-Schlemeyer_Field","E02, Ector County"
 20717,"KODX","small_airport","Evelyn Sharp Field",41.62419891357422,-98.95240020751953,2070,"NA","US","US-NE","Ord","no",,,"KODX","ODX",,,
-20718,"KOEA","small_airport","O'Neal Airport",38.68521,-87.543138,414,"NA","US","US-IL","Lawrenceville","no",,"OEA","KOEA","OEA",,"https://en.wikipedia.org/wiki/O%27Neal_Airport",
+20718,"KOEA","closed","O'Neal Airport",38.691436,-87.552244,414,"NA","US","US-IL","Lawrenceville","no",,,,,,"https://en.wikipedia.org/wiki/O%27Neal_Airport","KOEA, OEA"
 20719,"KOEB","small_airport","Branch County Memorial Airport",41.933399,-85.052597,959,"NA","US","US-MI","Coldwater","no",,,"KOEB","OEB",,"https://en.wikipedia.org/wiki/Branch_County_Memorial_Airport",
 20720,"KOEL","small_airport","Oakley Municipal Airport",39.109901428222656,-100.81600189208984,3045,"NA","US","US-KS","Oakley","no",,,"KOEL","OEL",,,
 20721,"KOEO","small_airport","L O Simenstad Municipal Airport",45.310001,-92.691902,903,"NA","US","US-WI","Osceola","no","KOEO","OEO","KOEO","OEO","https://osceolaaero.com","https://en.wikipedia.org/wiki/L.O._Simenstad_Municipal_Airport",
@@ -57834,7 +57835,7 @@
 5984,"SBTK","medium_airport","Tarauacá Airport",-8.155534,-70.782985,646,"SA","BR","BR-AC","Tarauacá","no","SBTK","TRQ","SBTK","AC0004",,"https://en.wikipedia.org/wiki/Tarauac%C3%A1_Airport",
 5985,"SBTL","medium_airport","Telêmaco Borba Airport",-24.317801,-50.6516,2610,"SA","BR","BR-PR","Telêmaco Borba","no",,"TEC","SSVL","PR0007",,"https://en.wikipedia.org/wiki/Tel%C3%AAmaco_Borba_Airport","SBTL"
 5986,"SBTR","small_airport","Torres Airport",-29.4149,-49.810001,30,"SA","BR","BR-RS","Torres","no",,"TSQ","SSTE","RS0011",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Torres","SBTR"
-5987,"SBTS","medium_airport","Tiriós Airport",2.224537,-55.944711,1127,"SA","BR","BR-PA","Aldeia Tiriós","no",,"OBI","SBTS","PA9002",,,"Óbidos, Base das Canoas"
+5987,"SBTS","medium_airport","Óbidos/Tiriós Airport",2.224537,-55.944711,1127,"SA","BR","BR-PA","Aldeia Tiriós","no",,"OBI","SBTS","PA9002",,,"Base das Canoas"
 5988,"SBTT","medium_airport","Tabatinga International Airport",-4.25567,-69.935799,263,"SA","BR","BR-AM","Tabatinga","yes","SBTT","TBT","SBTT","AM0005",,"https://en.wikipedia.org/wiki/Tabatinga_International_Airport",
 5989,"SBTU","medium_airport","Tucuruí Airport",-3.78601,-49.720299,830,"SA","BR","BR-PA","Tucuruí","yes","SBTU","TUR","SBTU","PA0007",,"https://en.wikipedia.org/wiki/Tucuru%C3%AD_Airport",
 42738,"SBTV","small_airport","Terravista Airport",-16.541416,-39.10811,164,"SA","BR","BR-BA","Porto Seguro","no",,,"SBTV","BA0068",,"https://pt.wikipedia.org/wiki/Aeroporto_Terravista",
@@ -59473,7 +59474,7 @@
 512532,"SECI","small_airport","Calica Airstrip",-2.516987,-80.13594,13,"SA","EC","EC-G","Los Lojas","no",,,"SECI",,,,
 512534,"SECK","small_airport","Chankuap Airstrip",-2.240933,-77.459008,1499,"SA","EC","EC-S","Morona Santiago","no",,,"SECK",,,,
 6052,"SECM","small_airport","Hacienda Clementina Airport",-1.7062699794769287,-79.37889862060547,328,"SA","EC","EC-R","Pozuelos","no",,,"SECM",,,,
-6053,"SECO","medium_airport","Francisco De Orellana Airport",-0.462886,-76.986801,834,"SA","EC","EC-D","Coca","yes","SECO","OCC","SECO",,,"https://en.wikipedia.org/wiki/Francisco_de_Orellana_Airport",
+6053,"SECO","medium_airport","Francisco de Orellana Airport",-0.457206,-76.989893,834,"SA","EC","EC-D","Coca","yes","SECO","OCC","SECO",,,"https://en.wikipedia.org/wiki/Francisco_de_Orellana_Airport",
 41117,"SECQ","small_airport","Coaque Airport",0.016175,-80.091923,131,"SA","EC","EC-M","Coaque","no",,,"SECQ",,,,
 41133,"SECR","small_airport","Curaray Airport",-1.384465,-76.938944,832,"SA","EC","EC-Y","Curacay","no",,,"SECR",,,,
 6054,"SECU","medium_airport","Mariscal Lamar Airport",-2.88947,-78.984398,8306,"SA","EC","EC-A","Cuenca","yes","SECU","CUE","SECU",,,"https://en.wikipedia.org/wiki/Mariscal_Lamar_International_Airport",
@@ -63396,7 +63397,7 @@
 327415,"SNTE","heliport","Terras II Heliport",-23.342778,-47.306111,2139,"SA","BR","BR-SP","Itu","no",,,"SNTE","SP0731",,,
 399,"SNTF","small_airport","9 de Maio - Teixeira de Freitas Airport",-17.524392,-39.668499,344,"SA","BR","BR-BA","Teixeira de Freitas","no","SNTF","TXF","SNTF","BA0016",,"https://en.wikipedia.org/wiki/Teixeira_de_Freitas_Airport",
 327413,"SNTH","heliport","Fazenda São Francisco Heliport",-3.211666,-45.033333,49,"SA","BR","BR-MA","Viana","no",,,"SNTH",,,,
-400,"SNTI","small_airport","Óbidos Municipal Airport",-1.867981,-55.514596,328,"SA","BR","BR-PA","Óbidos","no","SNTI",,"SNTI","PA0016",,"https://en.wikipedia.org/wiki/Óbidos_Airport",
+400,"SNTI","small_airport","Óbidos Airport",-1.867981,-55.514596,328,"SA","BR","BR-PA","Óbidos","no","SNTI",,"SNTI","PA0016",,,
 30155,"SNTK","small_airport","Monte Carmelo Airport",-18.718712,-47.485187,2969,"SA","BR","BR-MG","Monte Carmelo","no",,,"SD4L","MG0067",,,"SNTK"
 401,"SNTL","small_airport","Brigadeiro Sampaio Airport",-4.857619,-40.37473,1207,"SA","BR","BR-CE","Tamboril","no",,,"SNXA","CE0132",,,"SNTL, Tamboril Airport"
 37267,"SNTM","closed","Turmalina Regional Airport",-17.267198,-42.726794,2629,"SA","BR","BR-MG","Turmalina","no",,,,,,,"SNTM, MG0068"
@@ -83838,7 +83839,7 @@
 298810,"YBFT","small_airport","Beaufort",-37.495,143.43,1300,"OC","AU","AU-VIC",,"no",,,"YBFT",,,,
 610132,"YBFW","small_airport","Beefwood HLS",-23.311725,148.485371,855,"OC","AU","AU-QLD",,"no","YBFW",,"YBFW",,,,
 38248,"YBGB","small_airport","Beagle Bay Airport",-17.0165,122.6464,124,"OC","AU","AU-WA","Dampier Peninsula","no",,"BEE","YBGB",,,,
-298811,"YBGD","small_airport","Boolgeeda",-22.541111,117.269444,1871,"OC","AU","AU-WA",,"no","YBGD","OCM","YBGD",,,"https://en.wikipedia.org/wiki/Boolgeeda_Airport",
+298811,"YBGD","small_airport","Boolgeeda Airport",-22.540311,117.269485,1871,"OC","AU","AU-WA","Brockman 4 mine","no","YBGD","OCM","YBGD",,,"https://en.wikipedia.org/wiki/Boolgeeda_Airport",
 27374,"YBGI","small_airport","Balgair Airport",-31.066699981689453,125.66699981689453,,"OC","AU","AU-WA",,"no",,,"YBGI",,,,
 27375,"YBGO","small_airport","Balgo Hill Airport",-20.148333,127.973889,1440,"OC","AU","AU-WA","Balgo","no","YBGO","BQW","YBGO",,,"https://en.wikipedia.org/wiki/Balgo_Hill_Airport",
 27376,"YBGR","small_airport","Bridgewater Airport",-36.619558,143.952109,91,"OC","AU","AU-VIC","Bridgewater On Loddon","no","YBGR",,"YBGR",,,,
