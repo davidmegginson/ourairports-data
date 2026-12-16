@@ -12324,7 +12324,7 @@
 311850,"AYOD","small_airport","Obura Airstrip",-6.5507,145.9728,5600,"OC","PG","PG-EHG","Obura","no",,,"AYOD","OBU",,,
 313220,"AYOE","small_airport","Konge Airport",-6.2239,147.2152,5900,"OC","PG","PG-MPL","Konge","no","AYOE","KGB","AYOE","KGE",,,
 306981,"AYOF","small_airport","Okao Airport",-5.55666666667,141.032777778,450,"OC","PG","PG-WPD","Okao","no","AYOF","OKV","AYOF","OKO",,,
-306980,"AYOG","small_airport","Ogeranang Airport",-6.46675,147.364166667,5850,"OC","PG","PG-MPL",,"no","AYOG","OGE","AYOG","OGN",,,
+306980,"AYOG","small_airport","Ogeranang Airport",-6.46675,147.364167,5850,"OC","PG","PG-MPL",,"no","AYOG","OGE","AYOG","OGN",,,
 311907,"AYOH","small_airport","Okisai Airstrip",-4.7065,141.9006,310,"OC","PG","PG-SAN","Okisai","no",,,"AYOH","OKS",,,
 311909,"AYOJ","small_airport","Oksapmin Airport",-5.2261,142.2259,5140,"OC","PG","PG-SAN","Oksapmin","no","AYOJ","OKP","AYOJ","OKN",,,
 313218,"AYOK","small_airport","Komako Airport",-7.3984,145.8827,3960,"OC","PG","PG-GPK","Komako","no","AYOK","HOC","AYOK","KMA",,,
@@ -18099,6 +18099,24 @@
 613504,"CA-1373","seaplane_base","Gogama Water Aerodrome",47.672,-81.713,1142,"NA","CA","CA-ON","Gogama","no",,,,"NB6",,,
 613562,"CA-1374","heliport","Gros Cap Reefs Light Helipad",46.511667,-84.614722,,"NA","CA","CA-ON",,"no",,,,,,"https://en.wikipedia.org/wiki/Gros_Cap_Reefs_Light",
 613563,"CA-1375","heliport","Colchester Reef Light Helipad",41.932194,-82.891,,"NA","CA","CA-ON","Colchester","no",,,,,,"https://en.wikipedia.org/wiki/Colchester_Reef_Light_(Lake_Erie,_West)",
+613579,"CA-1376","heliport","Prince Shoal Light Helipad",48.108115,-69.614359,,"NA","CA","CA-ON","Tadoussac","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=11796",,
+613580,"CA-1377","heliport","Langara Point Lightstation Helipad",54.255354,-133.056386,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14952",,
+613581,"CA-1378","heliport","McInnes Island Lightstation Helipad",52.262504,-128.72215,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14915",,
+613582,"CA-1379","heliport","Dryad Point Lightstation Helipad",52.183879,-128.113643,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14776",,
+613583,"CA-1380","heliport","Pointer Island Lighthouse Helipad",52.061439,-127.948633,,"NA","CA","CA-BC",,"no",,,,,,,
+613584,"CA-1381","heliport","Pine Island Lightstation Helipad",50.975866,-127.728569,,"NA","CA","CA-BC",,"no",,,,,,,
+613585,"CA-1382","heliport","Pultney Point Lightstation Helipad",50.630715,-127.15492,,"NA","CA","CA-BC",,"no",,,,,,,
+613586,"CA-1383","heliport","Estevan Point Lightstation Helipad",49.382631,-126.5444,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14515",,
+613587,"CA-1384","heliport","Lennard Island Lightstation Helipad",49.111643,-125.924397,,"NA","CA","CA-BC",,"no",,,,,,,
+613588,"CA-1385","heliport","Cape Beale Lightstation Helipad",48.787364,-125.215977,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14672",,
+613589,"CA-1386","heliport","Pachena Point Lightstation Helipad",48.72224,-125.097091,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14713",,
+613590,"CA-1387","heliport","Portlock Point Lighthouse Helipad",48.827813,-123.352438,,"NA","CA","CA-BC",,"no",,,,,,,
+613591,"CA-1388","heliport","Entrance Island Lightstation Helipad",49.209046,-123.809266,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14815",,
+613592,"CA-1389","heliport","Winchelsea Islands Helipad",49.294211,-124.084568,,"NA","CA","CA-BC","Nanoose Bay","no",,,,,,,
+613593,"CA-1390","heliport","Canadian Forces Maritime Experimental and Test Ranges Heliport",49.266762,-124.149842,,"NA","CA","CA-BC","Nanoose Bay","no",,,,,,,
+613594,"CA-1391","heliport","Ballenas Island Lightstation Helipad",49.349776,-124.159418,,"NA","CA","CA-BC",,"no",,,,,,,
+613595,"CA-1392","heliport","Merry Island Lightstation Helipad",49.467361,-123.913336,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14772",,
+613596,"CA-1393","closed","Vancouver Post Office Helipad",49.28067,-123.113769,,"NA","CA","CA-BC","Vancouver","no",,,,,,,
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -19101,7 +19119,7 @@
 340298,"CI-0003","small_airport","Wèoulo Airport",4.6874,-7.0773,,"AF","CI","CI-BS","Wèoulo","no",,,,,,,
 341665,"CI-0004","heliport","Alassane Ouattara Helipad",5.32812,-3.97654,,"AF","CI","CI-AB","Abidjan","no",,,,,,,
 355241,"CI-0005","small_airport","Zagné Airport",6.215391,-7.500315,732,"AF","CI","CI-MG","Zagné","no",,,,,,,
-31125,"CI-0006","closed","Ferkessédougou Airport",9.592774,-5.23344,1102,"AF","CI","CI-SV","Ferkessédougou","no",,,,,,"https://en.wikipedia.org/wiki/Ferkess%C3%A9dougou_Airport","DIFK, DIFK, FEK"
+31125,"CI-0006","small_airport","Ferkessédougou Airport [CLOSED]",9.592774,-5.23344,1102,"AF","CI","CI-SV","Ferkessédougou","no","DIFK","FEK","DIFK",,,"https://en.wikipedia.org/wiki/Ferkess%C3%A9dougou_Airport",
 598859,"CI-0007","closed","Bongouanou Airport",6.648528,-4.20703,705,"AF","CI","CI-LC","Bongouanou","no",,,,,,,"BGG"
 576227,"CIO2","heliport","Îles aux Oies Heliport",47.1375,-70.478333,3,"NA","CA","CA-QC","Îles aux Oies","no",,,"CIO2","CIO2",,,
 312506,"CIV","seaplane_base","Chomley Seaplane Base",55.217,-132.21,,"NA","US","US-AK","Chomley","no",,,,,,,"CIV"
@@ -23131,14 +23149,14 @@
 2099,"DIKO","medium_airport","Korhogo Airport",9.38718,-5.55666,1214,"AF","CI","CI-SV","Korhogo","yes","DIKO","HGO","DIKO",,,"https://en.wikipedia.org/wiki/Korhogo_Airport",
 2100,"DIMN","medium_airport","Man Airport",7.27207,-7.58736,1089,"AF","CI","CI-MG",,"no","DIMN","MJC","DIMN",,,"https://en.wikipedia.org/wiki/Man_Airport",
 31742,"DIOD","small_airport","Odienne Airport",9.539457,-7.56134,1365,"AF","CI","CI-DN","Odienne","no","DIOD","KEO","DIOD",,,"https://en.wikipedia.org/wiki/Odienn%C3%A9_Airport",
-32095,"DIOF","small_airport","Ouango Fitini Airport",9.6,-4.05,974,"AF","CI","CI-ZZ","Ouango Fitini","no","DIOF","OFI","DIOF",,,"https://en.wikipedia.org/wiki/Ouango_Fitini_Airport",
+32095,"DIOF","small_airport","Ouango Fitini Airport",9.6,-4.05,974,"AF","CI","CI-ZZ","Ouango Fitini","no","DIOF","OFI","DIOF",,,"https://web.archive.org/web/20250614002020/https://en.wikipedia.org/wiki/Ouango_Fitini_Airport",
 32280,"DISG","small_airport","Séguéla Airport",7.96,-6.644167,1056,"AF","CI","CI-WR","Séguéla","no","DISG","SEO","DISG",,,"https://en.wikipedia.org/wiki/S%C3%A9gu%C3%A9la_Airport",
 2101,"DISP","medium_airport","San Pedro Airport",4.74672,-6.66082,26,"AF","CI","CI-BS",,"yes","DISP","SPY","DISP",,,"https://en.wikipedia.org/wiki/San_P%C3%A9dro_Airport",
 32750,"DISS","small_airport","Sassandra Airport",4.928888,-6.133156,203,"AF","CI","CI-BS","Sassandra","no","DISS","ZSS","DISS",,,"https://en.wikipedia.org/wiki/Sassandra_Airport",
 28483,"DITB","small_airport","Tabou Airport",4.437809467315674,-7.362728118896484,39,"AF","CI","CI-BS","Tabou","no","DITB","TXU","DITB",,,"https://en.wikipedia.org/wiki/Tabou_Airport",
 316459,"DITM","small_airport","Mahana Airport",8.2934,-7.674,1583,"AF","CI","CI-WR","Touba","no","DITM","TOZ","DITM",,,"https://en.wikipedia.org/wiki/Mahana_Airport",
 317279,"DIW","seaplane_base","Mawella Lagoon Seaplane Base",5.990192,80.733129,16,"AS","LK","LK-3","Dickwella","no",,"DIW",,,,,
-2102,"DIYO","large_airport","Yamoussoukro International Airport",6.90317,-5.36558,699,"AF","CI","CI-YM","Yamoussoukro","no","DIYO","ASK","DIYO",,,"https://en.wikipedia.org/wiki/Yamoussoukro_Airport",
+2102,"DIYO","medium_airport","Yamoussoukro International Airport",6.903143,-5.366098,699,"AF","CI","CI-YM","Yamoussoukro","no","DIYO","ASK","DIYO",,,"https://en.wikipedia.org/wiki/Yamoussoukro_Airport",
 340219,"DJ-0001","small_airport","Holhol Airport",11.30608,42.91968,,"AF","DJ","DJ-AS","Holhol","no",,,,,,,
 343523,"DJ-0002","closed","Djibouti Hassan Gouled International Airport",11.54796,43.12446,108,"AF","DJ","DJ-DJ","Balbala","no",,,,,,,
 350004,"DJ-0003","heliport","Chinese People's Liberation Army Support Base in Djibouti",11.590843,43.063415,39,"AF","DJ","DJ-DJ","Doraleh","no",,,,,,"https://en.m.wikipedia.org/wiki/Chinese_People%27s_Liberation_Army_Support_Base_in_Djibouti",
@@ -45555,7 +45573,7 @@
 4677,"LW75","small_airport","Stenkovec Brazda Airfield",42.0594,21.388514,1150,"EU","MK","MK-008","Brazda, Čučer-Sandevo","no",,,"LWSN",,"https://aeroklubskopje.mk/en/home/","https://en.wikipedia.org/wiki/Stenkovec_Brazda_Airfield","LW75"
 313843,"LWA","small_airport","Lebak Rural Airport",6.6739,124.0581,16,"AS","PH","PH-SUK","Lebak","no",,"LWA",,,,,"Doña Annie Sabala Vallite Alabastro Memorial Private, Lorenzo Palileo"
 21733,"LWD","small_airport","Lamoni Municipal Airport",40.633301,-93.902199,1131,"NA","US","US-IA","Lamoni","no",,,"KLWD","LWD",,,
-4572,"LWOH","large_airport","Ohrid St. Paul the Apostle Airport",41.18,20.7423,2313,"EU","MK","MK-003","Ohrid","yes","LWOH","OHD","LWOH",,"https://ohd.airports.com.mk/","https://en.wikipedia.org/wiki/Ohrid_Airport",
+4572,"LWOH","medium_airport","Ohrid St. Paul the Apostle Airport",41.18,20.7423,2313,"EU","MK","MK-003","Ohrid","yes","LWOH","OHD","LWOH",,"https://ohd.airports.com.mk/","https://en.wikipedia.org/wiki/Ohrid_Airport",
 4573,"LWSK","large_airport","Skopje International Airport",41.958087,21.622581,781,"EU","MK","MK-008","Ilinden","yes","LWSK","SKP","LWSK",,"http://skp.airports.com.mk/","https://en.wikipedia.org/wiki/Skopje_Airport","Petrovec"
 331642,"LWST","small_airport","Suchevo Recreational Airfield",41.759745,22.147781,,"EU","MK","MK-002","Štip","no","LWST",,"LWST",,,,"Сушево, LWDFG, Štip Sport Airfield"
 4574,"LXGB","large_airport","Gibraltar Airport",36.151679,-5.34978,12,"EU","GI","GI-U-A","Gibraltar","yes","LXGB","GIB","LXGB",,"https://www.gibraltarairport.gi/","https://en.wikipedia.org/wiki/Gibraltar_Airport",
@@ -51174,7 +51192,7 @@
 42222,"NO-0127","closed","Svea Airport",77.896944,16.725,32,"EU","NO","NO-21","Sveagruva","no",,,,,,"https://en.wikipedia.org/wiki/Svea_Airport","ENSA"
 597398,"NO-0128","heliport","Jotun FPSO",59.241167,2.3945,,"EU","NO","NO-XX","Block 25/11 - Balder field","no",,,,"ENXN",,,"ENXN, Oil&Gas"
 598385,"NO-0129","closed","Petrojarl Knarr Helideck",61.781944,2.831944,116,"EU","NO","NO-XX","Norwegian Sea","no",,,,,"https://alterainfra.com/vessels/petrojarl-knarr",,"ENQP"
-608081,"NO-0130","small_airport","Torod Airstrip",59.1841,10.40582,,"EU","NO","NO-39",,"no",,,,,,,
+613577,"NO-0130","small_airport","Torød Airstrip",59.183346,10.405103,190,"EU","NO","NO-39","Torød","no",,,,,,,
 306971,"NOM","small_airport","Nomad River Airport",-6.294,142.234167,305,"OC","PG","PG-WPD","Nomad River","no",,"NOM","AYNR","NDR",,,
 308248,"NOO","small_airport","Naoro Airport",-9.254455,147.621352,2372,"OC","PG","PG-CPM","Naoro Vilage","no",,"NOO","AYNL","NAO",,,
 308292,"NP-0001","small_airport","Kamal Bazar Airport",29.0531,81.34256,6440,"AS","NP","NP-P7","Kamal Bazar","no",,,,,,,
@@ -52056,7 +52074,7 @@
 23571,"OG62","heliport","Myrtle Creek Municipal Heliport",43.023314,-123.281311,608,"NA","US","US-OR","Myrtle Creek","no",,,"OG62","OG62",,,
 45728,"OG63","small_airport","Gilbert Airport",45.648889,-123.039444,211,"NA","US","US-OR","North Plains","no",,,"OG63","OG63",,,
 333111,"OG64","heliport","River Bend Hospital Heliport",44.081312,-123.026243,589,"NA","US","US-OR","Springfield","no",,,"OG64","OG64",,,
-315194,"OGM","small_airport","Ogobsucum Airport",9.1383,-77.93385,13,"NA","PA","PA-GY","Ustupu","no",,"OGM",,,,"https://en.wikipedia.org/wiki/Ustupu-Ogobsucum_Airport","Ogobsucun, Ogubsucum, Ogubsucun, Ustupo"
+315194,"OGM","small_airport","Ogobsucum Airport",9.1383,-77.93385,13,"NA","PA","PA-KY","Ustupu","no",,"OGM",,,,"https://en.wikipedia.org/wiki/Ustupu-Ogobsucum_Airport","Ogobsucun, Ogubsucum, Ogubsucun, Ustupo"
 345149,"OH01","heliport","Grant Medical Center Heliport",39.96065,-82.99152,,"NA","US","US-OH","Columbus","no",,,"OH01","OH01",,,
 23573,"OH03","small_airport","Woodworth Airport",41.792301177978516,-81.05819702148438,678,"NA","US","US-OH","Madison","no",,,"OH03","OH03",,,
 346783,"OH04","heliport","Knox Community Hospital Helipad",40.398827,-82.449024,1190,"NA","US","US-OH","Mount Vernon","no",,,"OH04","OH04",,,
@@ -52445,9 +52463,9 @@
 5223,"OLKA","medium_airport","Rene Mouawad Air Base",34.589298,36.011299,75,"AS","LB","LB-AS","Tripoli","no","OLKA","KYE","OLKA",,,"https://en.wikipedia.org/wiki/Rene_Mouawad_Air_Base","Kleyate Airport, Al Qulay'at, Qulayaat, El Qlaïaat, Ṭarābulus, مطار الرئيس الشهيد رينيه"
 5224,"OLRA","medium_airport","Rayak Air Base",33.850799560546875,35.987701416015625,3018,"AS","LB","LB-BI","Rayak","no",,,"OLRA",,,"https://en.wikipedia.org/wiki/Rayak_Air_Base",
 43868,"OM-0001","small_airport","Dibba Airport",25.614229,56.2444,45,"AS","OM","OM-MU","Dibba al Baya","no",,"BYB",,,,"https://en.wikipedia.org/wiki/Dibba_Airport",
-299737,"OM-0002","small_airport","Adam Airport",22.4919444444,57.3838888889,1075,"AS","OM","OM-DA","Adam","no",,"AOM",,,,"https://en.wikipedia.org/wiki/Adam_Airport",
+299737,"OM-0002","small_airport","Adam Airport",22.491944,57.383889,1075,"AS","OM","OM-DA","Adam","no","OOAD","AOM","OOAD",,,"https://en.wikipedia.org/wiki/Adam_Airport",
 299738,"OM-0003","large_airport","Duqm International Airport",19.501944,57.634167,364,"AS","OM","OM-WU","Duqm","yes","OODQ","DQM","OODQ",,"http://www.omanairports.com/","https://en.wikipedia.org/wiki/Duqm_Jaaluni_Airport",
-299747,"OM-0004","medium_airport","Mussanah Airport",23.640556,57.4875,372,"AS","OM","OM-BA","Al Masna'ah","no",,"MNH","OOMN",,,"https://en.wikipedia.org/wiki/Rustaq_Airport","Musanaa, Wadi al Maawil, Al Muladdah, OORQ, Rustaq Airport"
+299747,"OM-0004","medium_airport","Mussanah Airport",23.640556,57.4875,372,"AS","OM","OM-BJ","Al Masna'ah","no",,"MNH","OOMN",,,"https://en.wikipedia.org/wiki/Rustaq_Airport","Musanaa, Wadi al Maawil, Al Muladdah, OORQ, Rustaq Airport"
 319194,"OM-0005","heliport","Armed Forces Beach Club Helipad",23.605048,58.331587,,"AS","OM","OM-MA","Muscat","no",,,,,,,
 340195,"OM-0006","closed","Ras al Hadd Airfield",22.53449,59.78791,13,"AS","OM","OM-SH","Al Hadd","no",,,,,,,
 340196,"OM-0007","medium_airport","Ras al Hadd Airport",22.25691,59.74067,,"AS","OM","OM-SH","Ras ar Ruays","no",,,"OORH",,,"https://en.wikipedia.org/wiki/Ras_al_Hadd_Airport",
@@ -52514,24 +52532,25 @@
 23848,"OMU9","small_airport","Kollmeyer Airport",38.88420104980469,-92.9854965209961,810,"NA","US","US-MO","Pilot Grove","no",,,"OMU9","OMU9",,,
 313340,"OMY","small_airport","Preah Vinhear Airport",13.7597,104.97173,350,"AS","KH","KH-13","Tbeng Meanchey","no",,"OMY",,,,"https://en.wikipedia.org/wiki/Thbeng_Meanchey_Airport",
 5225,"OO42","small_airport","Manston Air Base",16.990400314331055,53.35879898071289,3182,"AS","OM","OM-ZU","Manston","no",,,,,,,"OO42"
-525853,"OOBB","small_airport","Butabul Airport",21.178,55.463682,325,"AS","OM","OM-WU","Ramlat Bū Tubūl","no",,,"OOBB",,,"https://en.wikipedia.org/wiki/Butabul_Airport",
+525853,"OOBB","small_airport","Butabul Airport",21.178,55.463682,325,"AS","OM","OM-WU","Ramlat Bū Tubūl","no","OOBB",,"OOBB",,,"https://en.wikipedia.org/wiki/Butabul_Airport",
 32217,"OOBR","small_airport","Buraimi Airport",24.241626,55.783674,970,"AS","OM","OM-BU","Buraimi","no","OOBR","RMB","OOBR",,,"https://en.wikipedia.org/wiki/Buraimi_Airport",
 32114,"OOFD","small_airport","Fahud Airport",22.354759,56.484146,552,"AS","OM","OM-ZA","Fahud","no","OOFD","FAU","OOFD",,,"https://en.wikipedia.org/wiki/Fahud_Airport",
 32116,"OOGB","small_airport","Qarn Alam Airport",21.377199,57.056293,443,"AS","OM","OM-WU","Ghaba","no","OOGB","RNM","OOGB",,,"https://en.wikipedia.org/wiki/Qarn_Alam_Airport",
 23849,"OOH","seaplane_base","Hoonah Seaplane Base",58.112202,-135.451996,,"NA","US","US-AK","Hoonah","no",,,"POOH","OOH",,"https://en.wikipedia.org/wiki/Hoonah_Seaplane_Base","Z49"
 32117,"OOHA","small_airport","Haima Airport",19.975608,56.282444,400,"AS","OM","OM-WU","Haima","no",,,"OOHA",,,"https://en.wikipedia.org/wiki/Haima_Airport",
-299739,"OOIA","small_airport","Ibra Airport",22.732778,58.513611,1500,"AS","OM","OM-SH","Ibra","no",,,"OOIA",,,"https://en.wikipedia.org/wiki/Ibra_Airport","Al Yahmadi"
-351945,"OOII","small_airport","Ibri Airport",23.18626,56.43333,1069,"AS","OM","OM-ZA","Ibri","no",,,"OOII",,,"https://en.wikipedia.org/wiki/Ibri_Airport",
-32118,"OOIZ","small_airport","Izki Air Base",22.892627,57.759094,1700,"AS","OM","OM-DA","Izki","no",,,"OOIZ",,,"https://en.wikipedia.org/wiki/Izki_Air_Base",
+299739,"OOIA","small_airport","Ibra Airport",22.732778,58.513611,1500,"AS","OM","OM-SH","Ibra","no","OOIA",,"OOIA",,,"https://en.wikipedia.org/wiki/Ibra_Airport","Al Yahmadi"
+351945,"OOII","small_airport","Ibri Airport",23.18626,56.43333,1069,"AS","OM","OM-ZA","Ibri","no","OOII",,"OOII",,,"https://en.wikipedia.org/wiki/Ibri_Airport",
+32118,"OOIZ","small_airport","Izki Air Base",22.892627,57.759094,1700,"AS","OM","OM-DA","Izki","no","OOIZ",,"OOIZ",,,"https://en.wikipedia.org/wiki/Izki_Air_Base",
 315625,"OOJA","small_airport","Ja'Aluni Airport",19.4749,57.3083,560,"AS","OM","OM-WU","Duqm","no",,"JNJ","OOJA",,,"https://en.wikipedia.org/wiki/Ja%27Aluni_Airport",
+613602,"OOJN","small_airport","Jarf North Airfield",18.212419,55.671394,823,"AS","OM","OM-ZU",,"no","OOJN",,"OOJN",,,,
 5240,"OOKB","medium_airport","Khasab Airport",26.171,56.240601,100,"AS","OM","OM-MU","Khasab","yes","OOKB","KHS","OOKB",,,"http://en.wikipedia.org/wiki/Khasab_Airport",
 308219,"OOLK","small_airport","Lekhwair Airport",22.804866,55.372801,354,"AS","OM","OM-ZA","Lekhwair","no","OOLK","LKW","OOLK",,,"https://en.wikipedia.org/wiki/Lekhwair_Airport",
 5241,"OOMA","medium_airport","RAFO Masirah",20.6754,58.890499,64,"AS","OM","OM-SH","Masirah","no","OOMA","MSH","OOMA",,,"https://en.wikipedia.org/wiki/RAFO_Masirah",
 5242,"OOMS","large_airport","Muscat International Airport",23.600218,58.285268,48,"AS","OM","OM-MA","Muscat/Seeb","yes","OOMS","MCT","OOMS",,"https://www.muscatairport.co.om/","https://en.wikipedia.org/wiki/Seeb_International_Airport","Seeb International Airport, Masqat, Seeb"
 5243,"OOMX","small_airport","Marmul Airport",18.138999,55.179005,925,"AS","OM","OM-ZU","Marmul","no","OOMX","OMM","OOMX",,,"https://en.wikipedia.org/wiki/Marmul_Airport",
 5244,"OOSA","large_airport","Salalah International Airport",17.0387,54.091301,73,"AS","OM","OM-ZU","Salalah","yes","OOSA","SLL","OOSA",,"https://salalahairport.co.om/","https://en.wikipedia.org/wiki/Salalah_Airport","مطار صلالة"
-299742,"OOSH","large_airport","Suhar International Airport",24.38604,56.62541,20,"AS","OM","OM-BA","Suhar","yes","OOSH","OHS","OOSH",,"https://www.suharairport.co.om/","https://en.wikipedia.org/wiki/Sohar_Airport","Majis, Sohar, Sohar Airport"
-32119,"OOSQ","small_airport","Saiq Airport",23.075545,57.643271,6500,"AS","OM","OM-DA","Saiq","no",,,"OOSQ",,,"https://en.wikipedia.org/wiki/Saiq_Airport",
+299742,"OOSH","medium_airport","Suhar International Airport",24.38604,56.62541,20,"AS","OM","OM-BS","Suhar","yes","OOSH","OHS","OOSH",,"https://www.suharairport.co.om/","https://en.wikipedia.org/wiki/Sohar_Airport","Majis, Sohar, Sohar Airport"
+32119,"OOSQ","small_airport","Saiq Airport",23.075545,57.643271,6500,"AS","OM","OM-DA","Saiq","no","OOSQ",,"OOSQ",,,"https://en.wikipedia.org/wiki/Saiq_Airport",
 5245,"OOTH","medium_airport","Thumrait Air Base",17.666,54.024601,1570,"AS","OM","OM-ZU","Thumrait","no","OOTH","TTH","OOTH",,,"https://en.wikipedia.org/wiki/RAFO_Thumrait",
 43202,"OOYB","small_airport","Yibal Airport",22.2015,56.034401,,"AS","OM","OM-ZA","Yibal","no",,,"OOYB",,,"https://en.wikipedia.org/wiki/Yibal_Airport","Jibal"
 5459,"OP10","small_airport","Thar Airport",27.203205,69.14884,167,"AS","PK","PK-SD","Kandanwari","no","OPKW","KCF","OPKW",,,,"OP10, Chuchra"
@@ -67350,7 +67369,7 @@
 44611,"UHNN","medium_airport","Nikolayevsk-na-Amure Airport",53.154999,140.649994,170,"AS","RU","RU-KHA","Nikolayevsk-na-Amure Airport","yes","UHNN","NLI","UHNN",,,"https://en.wikipedia.org/wiki/Nikolayevsk-on-Amur_Airport","Nikolaevsk-na-Amure Airport, Nikolayevsk-on-Amur Airport, Аэропорт Николаевск-на-Амуре"
 339653,"UHNT","small_airport","Tugur Airport",53.77586,136.83302,,"EU","RU","RU-KHA","Tugur","no",,,"UHNT",,,,
 315342,"UHOA","small_airport","Arka Airport",60.1012,142.3015,749,"EU","RU","RU-KHA","Arka","no",,,"UHOA","UHOA",,,"УХОА, Арка"
-35177,"UHOO","medium_airport","Okhotsk Airport",59.410065,143.056503,45,"AS","RU","RU-KHA","Okhotsk","yes","UHOO","OHO","UHOO",,,"https://en.wikipedia.org/wiki/Okhotsk_Airport",
+35177,"UHOO","medium_airport","Okhotsk Airport",59.410065,143.056503,45,"AS","RU","RU-KHA","Okhotsk","yes","UHOO","OHO","UHOO",,,"https://en.wikipedia.org/wiki/Okhotsk_Airport","УХОО, Охотск"
 42940,"UHPA","small_airport","Ust-Pakhachi Airport",60.556587,169.107707,10,"AS","RU","RU-KAM","Ust-Pakhachi","no","UHPA",,"UHPA","UHPA",,"https://en.wikipedia.org/wiki/Ust-Pakhachi_Airport","УХПА, Аэропорт Усть-Пахачи, Пахачи, Pakhachi"
 308492,"UHPD","small_airport","Ossora Airport",59.2236,163.0664,13,"AS","RU","RU-KAM","Ossora","no","UHPD",,"UHPD",,,"https://en.wikipedia.org/wiki/Ossora_Airport","УХПД, Оссора"
 44861,"UHPG","small_airport","Tigil Airport",57.784,158.729996,430,"AS","RU","RU-KAM","Tigil","no",,,"UHPG",,,"https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D0%B8%D0%BB%D1%8C_(%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82)","Аэропорт Тигиль"
@@ -72004,6 +72023,8 @@
 613532,"US-13093","closed","(2nd) Marco Beach Airport",25.945687,-81.725586,,"NA","US","US-FL","Marco Island","no",,,,,,,"MRK, Marco Beach Airport, Marco Island Airways, Deltona, Old Marco Island Airport"
 613533,"US-13094","closed","(1st) Marco Beach Airport",25.930544,-81.725879,,"NA","US","US-FL","Marco Island","no",,,,,,,"old marco beach airport, marco island"
 613560,"US-13095","closed","Banyan R/C Club",25.759677,-80.330722,,"NA","US","US-FL","Miami","no",,,,,,,"Triple A R/C"
+613597,"US-13096","small_airport","Tahawus Airstrip",44.063012,-74.049397,,"NA","US","US-NY","Newcomb","no",,,,,,"https://en.wikipedia.org/wiki/Tahawus,_New_York",
+613598,"US-13097","closed","Anderson Airport",43.969283,-74.134444,,"NA","US","US-NY","Newcomb","no",,,,,,,
 334446,"US-1310","small_airport","75E Airport",33.63726,-113.34238,,"NA","US","US-AZ","Salome","no",,,,,,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
 334453,"US-1312","heliport","US Border Patrol Ajo Station Helipad",32.27764,-112.73965,,"NA","US","US-AZ","Why","no",,,,,,,
