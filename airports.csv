@@ -18117,6 +18117,34 @@
 613594,"CA-1391","heliport","Ballenas Island Lightstation Helipad",49.349776,-124.159418,,"NA","CA","CA-BC",,"no",,,,,,,
 613595,"CA-1392","heliport","Merry Island Lightstation Helipad",49.467361,-123.913336,,"NA","CA","CA-BC",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14772",,
 613596,"CA-1393","closed","Vancouver Post Office Helipad",49.28067,-123.113769,,"NA","CA","CA-BC","Vancouver","no",,,,,,,
+613606,"CA-1394","heliport","Welcome Island Lightstation Helipad",48.369262,-89.12074,,"NA","CA","CA-ON","Thunder Bay","no",,,,,,,
+613607,"CA-1395","heliport","Angus Island Lightstation Helipad",48.234578,-89.009004,,"NA","CA","CA-ON",,"no",,,,,"https://clls.ca/lighthouses/angus-island-lighthouse/",,
+613608,"CA-1396","heliport","Trowbridge Lightstation Helipad",48.291589,-88.87594,,"NA","CA","CA-ON",,"no",,,,,"https://clls.ca/lighthouses/trowbridge-island-lighthouse/",,
+613609,"CA-1397","heliport","Porphyry Lightstation Helipad",48.339564,-88.648907,,"NA","CA","CA-ON",,"no",,,,,"https://clls.ca/lighthouses/porphyry-lighthouse/",,
+613610,"CA-1398","heliport","Lamb Island Lightstation Helipad",48.601903,-88.144003,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14773",,
+613611,"CA-1399","heliport","Battle Island Lightstation Helipad",48.751732,-87.556196,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=4434",,
+613612,"CA-1400","heliport","Slate Islands Lighthouse Helipad",48.621977,-86.996173,,"NA","CA","CA-ON",,"no",,,,,,,
+613613,"CA-1401","heliport","Otter Island Lightstation Helipad",48.112113,-86.067742,,"NA","CA","CA-ON",,"no",,,,,,,
+613614,"CA-1402","heliport","Michipicoten Island Lightstation Helipad",47.753027,-85.596371,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=3440",,
+613615,"CA-1403","heliport","Michipicoten Harbour Lightstation Helipad",47.942574,-84.907268,,"NA","CA","CA-ON","Michipicoten","no",,,,,,,
+613616,"CA-1404","heliport","Davieaux Island Lightstation Helipad",47.694649,-85.805642,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=3428",,
+613617,"CA-1405","heliport","Caribou Island Lightstation Helipad",47.340124,-85.825506,,"NA","CA","CA-ON","Caribou Island","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=3424",,
+613618,"CA-1406","heliport","Île Parisienne Lightstation Helipad",46.645514,-84.723467,,"NA","CA","CA-ON","Île Parisienne","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=2967",,
+613620,"CA-1407","heliport","Badgeley Island Lighthouse Helipad",45.9283,-81.602642,,"NA","CA","CA-ON",,"no",,,,,,,
+613621,"CA-1408","heliport","Lonely Island Lighthouse Helipad",45.573704,-81.468553,,"NA","CA","CA-ON",,"no",,,,,,,
+613622,"CA-1409","heliport","Gereaux Island Lightstation Helipad",45.743344,-80.658638,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=4437",,
+613623,"CA-1410","heliport","Flowerpot Island Lightstation Helipad",45.30644,-81.617276,,"NA","CA","CA-ON","Tobermory","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14792",,
+613624,"CA-1411","heliport","Red Rock Light Tower Helipad",45.360088,-80.40797,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=11331",,
+613625,"CA-1412","heliport","Red Rock Light Tower Helipad",45.360088,-80.40797,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=11331",,
+613626,"CA-1413","heliport","Western Islands Lightstation Helipad",45.036788,-80.353827,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=12751&i=63671",,
+613627,"CA-1414","heliport","Pelee Passage Lighthouse Helipad",41.850131,-82.556076,,"NA","CA","CA-ON",,"no",,,,,,,
+613628,"CA-1415","heliport","Southeast Shoal Lighthouse Helipad",41.825583,-82.462692,,"NA","CA","CA-ON","Point Pelee","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=3376",,
+613629,"CA-1416","heliport","Long Point Lighthouse Helipad",42.548879,-80.049461,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=2875&i=43943",,
+613630,"CA-1417","closed","Spadina Heliport",43.637139,-79.392255,,"NA","CA","CA-ON","Toronto","no",,,,,,,
+613631,"CA-1418","heliport","Toronto Downtown (Cherry Beach) Heliport",43.638292,-79.344893,,"NA","CA","CA-ON","Toronto","no",,,,,,,
+613632,"CA-1419","heliport","False Duck Island Lighthouse Helipad",43.947805,-76.798929,,"NA","CA","CA-ON","Swetman Island","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=11747",,
+613633,"CA-1420","heliport","Main Duck Island Lightstation Helipad",43.930829,-76.638688,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=3370",,
+613634,"CA-1421","heliport","Deep River Islet Helipad",46.012596,-77.280305,,"NA","CA","CA-ON","Deep River","no",,,,,,,
 43086,"CA-CAB5","heliport","Abbotsford (Regional Hospital & Cancer Centre) Heliport",49.0361500085,-122.314048558,287,"NA","CA","CA-BC","Abbotsford","no",,,"CAB5","CAB5",,,
 16531,"CA00","heliport","Platform Hermosa Heliport",34.455299377441406,-120.64700317382812,152,"NA","US","US-CA","Lompoc","no",,,"CA00","CA00",,,
 16532,"CA01","heliport","Burney Sheriff's Station Heliport",40.885121,-121.669368,3127,"NA","US","US-CA","Burney","no",,,"CA01","CA01",,,
@@ -45279,12 +45307,12 @@
 4494,"LSMD","medium_airport","Dübendorf Air Base",47.398602,8.64823,1470,"EU","CH","CH-ZH","Zurich","no","LSMD",,"LSMD",,,"https://en.wikipedia.org/wiki/D%C3%BCbendorf_Air_Base",
 4495,"LSME","medium_airport","Emmen Air Base",47.092444,8.305184,1400,"EU","CH","CH-LU","Emmen","no","LSME","EML","LSME",,"https://saf.hermannkeist.ch/emmen.html","https://en.wikipedia.org/wiki/Milit%C3%A4rflugplatz_Emmen",
 29503,"LSML","small_airport","Lodrino Air Base",46.295898,8.99213,850,"EU","CH","CH-TI","Lodrino","no",,,"LSPR",,,"https://en.wikipedia.org/wiki/Lodrino_Air_Base","LSML"
-4497,"LSMM","small_airport","Meiringen Air Base",46.742324,8.108919,1895,"EU","CH","CH-BE","Meiringen","no",,,"LSMM",,,"https://en.wikipedia.org/wiki/Meiringen_Air_Base","Militärflugplatz Meiringen"
+4497,"LSMM","small_airport","Meiringen Air Base",46.742324,8.108919,1895,"EU","CH","CH-BE","Meiringen","no","LSMM",,"LSMM",,,"https://en.wikipedia.org/wiki/Meiringen_Air_Base","Militärflugplatz Meiringen"
 4498,"LSMP","medium_airport","Payerne Air Base",46.8432,6.91506,1465,"EU","CH","CH-FR","Payerne","no","LSMP","VIP","LSMP",,,"https://en.wikipedia.org/wiki/Payerne_Airport","Payerne Airport"
 514021,"LSMV","heliport","Davos Stilli Heliport",46.812229,9.849857,5157,"EU","CH","CH-GR","Davos","no",,,"LSMV",,,,
 29660,"LSPA","small_airport","Amlikon Airfield",47.573983,9.047785,1371,"EU","CH","CH-TG","Amlikon","no","LSPA",,"LSPA",,,"https://de.wikipedia.org/wiki/Flugplatz_Amlikon","Flugplatz Amlikon"
-29505,"LSPD","small_airport","Dittingen Airfield",47.438599,7.49139,1758,"EU","CH","CH-BL","Dittingen","no",,,"LSPD",,"https://sg-dittingen.ch/","https://de.wikipedia.org/wiki/Flugplatz_Dittingen","Dittingen, LSPD,"
-29506,"LSPF","small_airport","Schmerlat Airfield",47.690203,8.526178,1519,"EU","CH","CH-SH","Neunkirch","no",,,"LSPF",,,"https://de.wikipedia.org/wiki/Flugplatz_Schaffhausen","Flugplatz Schmerlat, Schaffhausen"
+29505,"LSPD","small_airport","Dittingen Airfield",47.438599,7.49139,1758,"EU","CH","CH-BL","Dittingen","no","LSPD",,"LSPD",,"https://sg-dittingen.ch/","https://de.wikipedia.org/wiki/Flugplatz_Dittingen","Dittingen, LSPD,"
+29506,"LSPF","small_airport","Schmerlat Airfield",47.690203,8.526178,1519,"EU","CH","CH-SH","Neunkirch","no","LSPF",,"LSPF",,,"https://de.wikipedia.org/wiki/Flugplatz_Schaffhausen","Flugplatz Schmerlat, Schaffhausen"
 29507,"LSPG","small_airport","Kägiswil Airfield",46.908298,8.25417,1525,"EU","CH","CH-OW","Sarnen","no","LSPG",,"LSPG",,"http://www.airportlspg.ch/","https://de.wikipedia.org/wiki/Flugplatz_K%C3%A4giswil","Flugplatz Kägiswil"
 29508,"LSPH","small_airport","Winterthur Airfield",47.514999,8.77194,1506,"EU","CH","CH-ZH","Winterthur","no","LSPH",,"LSPH",,,"https://de.wikipedia.org/wiki/Flugplatz_Winterthur","Flugplatz Winterthur, Flugplatz Hegmatten"
 29510,"LSPL","small_airport","Langenthal Airfield",47.18281,7.741191,1575,"EU","CH","CH-BE","Bleienbach","no","LSPL",,"LSPL",,"https://www.lspl.ch/","https://de.wikipedia.org/wiki/Flugplatz_Langenthal",
@@ -55981,7 +56009,7 @@
 42993,"RU-0051","closed","Nikolsk Airport",59.496666,45.518333,551,"EU","RU","RU-VLG","Nikolsk","no",,,,,,"https://en.wikipedia.org/wiki/Nikolsk_Airport","Nikolsk South Airport"
 42996,"RU-0052","closed","Baley Airport",51.561066,116.702873,2136,"AS","RU","RU-ZAB","Baley","no",,,,,,"https://en.wikipedia.org/wiki/Baley_Airport","Balei Airport"
 42999,"RU-0053","closed","Iultin Airport",67.9114990234375,-178.6719970703125,98,"EU","RU","RU-CHU","Iul'tin","no",,,,,,"https://en.wikipedia.org/wiki/Iultin","Аэропорт Иультин"
-43000,"RU-0054","small_airport","Kyren Airport",51.678089,102.156548,2290,"EU","RU","RU-BU","Kyren","no",,,"UIIN",,,"https://en.wikipedia.org/wiki/Kyren_Airport",
+43000,"RU-0054","small_airport","Kyren Airport",51.678089,102.156548,2290,"AS","RU","RU-BU","Kyren","no",,,"UIIN",,,"https://en.wikipedia.org/wiki/Kyren_Airport","УИИН, Кырен"
 43001,"RU-0055","closed","Bereznik",62.823334,42.796665,105,"EU","RU","RU-ARK","Bereznik","no",,,,,,"https://en.wikipedia.org/wiki/Semenovskoye_Shidrovo","Semenovskoye Shidrovo Airport, Аэропорт Березник, ULAB"
 43003,"RU-0056","small_airport","Taksimo Airport",56.361668,114.93,1634,"AS","RU","RU-BU","Taksimo","yes",,"TKM","UIKG",,,,"УИКГ, Таксимо"
 43004,"RU-0057","closed","Tarnogskiy Gorodok Airfield",60.5033,43.6017,328,"EU","RU","RU-VLG","Tarnogskiy Gorodok","no",,,,,,"https://en.wikipedia.org/wiki/Tarnogskiy_Gorodok_Airfield","Tarnogsky Gorodok Airport, Tarnoga Airport, Аэропорт Тарногский Городок, Аэропорт Тарнога, УЛВГ, ULWG"
@@ -56066,7 +56094,7 @@
 44415,"RU-0136","closed","Galyonki Air Base",44.094144,131.804885,380,"AS","RU","RU-PRI","Galyonki","no",,,,,,,"Galenki Air Base, Аэродром Галёнки, Аэродром Галенки, XHIG"
 44416,"RU-0137","small_airport","Gazimurskiy Zavod Airport",51.547001,118.370003,2020,"AS","RU","RU-ZAB","Gazimurskiy Zavod","no",,,,,,,"Gazimursky Zavod Airport, Аэропорт Газимурский Завод"
 44417,"RU-0138","closed","Girvas Air Base",62.482543,33.74992,302,"EU","RU","RU-KR","Girvas","no",,,,,,,"Аэродром Гирвас, XLPG, ЬЛПГ"
-44418,"RU-0139","small_airport","Goryachinsk Airport",53.01499938964844,108.3270034790039,,"AS","RU","RU-BU","Goryachinsk","no",,,,,,,"Аэропорт Горячинск"
+44418,"RU-0139","closed","Goryachinsk Airport",53.014999,108.327003,1549,"AS","RU","RU-BU","Goryachinsk","no",,,,,,,"ZA42, ЗА42, Аэропорт Горячинск"
 44419,"RU-0140","small_airport","Gryazi Airfield",52.43299865722656,39.900001525878906,,"EU","RU","RU-LIP","Gryazi","no",,,,,,,"Аэродром Грязи"
 44422,"RU-0141","closed","Idrinskoye Airport",54.362999,91.987,,"AS","RU","RU-KYA","Idrinskoye","no",,,,,,,"Idrinskoe Airport, Аэропорт Идринское"
 44423,"RU-0142","small_airport","Imeni Poliny Osipenko Airport",52.439998626708984,136.4739990234375,,"AS","RU","RU-KHA","Imeni Poliny Osipenko","no",,,,,,,"Polina Osipenko Airport, Аэропорт имени Полины Осипенко, Аэропорт им. Полины Осипенко"
@@ -56172,7 +56200,7 @@
 45001,"RU-0243","small_airport","Ivanovo Yasyunikha Airfield",56.963853,41.072424,408,"EU","RU","RU-IVA","Ivanovo","no",,,,"XUDN",,,"ЬУДН, Аэродром Иваново Ясюниха"
 45002,"RU-0244","heliport","Krasnyye Sosenki Heliport",56.843,40.485,417,"EU","RU","RU-IVA","Teykovo","no",,,,"XUDT",,,"ЬУДТ, Вертодром Тейково"
 45003,"RU-0245","small_airport","Nikitino Airfield",56.806,37.69,,"EU","RU","RU-MOS","Taldom","no",,,,,,,"Аэродром Никитино"
-45004,"RU-0246","small_airport","Kolchugino Airfield",56.282,39.473,,"EU","RU","RU-VLA","Kolchugino","no",,,,"ZA5N",,,"Аэропорт Кольчугино"
+45004,"RU-0246","small_airport","Kolchugino Airfield",56.282247,39.471384,,"EU","RU","RU-VLA","Kolchugino","no",,,,"ZA5N",,,"ЗА5Н, Аэропорт Кольчугино"
 45005,"RU-0247","small_airport","Alferyevo Airfield",56.1,35.875,,"EU","RU","RU-MOS","Volokolamsk","no",,,,,,,"Аэродром Алферьево"
 45006,"RU-0248","small_airport","Yegoryevsk Airfield",55.459,39.037,432,"EU","RU","RU-MOS","Yegoryevsk","no",,,,"XUMG",,,"Аэродром Егорьевск, Шувое, ЬУМГ"
 45013,"RU-0249","heliport","Novaya Heliport",55.8093,38.0454,,"EU","RU","RU-MOS","Balashikha","no",,,,"HA3G",,,"Вертодром Новая"
@@ -56246,7 +56274,7 @@
 46145,"RU-0317","small_airport","Rozhdestveno Airfield",53.25,50.053,131,"EU","RU","RU-SAM","Samara","no",,,,,,,"Аэродром Рождествено"
 46146,"RU-0318","small_airport","Sokol Air Base",51.284,58.605,,"AS","RU","RU-ORE","Orsk","no",,,"XWOW",,,,"Аэродром Сокол"
 46147,"RU-0319","small_airport","Kupino Air Base",54.352,77.354,,"AS","RU","RU-NVS","Kupino","no",,,"XNNK",,,,"Аэродром Купино"
-46148,"RU-0320","closed","Pervomayskiy Airport",55.6702275936,41.3566589355,,"EU","RU","RU-VLA","Pervomayskiy","no",,,,,,,"Pervomaysky Airport, Аэропорт Первомайский"
+46148,"RU-0320","closed","Pervomayskiy Airport",55.670228,41.356659,528,"EU","RU","RU-VLA","Pervomayskiy","no",,,,,,,"Pervomaysky Airport, Аэропорт Первомайский"
 46149,"RU-0321","closed","Oryol Severny Airport",53.0044288837,36.0287618637,,"EU","RU","RU-ORL","Oryol","no",,,,,,,"Oryol North Airport, Orel Severny Airport, Orel North Airport, Аэропорт Орёл Северный, Аэропорт Орел Северный"
 46150,"RU-0322","closed","Morshansk Air Base",53.44,41.737,,"EU","RU","RU-TAM","Morshansk","no",,,,,,,"Аэродром Моршанск, XUWO"
 46151,"RU-0323","small_airport","Usman Airfield",52.025,39.675,,"EU","RU","RU-LIP","Usman","no",,,,"XUOU",,,"Аэродром Усмань, Сапсан, Sapsan"
@@ -57228,15 +57256,15 @@
 35116,"RU-3686","medium_airport","Oreshkovo Airfield",54.467731,36.073685,545,"EU","RU","RU-KLU","Kaluga","no",,,"UUFO",,,"https://en.wikipedia.org/wiki/Vorotynsk_(air_base)","УУФО, Oreshkovo Air Base, Аэродром Воротынск, Аэродром Орешково"
 35020,"RU-3693","closed","Letneozerskiy Air Base",63.389999,40.3983,325,"EU","RU","RU-ARK","Obozerskiy","no",,,,,,"https://en.wikipedia.org/wiki/Letneozerskiy","Obozerskiy Southeast, Letneozersky, XLAB, ЬЛАБ, Летнеозерский"
 35075,"RU-3709","medium_airport","Bagay-Baranovka Air Base",52.139652,46.969387,125,"EU","RU","RU-SAR","Sennoy","no",,,,"XWSB",,"https://en.wikipedia.org/wiki/Sennoy_(airport)","Sennaya Air Base, Sennoy Air Base, Аэродром Багай-Барановка, Аэродром Сенная, ЬВСБ"
-35076,"RU-3869","closed","Severny Air Base",51.06669998168945,61.483299255371094,850,"AS","RU","RU-ORE","Orsk","no",,,,,,"https://en.wikipedia.org/wiki/Severny_(air_base)",
+35076,"RU-3869","closed","Severny Air Base",51.0667,61.483299,850,"AS","RU","RU-ORE","Orsk","no",,,,,,"https://en.wikipedia.org/wiki/Severny_(air_base)","Орск"
 34996,"RU-3880","medium_airport","Kansk Air Base",56.123299,95.6633,1037,"AS","RU","RU-KYA","Kansk","no",,,"XNKG",,,"https://en.wikipedia.org/wiki/Kansk_(air_base)","Kansk Dalniy Air Base, Аэродром Канск, Аэродром Канск-Дальний, ЬНКГ"
 34979,"RU-4111","small_airport","Domna Air Base",51.916479,113.121444,2280,"AS","RU","RU-ZAB","Chita","no",,,,"XIAD",,"https://en.wikipedia.org/wiki/Domna","ЬИАД, Домна"
 35024,"RU-4244","closed","Loukhi-3 Air Base",66.055,32.7967,328,"EU","RU","RU-KR","Loukhi","no",,,,,,"https://en.wikipedia.org/wiki/Loukhi-3","ЬЛПЛ, Лоухи-3, XLPL"
 35094,"RU-4339","medium_airport","Tambov Air Base",52.700626,41.374168,554,"EU","RU","RU-TAM","Tambov","no",,,,"XUOM",,"https://en.wikipedia.org/wiki/Tambov_(air_base)",
-35044,"RU-4388","closed","Nurmalitsy Air Base",61.04499816894531,32.97829818725586,105,"EU","RU","RU-KR","Olonec","no",,,,,,"https://en.wikipedia.org/wiki/Nurmalitsy",
+35044,"RU-4388","closed","Nurmalitsy Air Base",61.044998,32.978298,105,"EU","RU","RU-KR","Olonets","no",,,,,,"https://en.wikipedia.org/wiki/Nurmalitsy","XLPN, ЬЛПН, Олонец"
 34972,"RU-4421","medium_airport","Danilovo Air Base",56.66,48.033298,384,"AS","RU","RU-ME","Yoshkar Ola","no",,,"XWKD",,,"https://en.wikipedia.org/wiki/Danilovo",
 35046,"RU-4464","medium_airport","Olenya Air Base",68.151802,33.463902,702,"EU","RU","RU-MUR","Olenegorsk","no",,,,"XLMO",,"https://en.wikipedia.org/wiki/Olenya_(air_base)","ЬЛМО, Оленья, Olenegorsk"
-35063,"RU-4536","medium_airport","Rogachyovo Air Base",71.616699,52.478298,272,"EU","RU","RU-ARK","Belaya","no",,,"ULDA",,"http://www.belushka.narod.ru/main.htm","https://en.wikipedia.org/wiki/Rogachevo_(air_base)","Rogachevo Air Base, Belushya Air Base, Rogachovo Air Base, Аэродром Рогачёво, Аэродром Рогачево, Аэродром Белушья"
+35063,"RU-4536","medium_airport","Rogachyovo Air Base",71.616699,52.478298,272,"EU","RU","RU-ARK","Belaya","no",,,"ULDA",,"http://www.belushka.narod.ru/main.htm","https://en.wikipedia.org/wiki/Rogachevo_(air_base)","УЛДА, Амдерма-2, Rogachevo Air Base, Belushya Air Base, Rogachovo Air Base, Аэродром Рогачёво, Аэродром Рогачево, Аэродром Белушья"
 35079,"RU-4609","medium_airport","Shatalovo Air Base",54.34,32.473301,630,"EU","RU","RU-SMO","Pochinok","no",,,,"XUBV",,"https://en.wikipedia.org/wiki/Shatalovo","ЬУБЖ, Шаталово"
 34968,"RU-4827","medium_airport","Cheryomushki Air Base",52.072963,113.433267,2221,"AS","RU","RU-ZAB","Chita","no",,,"UIAI",,,"https://en.wikipedia.org/wiki/Chita_Northwest","Chita-2 Air Base, Chita Northwest Air Base, Аэродром Черёмушки, Аэродром Черемушки, Аэродром Чита-2"
 35005,"RU-4936","small_airport","Klyuchi Air Base",56.30976,160.804541,499,"AS","RU","RU-KAM","Klyuchi","no",,,,"XHPL",,"https://en.wikipedia.org/wiki/Klyuchi_(air_base)","ЬХПЛ, Ключи"
@@ -57246,7 +57274,7 @@
 35004,"RU-5186","small_airport","Klin Air Base",56.36669921875,36.73830032348633,538,"EU","RU","RU-MOS","Klin","no",,,,,,"https://en.wikipedia.org/wiki/Klin_(air_base)",
 35071,"RU-5259","heliport","Saratov Sokol Airfield",51.540901,45.848499,945,"EU","RU","RU-SAR","Saratov","no",,,,,,"https://en.wikipedia.org/wiki/Saratov_West","Saratov West Airfield, Аэродром Саратов-Сокол"
 35000,"RU-5276","closed","Kilpyavr Air Base",69.09521,32.401473,305,"EU","RU","RU-MUR","Murmansk","no",,,,,,"https://en.wikipedia.org/wiki/Kilpyavr_(air_base)","Kilp-Yavr, Kil'p-Yar, Kilp-Yar, Kilpyarvi, Kilpajärvi, Килпъявр, Килп-Явр, УЛМВ, ЬЛМВ, XLMW"
-35110,"RU-5302","closed","Verkhnaya Zaimka Air Base",55.82500076293945,110.0979995727539,1539,"AS","RU","RU-BU","Nizhneangarsk","no",,,,,,"https://en.wikipedia.org/wiki/Verkhnaya_Zaimka",
+35110,"RU-5302","closed","Verkhnaya Zaimka Air Base",55.825001,110.098,1539,"AS","RU","RU-BU","Nizhneangarsk","no",,,,,,"https://en.wikipedia.org/wiki/Verkhnaya_Zaimka","ZD3P, ЗД3П, Верхняя Заимка"
 35084,"RU-5376","medium_airport","Smuravyovo Air Base",58.814999,28.0133,200,"EU","RU","RU-PSK","Gdov","no",,,,"XLLG",,"https://en.wikipedia.org/wiki/Smuravyevo","Smuravyevo Air Base, Аэродром Смуравьёво, Аэродром Смуравьево"
 35120,"RU-5491","small_airport","Yugoryonok Airport",59.761191,137.682703,1001,"AS","RU","RU-SA","Yugoryonok","no",,,"UEEK",,,"https://en.wikipedia.org/wiki/Yugarenok_Airport","УЕЕК, Yugorеnok Airport, Аэропорт Югорёнок, Аэропорт Югоренок"
 35082,"RU-5537","closed","Slavgorod South Air Base",52.955002,78.635002,322,"AS","RU","RU-ALT","Slavgorod","no",,,,,,"https://en.wikipedia.org/wiki/Slavgorod_(air_base)","Slavgorod Yuzhniy Air Base, Аэродром Славгород Южный"
@@ -57260,7 +57288,7 @@
 35048,"RU-6542","small_airport","Orenburg Air Base",51.709057,55.020046,367,"AS","RU","RU-ORE","Orenburg","no",,,"XWON",,,"https://en.wikipedia.org/wiki/Orenburg_(air_base)",
 34998,"RU-6553","closed","Khada Bulak Air Base",50.599998474121094,116.38300323486328,2339,"AS","RU","RU-ZAB","Sherlovaya Gora","no",,,,,,"https://en.wikipedia.org/wiki/Khada_Bulak",
 35029,"RU-6558","medium_airport","Lyambir Air Base",54.28499984741211,45.16830062866211,653,"EU","RU","RU-MO","Saransk","no",,,,,,"https://en.wikipedia.org/wiki/Lyambir","Ljambr, Ljambir, Лямбирь"
-35103,"RU-6560","medium_airport","Ulan-Ude East Airport",51.849998,107.737999,1670,"AS","RU","RU-BU","Ulan Ude","no",,,"XIUW",,,"https://en.wikipedia.org/wiki/Ulan-Ude_Vostochny_Airport","Ulan-Ude Vostochny Airport, Аэропорт Улан-Удэ Восточный"
+35103,"RU-6560","medium_airport","Ulan-Ude East Airport",51.849998,107.737999,1670,"AS","RU","RU-BU","Ulan Ude","no",,,,"XIUW",,"https://en.wikipedia.org/wiki/Ulan-Ude_Vostochny_Airport","ЬИУВ, Ulan-Ude Vostochny Airport, Аэропорт Улан-Удэ Восточный"
 35036,"RU-6687","medium_airport","Michurinsk Air Base",52.917455,40.365826,538,"EU","RU","RU-TAM","Michurinsk","no",,,,"XUWM",,"https://en.wikipedia.org/wiki/Michurinsk_(air_base)","ЬУВМ, Мичуринск, Michurinsk Northwest, Kozlov"
 34992,"RU-6699","closed","Idritsa Air Base",56.34830093383789,28.893299102783203,443,"EU","RU","RU-PSK","Idritsa","no",,,,,,"https://en.wikipedia.org/wiki/Idritsa",
 35072,"RU-6878","small_airport","Savasleyka Air Base",55.439692,42.308988,335,"EU","RU","RU-NIZ","Vykska","no",,,,"XUDE",,"https://en.wikipedia.org/wiki/Savasleyka_air_base","ЬУДЕ, Саваслейка, Savasleika, Savastleyka, Savostleyka, Murom"
@@ -67404,7 +67432,7 @@
 43867,"UHWP","small_airport","Plastun Airport",44.814999,136.292007,66,"AS","RU","RU-PRI","Plastun","yes","UHWP","TLY","UHWP",,,"https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D1%81%D1%82%D1%83%D0%BD_(%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82)","Аэропорт Пластун"
 331737,"UHWT","small_airport","Terney Airport",45.0825,136.5912,33,"EU","RU","RU-PRI","Terney","no",,"NEI","UHWT",,,,
 6462,"UHWW","large_airport","Vladivostok International Airport",43.396256,132.148155,59,"AS","RU","RU-PRI","Artyom","yes","UHWW","VVO","UHWW",,"http://www.vladivostokavia.ru/en/airport/","https://en.wikipedia.org/wiki/Vladivostok_International_Airport","Vladivostok-Knevichi Airport"
-6463,"UIAA","large_airport","Chita-Kadala International Airport",52.024841,113.305839,2272,"AS","RU","RU-ZAB","Chita","yes","UIAA","HTA","UIAA",,"http://aerochita.ru/","https://en.wikipedia.org/wiki/Kadala_Airport",
+6463,"UIAA","large_airport","Chita-Kadala International Airport",52.026193,113.305056,2272,"AS","RU","RU-ZAB","Chita","yes","UIAA","HTA","UIAA",,"http://aerochita.ru/","https://en.wikipedia.org/wiki/Kadala_Airport","УИАА, ЬИАА, Чита / Кадала"
 325080,"UIAB","heliport","Barnaul Heliport",50.361383,116.4814,2224,"AS","RU","RU-ZAB","Borzya","no",,,"UIAB",,,,"УИАБ, Барнаул, Борзя"
 335246,"UIAC","small_airport","Tungukochen Airport",53.538317,115.615139,,"EU","RU","RU-ZAB",,"no",,,"UIAC",,,,
 546421,"UIAD","small_airport","Krasniy Chikoy Airfield",50.372068,108.76771,2529,"EU","RU","RU-ZAB","Krasniy Chikoy","no",,,"UIAD",,,,"УИАД, Красный Чикой"
@@ -67414,7 +67442,7 @@
 42998,"UIAR","small_airport","Chara Airport",56.914423,118.270072,2201,"AS","RU","RU-ZAB","Chara","no",,"CZR","UIAR",,,"https://en.wikipedia.org/wiki/Chara_Airport","УИАР, Чара, Chara Kyust-Kemda"
 335244,"UIAU","small_airport","Yumurchen Airport",53.6195,114.034,,"EU","RU","RU-ZAB",,"no",,,"UIAU",,,,
 335245,"UIAY","small_airport","Usugli Airport",52.659388,115.242634,,"EU","RU","RU-ZAB",,"no",,,"UIAY",,,,
-6464,"UIBB","medium_airport","Bratsk Airport",56.3696,101.701822,1610,"AS","RU","RU-IRK","Bratsk","yes","UIBB","BTK","UIBB",,,"https://en.wikipedia.org/wiki/Bratsk_Airport","УИББ, Аэропорт Братск"
+6464,"UIBB","medium_airport","Bratsk Airport",56.3696,101.701822,1610,"AS","RU","RU-IRK","Bratsk","yes","UIBB","BTK","UIBB","XIBB",,"https://en.wikipedia.org/wiki/Bratsk_Airport","УИББ, ЬИББ, Аэропорт Братск"
 546416,"UIBE","heliport","Erema Airfield",60.386978,107.786278,902,"EU","RU","RU-IRK","Erema","no",,,"UIBE","UIBE",,,"УИБЕ, Ерема"
 32523,"UIBS","small_airport","Ust-Ilimsk Airport",58.135409,102.556066,1339,"AS","RU","RU-IRK","Ust-Ilimsk","no",,"UIK","UIBS",,,"https://en.wikipedia.org/wiki/Ust-Ilimsk_Airport","УИБС, Усть-Илимск"
 42931,"UIBV","medium_airport","Zheleznogorsk Airport",56.487701,104.106003,1946,"AS","RU","RU-IRK","Zheleznogorsk-Ilimsky","no",,,"UIBV",,,"https://en.wikipedia.org/wiki/Zheleznogorsk_Airport","УИБЖ, Аэропорт Железногорск"
@@ -67431,8 +67459,8 @@
 308489,"UINN","small_airport","Nizhneudinsk Airport",54.890007,99.065985,1340,"AS","RU","RU-IRK","Nizhneudinsk","no","UINN",,"UINN",,,"https://en.wikipedia.org/wiki/Nizhneudinsk_Airport","УИНН, Аэропорт Нижнеудинск"
 42928,"UITK","small_airport","Kazachinskaya Airport",56.280151,107.567566,1499,"AS","RU","RU-IRK","Kazachinskaya","no",,,"UITK",,,"https://en.wikipedia.org/wiki/Kazachinskaya_Airport","УИТК, Казачинское"
 42930,"UITT","medium_airport","Ust-Kut Airport",56.856701,105.730003,2188,"AS","RU","RU-IRK","Ust-Kut","yes","UITT","UKX","UITT",,,"https://en.wikipedia.org/wiki/Ust-Kut_Airport","УИТТ, Аэропорт Усть-Кут"
-32528,"UIUN","small_airport","Nizhneangarsk International Airport",55.8008,109.595001,1545,"AS","RU","RU-BU","Nizhneangarsk","yes","UIUN","NZG","UIUN",,,"https://en.wikipedia.org/wiki/Nizhneangarsk_Airport",
-6466,"UIUU","large_airport","Baikal International Airport",51.808614,107.439652,1690,"AS","RU","RU-BU","Ulan Ude","yes","UIUU","UUD","UIUU",,,"https://en.wikipedia.org/wiki/Ulan-Ude_Airport","Mukhino Airport, Ulan-Ude Airport"
+32528,"UIUN","small_airport","Nizhneangarsk International Airport",55.8008,109.595001,1545,"AS","RU","RU-BU","Nizhneangarsk","yes",,"NZG","UIUN","XIUN",,"https://en.wikipedia.org/wiki/Nizhneangarsk_Airport","УИУН, ЬИУН, Нижнеангарск"
+6466,"UIUU","large_airport","Baikal International Airport",51.808614,107.439652,1690,"AS","RU","RU-BU","Ulan Ude","yes","UIUU","UUD","UIUU",,,"https://en.wikipedia.org/wiki/Ulan-Ude_Airport","УИУУ, ЬИУУ, Улан-Удэ / Мухино, Mukhino Airport, Ulan-Ude Airport"
 6417,"UK59","small_airport","Chuhuiv Air Base",49.8382,36.641201,453,"EU","UA","UA-63","Chuhuiv","no",,,"UKHW",,,,
 6419,"UK61","small_airport","Jagellon Airfield",49.7379,23.6689,895,"EU","UA","UA-46","Gorodok","no",,,"UKMC",,"http://jagellon.com",,"УКМЦ, UK61, Cherliany Airport, Gorodok Airport, Аэропорт Черляны, Аэропорт Городок"
 6467,"UKBB","large_airport","Boryspil International Airport",50.345001,30.894699,427,"EU","UA","UA-32","Boryspil","no","UKBB","KBP","UKBB",,"https://kbp.aero/en/","https://en.wikipedia.org/wiki/Boryspil_International_Airport","Borispol, Міжнародний аеропорт ""Бориспіль"", Kyiv"
@@ -71847,7 +71875,7 @@
 606137,"US-12931","heliport","Silvertree Heliport",46.841598,-90.660309,661,"NA","US","US-WI","La Pointe","no",,,"WI28","WI28",,,
 606221,"US-12932","heliport","Camp Pendleton HLZ",33.433608,-117.558764,,"NA","US","US-CA",,"no",,,,,,,
 606265,"US-12933","closed","(delete)",27.19532,-81.928894,,"NA","US","US-FL",,"no",,,,,,,
-606267,"US-12934","small_airport","Bright Hour Ranch Airport",27.188308,-81.750104,,"NA","US","US-FL",,"no",,,,,,,
+606267,"US-12934","closed","Bright Hour Ranch Airport",27.190305,-81.750099,,"NA","US","US-FL",,"no",,,,,,,
 607824,"US-12935","small_airport","HD Farm & Ranch Airport",30.849273,-98.202923,1408,"NA","US","US-TX","Burnet","no",,,"01TA","01TA",,,
 607826,"US-12936","seaplane_base","H2oztec Seaplane Base",28.598868,-81.814355,93,"NA","US","US-FL","Groveland","no",,,"0FL5","0FL5",,,"Cherry Lake"
 607843,"US-12937","small_airport","S.C. Stagner Field",30.926483,-88.134805,250,"NA","US","US-AL","Saraland","no",,,"26AL","26AL",,,
@@ -72025,6 +72053,8 @@
 613560,"US-13095","closed","Banyan R/C Club",25.759677,-80.330722,,"NA","US","US-FL","Miami","no",,,,,,,"Triple A R/C"
 613597,"US-13096","small_airport","Tahawus Airstrip",44.063012,-74.049397,,"NA","US","US-NY","Newcomb","no",,,,,,"https://en.wikipedia.org/wiki/Tahawus,_New_York",
 613598,"US-13097","closed","Anderson Airport",43.969283,-74.134444,,"NA","US","US-NY","Newcomb","no",,,,,,,
+613604,"US-13098","small_airport","Nehasane Lake Airstrip",43.982247,-74.784654,,"NA","US","US-NY","Nehasane","no",,,,,,,
+613605,"US-13099","closed","Beaver River Airport",43.931671,-74.871059,,"NA","US","US-NY","Beaver River","no",,,,,,,
 334446,"US-1310","small_airport","75E Airport",33.63726,-113.34238,,"NA","US","US-AZ","Salome","no",,,,,,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
 334453,"US-1312","heliport","US Border Patrol Ajo Station Helipad",32.27764,-112.73965,,"NA","US","US-AZ","Why","no",,,,,,,
