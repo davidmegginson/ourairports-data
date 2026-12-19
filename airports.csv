@@ -31795,7 +31795,7 @@
 310521,"ID-0097","small_airport","Lumbis Airstrip",4.3038,116.2175,575,"AS","ID","ID-KU","Lumbis","no",,,,,,,"WZ94"
 310523,"ID-0098","small_airport","Madya Raya Airstrip",-0.865,111.6637,380,"AS","ID","ID-KB","Madya Raya","no","WIAU",,"WIAU",,,,"WZ96"
 310525,"ID-0099","small_airport","Magoda Airstrip",-3.9906,135.8532,5260,"AS","ID","ID-PT","Magoda","no","WRPS",,"WRPS","MGD",,,"WZ98, Magode"
-310606,"ID-0100","small_airport","Oklip Airstrip",-4.762095,140.780554,6300,"AS","ID","ID-PP","Oklip","yes",,,,"OKL",,,"WW43"
+310606,"ID-0100","small_airport","Oklip Airstrip",-4.762095,140.780554,6300,"AS","ID","ID-PP","Oklip","yes","WAJP",,"WAJP","OKL",,,"WW43"
 310679,"ID-0101","small_airport","Nalca Airstrip",-4.3636,139.8351,5250,"AS","ID","ID-PP","Kalca","no","WRHI",,"WRHI",,,,"WW22"
 310682,"ID-0102","small_airport","Nanga Labang Airstrip",0.228,111.65084,83,"AS","ID","ID-KB","Nanga Labang","no","WIFA",,"WIFA",,,,"WW24"
 310692,"ID-0103","small_airport","Nanga Mawong Airstrip",-0.4322,112.3271,286,"AS","ID","ID-KB","Nanga Mawong","no","WIFB",,"WIFB",,,,"WW26"
@@ -55791,6 +55791,7 @@
 608593,"RO-0178","small_airport","Chitila Airfield",44.505011,25.959589,,"EU","RO","RO-IF","Chitila","no",,,,,,,
 611113,"RO-0179","small_airport","Vama Veche Airfield",43.782944,28.500222,190,"EU","RO","RO-CT","Vama Veche","no",,,,,"https://aerodromvamaveche.ro/",,
 611326,"RO-0180","small_airport","Cornu Airfield",44.22809,23.2676,,"EU","RO","RO-DJ",,"no",,,,,,,
+613648,"RO-0181","small_airport","Poienarii Burchii Aerodrome",44.776436,25.97794,390,"EU","RO","RO-PH","Poienarii Burchii","no",,,,,,,
 300121,"RO02","heliport","Lester Helo Pad Nº 2",26.3172222222,127.764444444,26,"AS","JP","JP-47",,"no",,,"RO02",,,,
 300122,"RO04","heliport","White Beach Helipad CFAO",26.301666666699997,127.910277778,31,"AS","JP","JP-47",,"no",,,"RO04",,,,
 5671,"ROAH","large_airport","Naha International Airport",26.192437,127.639804,12,"AS","JP","JP-47","Naha","yes","ROAH","OKA","ROAH",,"http://www.naha-airport.co.jp/","https://en.wikipedia.org/wiki/Naha_Airport","那覇空港, Naha Kūkō?, AHA, Naha AFB"
@@ -81009,7 +81010,7 @@
 351649,"UWTK","small_airport","Karaishevo Airfield",55.53869,49.32154,185,"EU","RU","RU-TA","Karaishevo","no",,,"UWTK",,,,
 42920,"UWUA","heliport","Sibay Airport",52.687412,58.714802,1309,"AS","RU","RU-BA","Sibay","no",,,"UWUA",,,"https://en.wikipedia.org/wiki/Sibay_Airport","УВУА, Сибай"
 30690,"UWUB","small_airport","Beloretsk Airport",53.938389,58.340113,1827,"AS","RU","RU-BA","Beloretsk","no","UWUB","BCX","UWUB",,,,
-32112,"UWUK","small_airport","Oktyabrskiy Airport",54.439999,53.388302,377,"AS","RU","RU-TA","Kzyl-Yar","no","UWUK","OKT","UWUK",,,"https://en.wikipedia.org/wiki/Oktyabrsky_Airport","Oktyabrsky Airport, Аэропорт Октябрьский"
+32112,"UWUK","small_airport","Oktyabrskiy Airport",54.439565,53.387514,377,"EU","RU","RU-TA","Kzyl-Yar","no","UWUK","OKT","UWUK",,,"https://en.wikipedia.org/wiki/Oktyabrsky_Airport","УВУК, Oktyabrsky Airport, Аэропорт Октябрьский"
 26411,"UWUU","large_airport","Ufa International Airport",54.557499,55.874401,449,"EU","RU","RU-BA","Ufa","yes","UWUU","UFA","UWUU",,"http://www.airportufa.ru/en/","https://en.wikipedia.org/wiki/Ufa_International_Airport","УВУУ, Международный аэропорт Уфа"
 315322,"UWUZ","small_airport","Aktanysh Airport",55.6975,54.0677,378,"EU","RU","RU-TA","Aktanysh","no",,,"UWUZ","UWUZ",,,"УВУЗ, Актаныш"
 43671,"UWWB","medium_airport","Buguruslan Severny Airport",53.718399,52.371899,728,"EU","RU","RU-ORE","Buguruslan","no",,,"UWWB",,,,"УВВБ, Buguruslan North Airport, Аэропорт Бугуруслан Северный"
