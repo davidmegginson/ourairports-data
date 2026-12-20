@@ -12791,6 +12791,7 @@
 594431,"BE-0088","closed","Blakenberg Airfield",50.94458,5.05254,,"EU","BE","BE-VLI","Halen","no",,,,,,,
 600039,"BE-0089","heliport","ERQUELINNES DZ",50.292177,4.151947,488,"EU","BE","BE-WHT","Erquelinnes","no",,,,,,,
 600040,"BE-0090","heliport","[Duplicate] ERQUELINNES DZ",50.292177,4.151947,,"EU","BE","BE-U-A","Erquelinnes","no",,,,,,,
+613654,"BE-0091","closed","EBVT",49.543,5.5732,,"EU","BE","BE-WLX","Virton","no",,,,,,,
 309346,"BF-0001","small_airport","Peta Barabe Airfield",14.366389,0.086944,910,"AF","BF","BF-OUD","Essakane Gold Mine","no",,,"DFEN",,,,"I Am Gold, Essakane"
 30906,"BF-0002","closed","Loumana Airport",10.567,-5.35,1148,"AF","BF","BF-COM","Loumana","no",,,,,,,"DFOL, DFOL"
 43886,"BG-0001","closed","Livada Airport",42.456284,27.197334,58,"EU","BG","BG-02","Kameno","no",,,,,,,"Rusokastro"
@@ -18141,7 +18142,7 @@
 613628,"CA-1415","heliport","Southeast Shoal Lighthouse Helipad",41.825583,-82.462692,,"NA","CA","CA-ON","Point Pelee","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=3376",,
 613629,"CA-1416","heliport","Long Point Lighthouse Helipad",42.548879,-80.049461,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=2875&i=43943",,
 613630,"CA-1417","closed","Spadina Heliport",43.637139,-79.392255,,"NA","CA","CA-ON","Toronto","no",,,,,,,
-613631,"CA-1418","heliport","Toronto Downtown (Cherry Beach) Heliport",43.638292,-79.344893,,"NA","CA","CA-ON","Toronto","no",,,,,,,
+613631,"CA-1418","closed","Toronto Downtown (Cherry Beach) Heliport",43.638292,-79.344893,,"NA","CA","CA-ON","Toronto","no",,,,,,,
 613632,"CA-1419","heliport","False Duck Island Lighthouse Helipad",43.947805,-76.798929,,"NA","CA","CA-ON","Swetman Island","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=11747",,
 613633,"CA-1420","heliport","Main Duck Island Lightstation Helipad",43.930829,-76.638688,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=3370",,
 613634,"CA-1421","heliport","Deep River Islet Helipad",46.012596,-77.280305,,"NA","CA","CA-ON","Deep River","no",,,,,,,
@@ -21144,6 +21145,7 @@
 42301,"CU-0114","closed","Matanzas Airport",23.01,-81.510002,9,"NA","CU","CU-04","Matanzas","no",,,,,,,"MUMT"
 604055,"CU-0115","medium_airport","[Duplicate] Holguín Air Base",20.786418,-76.318513,,"NA","CU","CU-11","Holguin","no",,,,,,,
 611653,"CU-0116","closed","26 De Julio (Aeropuerto Viejo)",20.380941,-76.620453,,"NA","CU","CU-12","Bayamo","no",,,,,,,
+613662,"CU-0117","closed","Base aérea Che Guevara de Holguín",20.699269,-76.328958,,"NA","CU","CU-11","Holguin","no",,,,,,,
 527980,"CUB2","seaplane_base","Buckhorn Water Aerodrome",44.53,-78.355,806,"NA","CA","CA-ON","Upper Buckhorn Lake","no",,,"CUB2","CUB2",,,
 316499,"CUJ","small_airport","Culion Airport",11.8553,119.9378,155,"AS","PH","PH-PLW","Culion","no",,"CUJ",,,,,"Patag Airstrip"
 598853,"CV-0001","closed","Francisco Mendes International Airport",14.9261,-23.4948,229,"AF","CV","CV-S","Praia","no",,,,,,"https://en.wikipedia.org/wiki/Francisco_Mendes_International_Airport","RAI, GVFM"
@@ -72057,6 +72059,7 @@
 613604,"US-13098","small_airport","Nehasane Lake Airstrip",43.982247,-74.784654,,"NA","US","US-NY","Nehasane","no",,,,,,,
 613605,"US-13099","closed","Beaver River Airport",43.931671,-74.871059,,"NA","US","US-NY","Beaver River","no",,,,,,,
 334446,"US-1310","small_airport","75E Airport",33.63726,-113.34238,,"NA","US","US-AZ","Salome","no",,,,,,,
+613658,"US-13100","closed","Krome Airstrip",25.544436,-80.470058,,"NA","US","US-FL","Miami","no",,,,,,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
 334453,"US-1312","heliport","US Border Patrol Ajo Station Helipad",32.27764,-112.73965,,"NA","US","US-AZ","Why","no",,,,,,,
 334454,"US-1313","heliport","Glendale Galleria Emergency Helipad",34.146228,-118.256723,,"NA","US","US-CA","Glendale","no",,,,,,,
