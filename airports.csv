@@ -56178,7 +56178,7 @@
 44912,"RU-0218","small_airport","Bolshoye Gryzlovo Airfield",54.785,37.645,797,"EU","RU","RU-MOS","Pushchino","no",,,"UUDG","UUDG","https://web.archive.org/web/20190919145712/http://finam.aero/ostore/aerodrom_bg.html",,"Bolshoe Gryzlovo Airfield, Pushchino Airfield, Puschino Airfield, Аэродром Большое Грызлово, Аэродром Пущино, УУДГ"
 44913,"RU-0219","small_airport","Drakino Airfield",54.873,37.267,410,"EU","RU","RU-MOS","Serpukhov","no",,,,,,,"Аэродром Дракино"
 44914,"RU-0220","small_airport","Volosovo Airfield",55.068,37.454,,"EU","RU","RU-MOS","Volosovo","no",,,,,"http://www.volosovo.ru/",,"Аэродром Волосово"
-44915,"RU-0221","closed","Sonino Airstrip",55.295953419899995,37.79211044309999,,"EU","RU","RU-MOS","Sonino","no",,,,,,,"ВПП Сонино"
+44915,"RU-0221","closed","Sonino Airstrip",55.295953,37.79211,591,"EU","RU","RU-MOS","Sonino","no",,,,,,,"ZAG2, ЗАГ2, ВПП Сонино"
 44916,"RU-0222","closed","Lobanovo Airstrip",55.286851,37.941628,,"EU","RU","RU-MOS","Barybino","no",,,,,,,"ВПП Лобаново"
 44917,"RU-0223","heliport","Malino Heliport",55.085,38.145,604,"EU","RU","RU-MOS","Malino","no",,,,,,,"Вертодром Малино"
 44918,"RU-0224","small_airport","Pakhomovo Airfield",54.625,37.575,,"EU","RU","RU-TUL","Pakhomovo","no",,,,,"http://aeroclub.msk.ru/",,"Аэродром Пахомово"
@@ -56373,7 +56373,7 @@
 46338,"RU-0413","closed","Negoditsy Airstrip",59.55807,29.217968,486,"EU","RU","RU-LEN","Begunitsy","no",,,,,,,"ВПП Негодицы, ЗЦ3Е, ZC3E"
 46339,"RU-0414","closed","Borshchovo Airstrip",58.8422192647,30.378742218,,"EU","RU","RU-LEN","Oredezh","no",,,,,,,"Borschovo Airstrip, ВПП Борщово"
 46340,"RU-0415","closed","Smychkovo Airfield",58.679526,30.041597,214,"EU","RU","RU-LEN","Dzerzhinskogo","no",,,,,,,"Аэродром Смычково, Luga Southeast, , ZA7F, ЗА7Ф, Дзержинского"
-46341,"RU-0416","small_airport","Lyubytino Airstrip",58.802629,33.373418,,"EU","RU","RU-NGR","Lyubytino","no",,,"ULNL",,,,"ВПП Любытино"
+46341,"RU-0416","small_airport","Lyubytino Airstrip",58.802629,33.373418,243,"EU","RU","RU-NGR","Lyubytino","no",,,"ULNL",,,,"УЛНЛ, ВПП Любытино"
 46342,"RU-0417","closed","Okulovka Airport",58.3744706694,33.3122205734,,"EU","RU","RU-NGR","Okulovka","no",,,,,,,"Аэропорт Окуловка"
 46343,"RU-0418","closed","Ozyorny Heliport",57.865483923,33.6708641052,,"EU","RU","RU-TVE","Ozyorny","no",,,,,,,"Ozerny Heliport, Вертодром Озёрный, Вертодром Озерный"
 46344,"RU-0419","closed","Maksatikha Airport",57.7728697983,35.8950805664,,"EU","RU","RU-TVE","Maksatikha","no",,,,,,,"Maxatikha Airport, Аэропорт Максатиха"
@@ -57254,7 +57254,7 @@
 35077,"RU-3095","closed","Shadrinsk Air Base",56.039207,63.681995,459,"EU","RU","RU-KGN","Shadrinsk","no",,,,,,"https://en.wikipedia.org/wiki/Shadrinsk_(air_base)","XSCD, ЬСЦД, Ша́дринск"
 35096,"RU-3106","closed","Tiksi North Air Base",72.0383,128.472,66,"AS","RU","RU-SA","Tiksi","no",,,,,,"https://en.wikipedia.org/wiki/Tiksi_North","ZC8L, ЗЦ8Л, Ти́кси"
 35105,"RU-3288","closed","Umbozero Air Base",67.513427,34.30687,518,"EU","RU","RU-MUR","Umbozero","no",,,,,,"https://en.wikipedia.org/wiki/Umbozero_(air_base)","XLMU"
-35056,"RU-3463","closed","Poduzhemye Air Base",64.91829681396484,34.26499938964844,157,"EU","RU","RU-KR",,"no",,,,,,"https://en.wikipedia.org/wiki/Poduzhemye","Kem/Uzhmana, Uzhmana"
+35056,"RU-3463","closed","Poduzhemye Air Base",64.918297,34.264999,157,"EU","RU","RU-KR",,"no",,,,,,"https://en.wikipedia.org/wiki/Poduzhemye","XLPU, ЬЛПУ, Подужемье, Kem/Uzhmana, Uzhmana"
 35027,"RU-3540","closed","Luostari Air Base",69.400002,30.9883,249,"EU","RU","RU-MUR","Zapolyarnyj","no",,,,,,"https://en.wikipedia.org/wiki/Luostari/Pechenga_(air_base)","Pechenga, Korzunovo Air Base, Аэродром Луостари, Аэродром Корзуново, XLML"
 35116,"RU-3686","medium_airport","Oreshkovo Airfield",54.467731,36.073685,545,"EU","RU","RU-KLU","Kaluga","no",,,"UUFO",,,"https://en.wikipedia.org/wiki/Vorotynsk_(air_base)","УУФО, Oreshkovo Air Base, Аэродром Воротынск, Аэродром Орешково"
 35020,"RU-3693","closed","Letneozerskiy Air Base",63.389999,40.3983,325,"EU","RU","RU-ARK","Obozerskiy","no",,,,,,"https://en.wikipedia.org/wiki/Letneozerskiy","Obozerskiy Southeast, Letneozersky, XLAB, ЬЛАБ, Летнеозерский"
@@ -58757,7 +58757,7 @@
 35464,"SDCU","small_airport","Brigadeiro Francisco Pinto de Moura Airport",-22.557248,-42.114451,20,"SA","BR","BR-RJ","Casemiro de Abreu","no",,,"SDCU","RJ0013",,,
 35465,"SDCV","heliport","Citibank Helipad",-23.564956,-46.65348,3005,"SA","BR","BR-SP","São Paulo","no",,,"SDCV","SP0306",,,
 35466,"SDCW","small_airport","Fazenda Paloma Airport",-20.321423,-48.833504,1709,"SA","BR","BR-SP","Colômbia","no",,,"SDCW","SP0085",,,
-35468,"SDCY","heliport","Camargo Corrêa Heliport",-23.591726,-46.687818,2835,"SA","BR","BR-SP","São Paulo","no",,,"SDCY","SP0307",,,
+35468,"SDCY","heliport","Camargo Corrêa Heliport",-23.591726,-46.687818,2835,"SA","BR","BR-SP","São Paulo","no",,,"SDCY","SP0307",,"https://octis.com.br/edificios/sao-paulo-corporate-towers",
 35469,"SDCZ","small_airport","Fazenda Bom Jardim Airport",-22.935009,-44.091702,13,"SA","BR","BR-RJ","Mangaratiba","no",,,"SDCZ","RJ0014",,,
 606670,"SDD1","heliport","Marquespan Helistop",-23.331452,-47.850945,2142,"SA","BR","BR-SP","Tatuí","no",,,"SDD1","SP1502",,,
 347577,"SDD2","heliport","Dolce Vita Praia Morro de São Paulo Heliport",-13.412222,-38.914167,26,"SA","BR","BR-BA","Cairu","no",,,"SDD2","BA0375",,,
@@ -58910,7 +58910,7 @@
 35572,"SDIS","heliport","The Eagle's Nest Heliport",-23.247539,-49.024055,1867,"SA","BR","BR-SP","Arandu","no",,,"SDIS","SP0356",,,
 35573,"SDIT","heliport","Itaú NPD Paulista Heliport",-23.576396,-46.65782,2558,"SA","BR","BR-SP","São Paulo","no",,,"SDIT","SP0357",,,
 171,"SDIV","small_airport","Ituverava Airport",-20.374843,-47.769066,2044,"SA","BR","BR-SP","Ituverava","no",,,"SDIV","SP0056",,,
-35575,"SDIW","heliport","Edifício São Paulo Trade Building Heliport",-23.593876,-46.688449,2618,"SA","BR","BR-SP","São Paulo","no",,,"SDIW","SP0358",,,
+35575,"SDIW","heliport","Edifício São Paulo Trade Building Heliport",-23.594263,-46.6894,2618,"SA","BR","BR-SP","São Paulo","no",,,"SDIW","SP0358",,,
 35576,"SDIX","heliport","Iporanga - Guarujá Heliport",-23.888478,-46.172066,20,"SA","BR","BR-SP","Guarujá","no",,,"SJNN","SP0635",,,"SDIX"
 329,"SDIY","medium_airport","João Durval Carneiro Airport",-12.200694,-38.906164,781,"SA","BR","BR-BA","Feira de Santana","no","SDIY","FEC","SDIY","BA0013","https://www.feiradesantana.ba.gov.br/servicos.asp?s=a&link=secom/webtv.asp&idv=31900","https://en.wikipedia.org/wiki/Feira_de_Santana_Airport","SNJD, SBFE"
 348238,"SDJ2","small_airport","Aero Agrícola Céu Azul Airport",-12.734734,-60.199102,1827,"SA","BR","BR-RO","Vilhena","no",,,"SDJ2","RO0069",,,
@@ -59186,7 +59186,7 @@
 203,"SDTF","small_airport","Tatuí Airport",-23.3319,-47.8783,2083,"SA","BR","BR-SP","Tatuí","no",,,"SDTF","SP0050",,"https://pt.wikipedia.org/wiki/Aer%C3%B3dromo_de_Tatu%C3%AD",
 35739,"SDTG","heliport","Edifício Atrium IV Heliport",-23.592936,-46.686546,2608,"SA","BR","BR-SP","São Paulo","no",,,"SDTG","SP0423",,,
 35741,"SDTI","small_airport","Tupi Paulista Airport",-21.392141,-51.59959,1198,"SA","BR","BR-SP","Tupi Paulista","no",,,"SDTI","SP0073",,,
-35742,"SDTJ","heliport","Edifício Atrium V Heliport",-23.595833,-46.684444,2594,"SA","BR","BR-SP","São Paulo","no",,,"SDTJ","SP0424",,,
+35742,"SDTJ","heliport","Edifício Atrium V Heliport",-23.594814,-46.684935,2594,"SA","BR","BR-SP","São Paulo","no",,,"SDTJ","SP0424",,,
 30240,"SDTK","small_airport","Paraty Airport",-23.224044,-44.7234,10,"SA","BR","BR-RJ","Paraty","no","SDTK","JPY","SDTK","RJ0011",,"https://en.wikipedia.org/wiki/Paraty_Airport",
 35744,"SDTM","heliport","Crystal Tower Heliport",-23.493318,-46.852739,2838,"SA","BR","BR-SP","Barueri","no",,,"SDTM","SP0425",,,
 35745,"SDTN","small_airport","Usina Açucareira Santo Antônio Airport",-21.121212,-47.947913,1969,"SA","BR","BR-SP","Sertãozinho","no",,,"SWAS","SP0270",,"https://pt.wikipedia.org/wiki/Aer%C3%B3dromo_Usina_A%C3%A7ucareira_Santo_Ant%C3%B4nio","SDTN"
@@ -61225,7 +61225,7 @@
 509715,"SJE8","small_airport","Redex Aeroagrícola Airport",-12.635379,-52.188379,1240,"SA","BR","BR-MT","Querência","no",,,"SJE8","MT0901",,,
 509718,"SJE9","heliport","Condomínio Global Tech Heliport",-22.811187,-47.048887,2031,"SA","BR","BR-SP","Campinas","no",,,"SJE9","SP1457",,,
 36499,"SJEA","small_airport","Cadete 56-147 Santana Airport",-12.850863,-48.226832,985,"SA","BR","BR-TO","Palmeirópolis","no",,,"SJEA","TO0025",,,
-36500,"SJEB","heliport","Milennium Office Park Helipad",-23.592965,-46.689636,2484,"SA","BR","BR-SP","São Paulo","no",,,"SJEB","SP0612",,,
+36500,"SJEB","heliport","Milennium Office Park Helipad",-23.592965,-46.689636,2484,"SA","BR","BR-SP","São Paulo","no",,,"SJEB","SP0612",,"https://octis.com.br/edificios/millenium-office-park",
 336259,"SJEC","small_airport","Eduardo Cordeiro de Araújo Airport",-31.686676,-52.467703,151,"SA","BR","BR-RS","Pelotas","no",,,"SJEC","RS0075",,,
 36503,"SJEF","small_airport","Fazenda Costa Rica Airport",-19.747751,-56.042912,342,"SA","BR","BR-MS","Aquidauana","no",,,"SJEF","MS0158",,,
 36504,"SJEG","small_airport","Estância Esmeralda Airport",-20.159584,-57.158804,433,"SA","BR","BR-MS","Corumbá","no",,,"SJEG","MS0159",,,
