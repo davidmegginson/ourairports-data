@@ -12791,7 +12791,7 @@
 594431,"BE-0088","closed","Blakenberg Airfield",50.94458,5.05254,,"EU","BE","BE-VLI","Halen","no",,,,,,,
 600039,"BE-0089","heliport","ERQUELINNES DZ",50.292177,4.151947,488,"EU","BE","BE-WHT","Erquelinnes","no",,,,,,,
 600040,"BE-0090","heliport","[Duplicate] ERQUELINNES DZ",50.292177,4.151947,,"EU","BE","BE-U-A","Erquelinnes","no",,,,,,,
-613654,"BE-0091","closed","EBVT",49.543,5.5732,,"EU","BE","BE-WLX","Virton","no",,,,,,,
+613654,"BE-0091","closed","Virton",49.543,5.5732,,"EU","BE","BE-WLX","Virton","no",,,,,,,"EBVT"
 309346,"BF-0001","small_airport","Peta Barabe Airfield",14.366389,0.086944,910,"AF","BF","BF-OUD","Essakane Gold Mine","no",,,"DFEN",,,,"I Am Gold, Essakane"
 30906,"BF-0002","closed","Loumana Airport",10.567,-5.35,1148,"AF","BF","BF-COM","Loumana","no",,,,,,,"DFOL, DFOL"
 43886,"BG-0001","closed","Livada Airport",42.456284,27.197334,58,"EU","BG","BG-02","Kameno","no",,,,,,,"Rusokastro"
@@ -18136,7 +18136,7 @@
 613622,"CA-1409","heliport","Gereaux Island Lightstation Helipad",45.743344,-80.658638,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=4437",,
 613623,"CA-1410","heliport","Flowerpot Island Lightstation Helipad",45.30644,-81.617276,,"NA","CA","CA-ON","Tobermory","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_hl_eng.aspx?id=14792",,
 613624,"CA-1411","heliport","Red Rock Light Tower Helipad",45.360088,-80.40797,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=11331",,
-613625,"CA-1412","heliport","Red Rock Light Tower Helipad",45.360088,-80.40797,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=11331",,
+613625,"CA-1412","heliport","(Duplicate)Red Rock Light Tower Helipad",45.360088,-80.40797,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=11331",,
 613626,"CA-1413","heliport","Western Islands Lightstation Helipad",45.036788,-80.353827,,"NA","CA","CA-ON",,"no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=12751&i=63671",,
 613627,"CA-1414","heliport","Pelee Passage Lighthouse Helipad",41.850131,-82.556076,,"NA","CA","CA-ON",,"no",,,,,,,
 613628,"CA-1415","heliport","Southeast Shoal Lighthouse Helipad",41.825583,-82.462692,,"NA","CA","CA-ON","Point Pelee","no",,,,,"https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?id=3376",,
@@ -23432,6 +23432,8 @@
 602984,"DZ-0055","small_airport","Tinzaouten North Airport",20.056657,3.026991,,"AF","DZ","DZ-58",,"no",,,,"DATZ",,,
 608119,"DZ-0056","heliport","1st November University Hospital Heliport",35.701086,-0.582824,459,"AF","DZ","DZ-31","Oran","no",,,,,"http://www.ehuoran.dz/",,
 613522,"DZ-0057","heliport","Dr. Amir Mohamed Benaissa Military Hospital Heliport",35.670321,-0.670802,430,"AF","DZ","DZ-31",,"no",,,,,,,
+613700,"DZ-0058","heliport","Djanet Heliport",24.507385,9.498468,3339,"AF","DZ","DZ-56","Djanet","no",,,,,,,
+613702,"DZ-0059","heliport","Blida Military Hospital Heliport",36.465593,2.797227,616,"AF","DZ","DZ-09","Blida","no",,,,,,,
 17156,"E07","small_airport","Tatum Airport",33.2611999512,-103.277000427,3986,"NA","US","US-NM","Tatum","no",,,"18T","18T",,"https://en.wikipedia.org/wiki/Tatum_Airport","NM18, E07"
 17157,"E20","seaplane_base","Lake Berryessa Seaplane Base",38.550979,-122.227682,440,"NA","US","US-CA","Napa","no",,,,"E20",,,
 17159,"E32","small_airport","Lindrith Airpark",36.29140090942383,-107.05599975585938,7202,"NA","US","US-NM","Lindrith","no",,,"E32","E32",,,
@@ -23481,18 +23483,18 @@
 43721,"EBEN","heliport","Engels Heliport",51.211858,4.581093,33,"EU","BE","BE-VAN","Ranst","no","EBEN",,"EBEN",,,,
 43727,"EBEU","heliport","Antwerp University Hospital Heliport",51.155894,4.409841,46,"EU","BE","BE-VAN","Edegem","no","EBEU",,"EBEU",,,,"UZA"
 2159,"EBFN","medium_airport","Koksijde Air Base",51.090302,2.65278,20,"EU","BE","BE-VWV","Koksijde","no","EBFN",,"EBFN",,,"https://en.wikipedia.org/wiki/Koksijde_Air_Base","Coxyde"
-43756,"EBFR","heliport","Francorchamps Heliport",50.456121,5.953796,1575,"EU","BE","BE-WLG","Stavelot","no",,,"EBFR",,,,
-2160,"EBFS","medium_airport","Florennes Air Base",50.2433013916,4.64583015442,935,"EU","BE","BE-WNA","Florennes","no",,,"EBFS",,,"https://en.wikipedia.org/wiki/Florennes_Air_Base",
+43756,"EBFR","heliport","Francorchamps Heliport",50.456121,5.953796,1575,"EU","BE","BE-WLG","Stavelot","no","EBFR",,"EBFR",,,,
+2160,"EBFS","medium_airport","Florennes Air Base",50.243301,4.64583,935,"EU","BE","BE-WNA","Florennes","no","EBFS",,"EBFS",,,"https://en.wikipedia.org/wiki/Florennes_Air_Base",
 323958,"EBGA","heliport","UZ Leuven Hospital Heliport",50.877291,4.672821,,"EU","BE","BE-VBR","Leuven","no",,,"EBGA",,,,
 28478,"EBGB","small_airport","Grimbergen Airfield",50.948546,4.39181,70,"EU","BE","BE-VBR","Grimbergen","no","EBGB",,"EBGB",,,"https://en.wikipedia.org/wiki/Grimbergen_Airfield",
 323959,"EBGE","heliport","Gervinnes Heliport",50.375769,4.486277,633,"EU","BE","BE-WHT","Loverval","no",,,"EBGE",,,,"Charleroi Grand Hospital IMTR Heliport, Grand Hôpital de Charleroi (GHDC Asbl) Heliport"
 29033,"EBGG","small_airport","Overboelare Airfield",50.7556,3.86389,56,"EU","BE","BE-VOV","Geraardsbergen","no","EBGG",,"EBGG",,,"https://en.wikipedia.org/wiki/Overboelare_Airfield",
-29034,"EBGT","heliport","Ghent/Industry Zone Heliport",51.020551,3.730341,26,"EU","BE","BE-VOV","Gent","no",,"GNE","EBGT",,,"https://en.wikipedia.org/wiki/Ghent/Industry_Zone_Heliport",
+29034,"EBGT","heliport","Ghent/Industry Zone Heliport",51.020551,3.730341,26,"EU","BE","BE-VOV","Gent","no","EBGT","GNE","EBGT",,,"https://en.wikipedia.org/wiki/Ghent/Industry_Zone_Heliport",
 342118,"EBGU","heliport","Nevele Heliport",51.046686,3.520469,26,"EU","BE","BE-VOV","Deinze","no",,,"EBGU",,,,
-43736,"EBHA","heliport","Ham Heliport",51.079179,5.108932,98,"EU","BE","BE-VLI","Ham","no",,,"EBHA",,,,
+43736,"EBHA","heliport","Ham Heliport",51.079179,5.108932,98,"EU","BE","BE-VLI","Ham","no","EBHA",,"EBHA",,,,
 593892,"EBHC","heliport","Hof Van Cleve Heliport",50.903791,3.509388,193,"EU","BE","BE-VOV","Kruisem","no",,,"EBHC",,,,
 337611,"EBHF","heliport","Kallo - De Perel Heliport",51.268889,4.295833,30,"EU","BE","BE-VOV","Beveren","no",,,"EBHF",,,,
-43735,"EBHL","heliport","Halen Heliport",50.930274,5.080558,121,"EU","BE","BE-VLI","Halen","no",,,"EBHL",,,,
+43735,"EBHL","heliport","Halen Heliport",50.930274,5.080558,121,"EU","BE","BE-VLI","Halen","no","EBHL",,"EBHL",,,,
 43740,"EBHM","heliport","Maasland Heliport",50.909815,5.349017,164,"EU","BE","BE-VLI","Hasselt","no",,,"EBHM",,,,
 29954,"EBHN","small_airport","Hoevenen Airfield",51.306099,4.38722,10,"EU","BE","BE-VAN","Hoevenen","no","EBHN",,"EBHN",,,"https://en.wikipedia.org/wiki/Hoevenen_Airfield",
 43730,"EBHO","heliport","Holsbeek heliport",50.919676,4.768925,82,"EU","BE","BE-VBR","Holsbeek","no",,,"EBHO",,,,
@@ -40955,7 +40957,7 @@
 3671,"KMDH","medium_airport","Southern Illinois Airport",37.778099,-89.251999,411,"NA","US","US-IL","Murphysboro","no","KMDH","MDH","KMDH","MDH",,"https://en.wikipedia.org/wiki/Southern_Illinois_Airport","Carbondale"
 20488,"KMDQ","small_airport","Madison County Executive Airport-Tom Sharp Jr Field",34.8614006,-86.55750275,756,"NA","US","US-AL","Huntsville","no",,,"KMDQ","MDQ",,"https://en.wikipedia.org/wiki/Madison_County_Executive_Airport","M82"
 20489,"KMDS","small_airport","Madison Municipal Airport",44.01599884,-97.08589935,1718,"NA","US","US-SD","Madison","no","KMDS","XMD","KMDS","MDS",,"https://en.wikipedia.org/wiki/Madison_Municipal_Airport_(South_Dakota)",
-3672,"KMDT","medium_airport","Harrisburg International Airport",40.192838,-76.762333,310,"NA","US","US-PA","Harrisburg","yes","KMDT","MDT","KMDT","MDT","http://www.flyhia.com/","https://en.wikipedia.org/wiki/Harrisburg_International_Airport","Harrisburg, Lancaster, York, HIA, Middletown"
+3672,"KMDT","large_airport","Harrisburg International Airport",40.192838,-76.762333,310,"NA","US","US-PA","Harrisburg","yes","KMDT","MDT","KMDT","MDT","https://www.flyhia.com/","https://en.wikipedia.org/wiki/Harrisburg_International_Airport","Harrisburg, Lancaster, York, HIA, Middletown"
 3673,"KMDW","large_airport","Chicago Midway International Airport",41.785999,-87.752403,620,"NA","US","US-IL","Chicago","yes","KMDW","MDW","KMDW","MDW","https://www.flychicago.com/midway/home/pages/default.aspx","https://en.wikipedia.org/wiki/Midway_International_Airport","CHI"
 20490,"KMDZ","small_airport","Taylor County Airport",45.10100174,-90.30329895,1478,"NA","US","US-WI","Medford","no","KMDZ","MDF","KMDZ","MDZ","http://www.co.taylor.wi.us/departments/a-e/airport/","https://en.wikipedia.org/wiki/Taylor_County_Airport_(Wisconsin)",
 20491,"KMEB","small_airport","Laurinburg Maxton Airport",34.791901,-79.365799,216,"NA","US","US-NC","Maxton","no","KMEB","MXE","KMEB","MEB",,"https://en.wikipedia.org/wiki/Laurinburg-Maxton_Airport",
@@ -45630,6 +45632,8 @@
 3227,"LY-0019","closed","Tripoli International Airport",32.663502,13.159,263,"AF","LY","LY-TB","Tripoli","no",,,,,,"https://en.wikipedia.org/wiki/Tripoli_International_Airport","Tripoli-Castel Benito Airport, RAF Castel Benito, RAF Idris, HLLT, TIP"
 29859,"LY-0020","closed","Former Sidra Airport",30.632622,18.322921,20,"AF","LY","LY-SR","Sidra","no",,,,,,,"Essider, HLSD"
 602664,"LY-0021","closed","RAF Marble Arch",30.458143,18.573589,,"AF","LY","LY-SR",,"no",,,,,,"https://en.wikipedia.org/wiki/RAF_Marble_Arch",
+613703,"LY-0022","heliport","Martuba Heliport",32.568828,22.764527,1050,"AF","LY","LY-DR","Martuba","no",,,,,,,
+613704,"LY-0023","heliport","Martuba Heliport",32.568828,22.764527,1050,"AF","LY","LY-DR","Martuba","no",,,,,,,
 30688,"LY-BCQ","medium_airport","Brak Airport",27.653,14.272,1056,"AF","LY","LY-SH","Brak","no",,"BCQ",,,,"https://en.wikipedia.org/wiki/Brak_Airport","Brach"
 30928,"LY-DNF","small_airport","Martuba Air Base",32.542,22.745001,1235,"AF","LY","LY-DR","Martuba","no",,"DNF",,,,"https://en.wikipedia.org/wiki/Martuba_Airbase","Martuba Airfield, Martubah Airport"
 1648,"LY87","small_airport","Kovin Airstrip",44.7743,20.9613,280,"EU","RS","RS-04","Kovin","no",,,,,,,
@@ -50608,6 +50612,7 @@
 352638,"NG-0025","heliport","Forçados Terminal Heliport",5.35986,5.35239,11,"AF","NG","NG-DE","Forçados","no",,,,,,,
 601201,"NG-0027","heliport","Banana Island Helipad",6.455749,3.460081,10,"AF","NG","NG-LA","Lagos","no",,,,,,,
 601202,"NG-0028","heliport","Pan African Towers Helipad",6.428839,3.413901,85,"AF","NG","NG-LA","Victoria Island, Lagos","no",,,,,,,"Danmole"
+613701,"NG-0029","heliport","National Defence Academy Heliport",10.613992,7.365102,2101,"AF","NG","NG-KD","Kaduna","no",,,,,,,
 30689,"NG-BCU","small_airport","Bauchi Airport",10.294402,9.816672,1998,"AF","NG","NG-BA","Bauchi","no","DNBA",,"DNBA",,"http://www.faannigeria.org/nigeria-airport.php?airport=26","https://en.wikipedia.org/wiki/Bauchi_Airport","BCU"
 30611,"NGAB","small_airport","Abaiang Airport",1.79861,173.041,26,"OC","KI","KI-G","Abaiang","no","NGAB","ABF","NGAB",,,"https://en.wikipedia.org/wiki/Abaiang_Airport",
 30696,"NGBR","small_airport","Beru Airport",-1.35472,176.007004,6,"OC","KI","KI-G","Beru","no","NGBR","BEZ","NGBR",,,"https://en.wikipedia.org/wiki/Beru_Airport",
@@ -53384,7 +53389,7 @@
 312960,"PG-0130","closed","Dios Airport",-5.5609,154.9616,335,"OC","PG","PG-NSB","Dios","no",,,,,,,"DOS, DOS"
 312962,"PG-0131","closed","Inus Airport",-5.7568,155.1498,50,"OC","PG","PG-NSB","Inus","no",,,,,,,"IUS, IUS"
 312995,"PG-0132","closed","Loani Airport",-10.5815,150.5931,150,"OC","PG","PG-MBA","Loani","no",,,,,,,"LNQ, LNQ"
-313132,"PG-0133","closed","Omkalai Airport",-6.179,144.96,5700,"OC","PG","PG-CPK","Omkalai","no",,,,,,,"OML, OML"
+313132,"PG-0133","closed","Omkalai Airport [CLOSED]",-6.179,144.96,5700,"OC","PG","PG-CPK","Omkalai","no",,,,,,,"OML"
 313225,"PG-0134","closed","Kiwai Airport",-8.6883,143.618,30,"OC","PG","PG-WPD","Kiwai Island","no",,,,,,,"Sanguane, KWX"
 313226,"PG-0135","small_airport","Kisengam Airport [CLOSED]",-6.362,146.709999,3700,"OC","PG","PG-MPL","Kisenden","no",,"KSG",,,,,"Kisengang, Kesengen"
 313285,"PG-0136","closed","Ileg Airport",-5.4917,145.8022,60,"OC","PG","PG-MPM","Ileg","no",,,,,,,"ILX, ILX"
