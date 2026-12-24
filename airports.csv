@@ -12378,6 +12378,7 @@
 307559,"AYRO","small_airport","Kakoro(Koroko) Airstrip",-7.8346666666700004,146.5335,230,"OC","PG","PG-GPK","Kakoro","no","AYRO","KOR","AYRO","KKO",,,
 312297,"AYRR","small_airport","Tiri Airstrip",-6.6815,144.1842,4545,"OC","PG","PG-SHM","Tiri","no",,,"AYRR","TIRI",,,
 311699,"AYRT","small_airport","Kirinbit Airstrip",-4.2839,143.1512,60,"OC","PG","PG-ESW","Kirinbit","no",,,"AYRT","KBT",,,"Kilimbit"
+613706,"AYRU","small_airport","Noru Airstrip",-6.599076,144.643462,3690,"OC","PG","PG-CPK","Noru","no","AYRU",,"AYRU","NORU",,,
 311745,"AYRV","small_airport","May River Airstrip",-4.3615,141.785,107,"OC","PG","PG-ESW","May River","no",,"MRH","AYRV","MRV",,,
 313858,"AYRX","heliport","Mount Boregoro Helicopter Landing  Site",-9.8944,148.1069,898,"OC","PG","PG-CPM","Mount Boregoro","no",,,"AYRX",,,,
 307595,"AYSA","small_airport","Suabi Airport",-6.10444444444,142.278333333,465,"OC","PG","PG-WPD",,"no","AYSA","SBE","AYSA","SUA",,,
@@ -24370,7 +24371,7 @@
 29113,"EGBV","heliport","Silverstone Heliport",52.070172,-1.012675,502,"EU","GB","GB-ENG","Silverstone, Buckinghamshire","no","EGBV",,"EGBV",,"http://www.flysilverstone.co.uk//","https://en.wikipedia.org/wiki/Silverstone_Heliport","RAF Silverstone, British Grand Prix"
 2397,"EGBW","small_airport","Wellesbourne Mountford Airfield",52.189353,-1.614089,159,"EU","GB","GB-ENG","Warwick, Warwickshire","no",,,"EGBW",,"http://www.wellesbourneairfield.com/","https://en.wikipedia.org/wiki/Wellesbourne_Mountford_Airfield","RAF Wellesbourne Mountford"
 314577,"EGCA","small_airport","Coal Aston Airfield",53.304809,-1.42886,750,"EU","GB","GB-ENG","Dronfield, Derbyshire","no",,,,,,"https://en.wikipedia.org/wiki/Coal_Aston_Airfield","EGCA, EG22"
-29114,"EGCB","small_airport","Manchester Barton Aerodrome",53.471699,-2.38972,73,"EU","GB","GB-ENG","Manchester, Greater Manchester","no",,,"EGCB",,"http://www.cityairportmanchester.com/","https://en.wikipedia.org/wiki/City_Airport_Manchester","Barton Aerodrome, City Airport Manchester, Barton upon Irwell"
+29114,"EGCB","small_airport","Manchester Barton Aerodrome",53.471699,-2.38972,73,"EU","GB","GB-ENG","Manchester, Greater Manchester","no","EGCB",,,,"https://www.bartonaerodrome.co.uk","https://en.wikipedia.org/wiki/Manchester_Barton_Aerodrome","Barton Aerodrome, City Airport Manchester, Barton, Barton-upon-Irwell"
 2398,"EGCC","large_airport","Manchester Airport",53.349375,-2.279521,257,"EU","GB","GB-ENG","Manchester, Greater Manchester","yes","EGCC","MAN","EGCC",,"http://www.manchesterairport.co.uk/","https://en.wikipedia.org/wiki/Manchester_Airport","Ringway Airport, RAF Ringway"
 29115,"EGCF","small_airport","Sandtoft Airfield",53.559358,-0.859043,11,"EU","GB","GB-ENG","Doncaster, South Yorkshire","no",,,"EGCF",,"http://www.newsandtoftaviation.co.uk/","https://en.wikipedia.org/wiki/Sandtoft_Airfield",
 307765,"EGCG","small_airport","Strubby Airfield",53.310956,0.173017,45,"EU","GB","GB-ENG","Alford, Lincolnshire","no","EGCG",,"EGCG",,"http://www.strubbyairfield.co.uk/",,"Strubby"
@@ -86433,7 +86434,7 @@
 327351,"ZULB","small_airport","Libo Airport",25.4525,107.961667,,"AS","CN","CN-52","Qiannan (Libo)","yes","ZULB","LLB","ZULB",,,"https://en.wikipedia.org/wiki/Libo_Airport",
 31819,"ZULP","small_airport","Liangping Airport",30.679399,107.786003,,"AS","CN","CN-50","Liangping","no","ZULP","LIA","ZULP",,,"https://en.wikipedia.org/wiki/Liangping_Airport",
 31867,"ZULS","large_airport","Lhasa Gonggar International Airport",29.298001,90.911951,11713,"AS","CN","CN-54","Shannan (Gonggar)","yes","ZULS","LXA","ZULS",,,"https://en.wikipedia.org/wiki/Lhasa_Gonggar_Airport",
-336114,"ZULZ","medium_airport","Luzhou Yunlong Airport",29.030357,105.468407,,"AS","CN","CN-51","Luzhou (Yunlong)","yes","ZULZ","LZO","ZULZ",,,"https://en.wikipedia.org/wiki/Luzhou_Yunlong_Airport",
+336114,"ZULZ","medium_airport","Luzhou Yunlong Airport",29.030357,105.468407,1067,"AS","CN","CN-51","Luzhou (Yunlong)","yes","ZULZ","LZO","ZULZ",,,"https://en.wikipedia.org/wiki/Luzhou_Yunlong_Airport",
 327355,"ZUMT","medium_airport","Zunyi Maotai Airport",27.961837,106.435416,4068,"AS","CN","CN-52","Zunyi","yes","ZUMT","WMT","ZUMT",,,"https://en.wikipedia.org/wiki/Zunyi_Maotai_Airport",
 31908,"ZUMY","medium_airport","Mianyang Nanjiao Airport",31.428101,104.740997,7874,"AS","CN","CN-51","Mianyang (Fucheng)","yes","ZUMY","MIG","ZUMY",,,"https://en.wikipedia.org/wiki/Mianyang_Airport",
 32003,"ZUNC","small_airport","Nanchong Gaoping Airport",30.798104,106.16415,1145,"AS","CN","CN-51","Nanchong (Gaoping)","yes","ZUNC","NAO","ZUNC",,,"https://en.wikipedia.org/wiki/Nanchong_Airport",
