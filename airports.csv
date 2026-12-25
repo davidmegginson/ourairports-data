@@ -2322,7 +2322,7 @@
 8936,"23D","small_airport","Karlstad Municipal Airport",48.57737,-96.541348,1025,"NA","US","US-MN","Karlstad","no",,,"23D","23D",,,
 45342,"23DE","small_airport","Full Throttle Farm Airport",39.312567,-75.728983,81,"NA","US","US-DE","Clayton","no",,,"23DE","23DE",,,
 8937,"23FA","heliport","Doral Ocean Beach Resort Heliport",25.824588,-80.12246,3,"NA","US","US-FL","Miami Beach","no",,,"23FA","23FA",,,
-8939,"23FL","small_airport","Gyro Town Usa STOLport",27.68440055847168,-82.24420166015625,65,"NA","US","US-FL","Wimauma","no",,,"23FL","23FL",,,
+8939,"23FL","small_airport","Gyro Town USA Airport",27.683965,-82.233278,65,"NA","US","US-FL","Wimauma","no",,,"23FL","23FL",,,"STOLport"
 8940,"23GA","heliport","Hartrampf Heliport",33.989498138427734,-84.33209991455078,1038,"NA","US","US-GA","Roswell","no",,,"23GA","23GA",,,
 45371,"23GE","small_airport","Lt Landing Airport",32.383056,-83.1,286,"NA","US","US-GA","Dublin","no",,,"23GE","23GE",,,
 8941,"23IA","heliport","Shenandoah Hospital Heliport",40.75279998779297,-95.368896484375,1039,"NA","US","US-IA","Shenandoah","no",,,"23IA","23IA",,,
@@ -12273,19 +12273,19 @@
 302388,"AYLT","small_airport","Lengbati Airport",-6.384611111110001,147.368638889,5750,"OC","PG","PG-MPL",,"no","AYLT","LNC","AYLT","LNG",,,
 42762,"AYLU","small_airport","Lumi Airport",-3.47683951134,142.041292191,1750,"OC","PG","PG-SAN","Lumi","no","AYLU","LMI","AYLU","LUMI",,,
 313946,"AYLX","small_airport","Long Island Airport",-5.3604,147.0177,116,"OC","PG","PG-MPM","Long Island","no","AYLX","LSJ","AYLX","LIS",,,
-535852,"AYLY","small_airport","Myola Airstrip",-9.151573,147.762322,6735,"OC","PG","PG-NPP","Myola","no",,,"AYLY","MYA",,,
-312120,"AYLZ","small_airport","Slai Airstrip",-4.0322,143.1831,77,"OC","PG","PG-ESW","Slai","no",,,"AYLZ","SLAI",,,
+535852,"AYLY","small_airport","Myola Airstrip",-9.151573,147.762322,6735,"OC","PG","PG-NPP","Myola","no","AYLY",,"AYLY","MYA",,,
+312120,"AYLZ","small_airport","Slai Airstrip",-4.032647,143.185238,77,"OC","PG","PG-ESW","Slai","no","AYLZ",,"AYLZ","SLAI",,,
 317271,"AYM","seaplane_base","Yas Island Seaplane Base",24.467,54.6103,0,"AS","AE","AE-AZ","Abu Dhabi","no",,"AYM",,,,,
 314134,"AYMA","small_airport","Manari Airport",-9.1908,147.6219,2630,"OC","PG","PG-CPM","Manari","no","AYMA","MRM","AYMA","MRI",,,"Manare"
 312797,"AYMB","small_airport","Morobe Airport",-7.74,147.59,8,"OC","PG","PG-MPL","Morobe","no","AYMB","OBM","AYMB","MBE",,,
 306956,"AYMC","small_airport","Menyamya Airport",-7.21166666667,146.019361111,3880,"OC","PG","PG-MPL","Menyamya","no","AYMC","MYX","AYMC","MYY",,,
 62,"AYMD","medium_airport","Madang Airport",-5.20707988739,145.789001465,20,"OC","PG","PG-MPM","Madang","yes","AYMD","MAG","AYMD",,,"https://en.wikipedia.org/wiki/Madang_Airport",
-535795,"AYMF","small_airport","Maimafu Airstrip",-6.503221,145.03266,5213,"OC","PG","PG-EHG","Runakuma","no",,,"AYMF","MFU",,,
-535840,"AYMG","small_airport","Magleri Airstrip",-4.052061,141.986281,100,"OC","PG","PG-SAN","Magleri","no",,,"AYMG","MAG",,,
+535795,"AYMF","small_airport","Maimafu Airstrip",-6.503221,145.03266,5213,"OC","PG","PG-EHG","Runakuma","no","AYMF",,"AYMF","MFU",,,
+535840,"AYMG","small_airport","Magleri Airstrip",-4.052061,141.986281,100,"OC","PG","PG-SAN","Magleri","no","AYMG",,"AYMG","MAG",,,
 63,"AYMH","medium_airport","Mount Hagen Kagamuga Airport",-5.828212,144.299412,5388,"OC","PG","PG-WHM","Mount Hagen","yes","AYMH","HGU","AYMH",,,"https://en.wikipedia.org/wiki/Mount_Hagen_Airport",
 306955,"AYMI","small_airport","Mindik Airport",-6.47166666667,147.441138889,4200,"OC","PG","PG-MPL","Mindik","no","AYMI","MXK","AYMI","MIK",,,
 302532,"AYMJ","small_airport","Makini Airport",-6.532222222220001,147.651166667,2530,"OC","PG","PG-MPL","Makini","no","AYMJ","MPG","AYMJ","MAK",,,
-308189,"AYMK","small_airport","Mok Airport",-5.730238,149.056583,1050,"OC","PG","PG-WBK","Mok","no",,,"AYMK","MOK",,,
+308189,"AYMK","small_airport","Mok Airport",-5.730238,149.056583,1050,"OC","PG","PG-WBK","Mok","no","AYMK",,"AYMK","MOK",,,
 308188,"AYML","small_airport","Mougulu Airport",-6.280859,142.420775,825,"OC","PG","PG-WPD","Mougulu","no","AYML","GUV","AYML","MGU",,,
 64,"AYMN","medium_airport","Mendi Airport",-6.14774,143.656998,5680,"OC","PG","PG-SHM","Mendi","yes","AYMN","MDU","AYMN",,,"https://en.wikipedia.org/wiki/Mendi_Airport",
 65,"AYMO","medium_airport","Momote Airport",-2.06189,147.423996,12,"OC","PG","PG-MRL","Manus Island","yes","AYMO","MAS","AYMO",,,"https://en.wikipedia.org/wiki/Momote_Airport",
@@ -12309,6 +12309,7 @@
 356252,"AYNH","small_airport","Nahu Airstrip",-5.842728,146.112601,6520,"OC","PG","PG-MPM","Gumbarami","no",,,"AYNH","NAHU",,,
 308517,"AYNI","small_airport","Nuguria Airstrip",-3.4075,154.7383,30,"OC","PG","PG-NSB","Nuguria Island","no","AYNI","NUG","AYNI","NGA",,,
 306967,"AYNJ","small_airport","Namudi Airport",-9.47375,148.329416667,1044,"OC","PG","PG-NPP","Namudi","no","AYNJ","NDI","AYNJ","NAM",,,
+613717,"AYNK","small_airport","Nomaneneng Airstrip",-6.416309,147.324785,1697,"OC","PG","PG-MPL","Nomaneneng","no","AYNK",,"AYNK","NON",,,
 311620,"AYNM","small_airport","Kasonombe Airport",-6.3819,146.9859,5800,"OC","PG","PG-MPL","Kasonombe","no","AYNM","KSB","AYNM","KNB",,,
 307562,"AYNN","small_airport","Kandep Airport",-5.84061111111,143.507222222,7710,"OC","PG","PG-EPW","Kandep","no","AYNN","KDP","AYNN","KDP",,,
 308583,"AYNO","small_airport","Nomane Airport",-6.32183,145.070667,6032,"OC","PG","PG-CPK","Namane","no","AYNO","NMN","AYNO","NOM",,,
@@ -12351,7 +12352,7 @@
 312804,"AYPO","small_airport","Mapoda Airport",-7.979,143.1694,45,"OC","PG","PG-WPD","Mapoda","no","AYPO","MPF","AYPO","MPO",,,"Mapodo"
 312000,"AYPQ","small_airport","Pumani Airport",-9.7469,149.4766,427,"OC","PG","PG-MBA","Pumani","no","AYPQ","PMN","AYPQ","PMN",,,
 535844,"AYPS","small_airport","Maposi Airstrip",-4.545971,142.221074,104,"OC","PG","PG-ESW","Maposi","no",,,"AYPS","MPI",,,
-307113,"AYPU","small_airport","Walluanda Airport",-6.475161,143.987222,6050,"OC","PG","PG-SHM","Puri","no",,"WLU","AYWZ",,,,"AYPU, Puri Airport"
+307113,"AYPU","small_airport","Walluanda Airport",-6.475161,143.987222,6050,"OC","PG","PG-SHM","Puri","no",,,"AYWZ",,,,"AYPU, Puri Airport, WLU"
 306998,"AYPW","small_airport","Panakawa Airport",-7.67205555556,143.124722222,42,"OC","PG","PG-WPD",,"no",,,"AYPW",,,,
 67,"AYPY","large_airport","Port Moresby Jacksons International Airport",-9.443380355834961,147.22000122070312,146,"OC","PG","PG-NCD","Port Moresby","yes","AYPY","POM","AYPY",,,"https://en.wikipedia.org/wiki/Jacksons_International_Airport",
 301757,"AYQA","small_airport","Karawari Airstrip",-4.59666666667,143.5225,70,"OC","PG","PG-ESW","Amboin","no","AYQA","KRJ","AYQA","KRR",,,"AMG, Amboin Airport"
@@ -12376,6 +12377,7 @@
 313207,"AYRM","small_airport","Maramuni Airport",-5.13,143.4829,5160,"OC","PG","PG-EPW","Maramuni","no","AYRM","MWI","AYRM","MAR",,,
 313206,"AYRN","small_airport","Norambi Airstrip.",-6.9125,145.6731,5100,"OC","PG","PG-EHG","Norambi","no",,,"AYRN","NMB",,,
 307559,"AYRO","small_airport","Kakoro(Koroko) Airstrip",-7.8346666666700004,146.5335,230,"OC","PG","PG-GPK","Kakoro","no","AYRO","KOR","AYRO","KKO",,,
+613718,"AYRQ","small_airport","Rum Airstrip",-5.378165,143.999495,3847,"OC","PG","PG-EPW","Rum","no","AYRQ",,"AYRQ","RUM",,,
 312297,"AYRR","small_airport","Tiri Airstrip",-6.6815,144.1842,4545,"OC","PG","PG-SHM","Tiri","no",,,"AYRR","TIRI",,,
 311699,"AYRT","small_airport","Kirinbit Airstrip",-4.2839,143.1512,60,"OC","PG","PG-ESW","Kirinbit","no",,,"AYRT","KBT",,,"Kilimbit"
 613706,"AYRU","small_airport","Noru Airstrip",-6.599076,144.643462,3690,"OC","PG","PG-CPK","Noru","no","AYRU",,"AYRU","NORU",,,
@@ -12511,6 +12513,7 @@
 313175,"AYYU","small_airport","Mui Airstrip",-4.7912,144.3113,132,"OC","PG","PG-MPM","Mui","no",,,"AYYU","MUI",,,
 312480,"AYYV","small_airport","Yawa Airstrip",-4.1003,142.1351,120,"OC","PG","PG-ESW","Yawa","no",,,"AYYV","YAWA",,,
 312486,"AYYW","small_airport","Yawan Airstrip",-6.1339,146.8438,4870,"OC","PG","PG-MPL","Yawan","no",,,"AYYW","YWN",,,
+613719,"AYYX","small_airport","Yalum Airstrip",-5.272275,143.281847,5755,"OC","PG","PG-EPW","Yalum","no","AYYX",,"AYYX","YAL",,,
 354428,"AYYZ","small_airport","Yambaitok",-4.995345,143.96143,637,"OC","PG","PG-ESW","Yambaitok","no",,,"AYYZ","YTK",,,
 307352,"AYZA","small_airport","Zenag Airport",-6.9522222222200005,146.61625,3200,"OC","PG","PG-MPL","Zenag","no","AYZA","ZEN","AYZA","ZEN",,,"Zenang,"
 312053,"AYZB","small_airport","Sibilanga Airstrip",-3.4458,142.501,2330,"OC","PG","PG-SAN","Sibilanga Mission","no",,,"AYZB","SIB",,,
@@ -30867,7 +30870,7 @@
 32017,"HAMN","small_airport","Mendi Airport",9.767,35.099998,5500,"AF","ET","ET-OR","Mendi","no","HAMN","NDM","HAMN",,,,
 313177,"HAMR","small_airport","Mui River Airport",5.8646,35.7485,1834,"AF","ET","ET-SW","Omo National Park","no","HAMR","MUJ","HAMR",,,"https://en.wikipedia.org/wiki/Mui_Airport",
 31960,"HAMT","small_airport","Mizan Teferi Airport",6.9571,35.5547,4396,"AF","ET","ET-SW","Mizan Teferi","yes","HAMT","MTF","HAMT",,,"https://en.wikipedia.org/wiki/Mizan_Teferi_Airport",
-312841,"HANG","small_airport","Negele Airport",5.2897,39.7023,5230,"AF","ET","ET-OR","Negele Borana","no","HANG","EGL","HANG",,,"https://en.wikipedia.org/wiki/Neghelle_Airport","Neghelle"
+312841,"HANG","medium_airport","Negele Borena Geda Airport",5.2897,39.7023,5230,"AF","ET","ET-OR","Negele Borana","no","HANG","EGL","HANG",,,"https://en.wikipedia.org/wiki/Negele Borena Geda_Airport","Negele Borena, Negele Borena Geda- Airport"
 32021,"HANJ","small_airport","Nejjo Airport",9.55,35.466995,6150,"AF","ET","ET-OR","Nejo","no","HANJ","NEJ","HANJ",,,"https://en.wikipedia.org/wiki/Nejjo_Airport",
 32022,"HANK","small_airport","Nekemte Airport",9.034333,36.613154,6500,"AF","ET","ET-OR","Nekemte","no","HANK","NEK","HANK",,,"https://en.wikipedia.org/wiki/Nekemte_Airport",
 316689,"HAPW","small_airport","Beles Airport",11.3126,36.4164,3695,"AF","ET","ET-BE","Pawe","no","HAPW","PWI","HAPW",,,,"Pawi"
@@ -53386,7 +53389,7 @@
 312856,"PG-0126","closed","Kelanoa Airport",-6.01,147.49,40,"OC","PG","PG-MPL","Kelanoa","no",,,,,,,"KNL, KNL"
 312857,"PG-0127","closed","Gnarowein Airport",-6.555,146.248,525,"OC","PG","PG-MPL","Gnarowein","no",,,,,,,"GWN, GWN"
 312915,"PG-0128","closed","Kamiraba Airport",-3.1995,151.9077,40,"OC","PG","PG-NIK","Kamiraba","no",,,,,,,"KJU, KJU"
-312959,"PG-0129","closed","Kunua Airport",-5.7828,154.74,60,"OC","PG","PG-NSB","Kunua","no",,,,,,,"Kanua, Konua, KTK"
+312959,"PG-0129","small_airport","Kunua Airport [CLOSED]",-5.7828,154.74,60,"OC","PG","PG-NSB","Kunua","no",,"KTK",,,,,"Kanua, Konua"
 312960,"PG-0130","closed","Dios Airport",-5.5609,154.9616,335,"OC","PG","PG-NSB","Dios","no",,,,,,,"DOS, DOS"
 312962,"PG-0131","closed","Inus Airport",-5.7568,155.1498,50,"OC","PG","PG-NSB","Inus","no",,,,,,,"IUS, IUS"
 312995,"PG-0132","closed","Loani Airport",-10.5815,150.5931,150,"OC","PG","PG-MBA","Loani","no",,,,,,,"LNQ, LNQ"
@@ -53411,10 +53414,10 @@
 316418,"PG-0151","closed","Tabibuga Airport",-5.5766,144.6508,4400,"OC","PG","PG-JWK","Tabibuga","no",,,,,,,"TBA, TBA"
 316477,"PG-0152","closed","Wagau Airport",-6.8519,146.8022,3853,"OC","PG","PG-MPL","Wagau","no",,,,,,,"WGU, WGU"
 316676,"PG-0153","closed","Pureni Airport",-5.8429,142.8279,5512,"OC","PG","PG-HLA","Pureni","no",,,,,,,"PUI, PUI"
-316934,"PG-0154","closed","Usino Airport",-5.5276,145.371,430,"OC","PG","PG-MPM","Usino","no",,,,,,,"Usini, USO"
-319725,"PG-0155","closed","Garuahi Airport",-10.225149,150.487667,50,"OC","PG","PG-MBA","Garuahi","no",,,,,,,"Taupota Mission, GRH"
+316934,"PG-0154","small_airport","Usino Airport [CLOSED]",-5.5276,145.371,430,"OC","PG","PG-MPM","Usino","no",,"USO",,,,,"Usini"
+319725,"PG-0155","small_airport","Garuahi Airport [CLOSED]",-10.225149,150.487667,50,"OC","PG","PG-MBA","Garuahi","no",,"GRH",,,,,"Taupota Mission"
 321987,"PG-0156","small_airport","Abau Airport [CLOSED]",-10.1956,148.7389,10,"OC","PG","PG-CPM","Abau","no",,"ABW",,,,"https://en.wikipedia.org/wiki/Abau_Airport",
-325366,"PG-0157","closed","Lehu Airport",-6.527493,155.712442,1770,"OC","PG","PG-NSB","Lehu","no",,,,,,,"LHP, LHP, LEHU"
+325366,"PG-0157","small_airport","Lehu Airport [CLOSED]",-6.527493,155.712442,1770,"OC","PG","PG-NSB","Lehu","no",,"LHP",,"LEHU",,,"LHP, LEHU"
 343858,"PG-0158","closed","Amboin Airstrip",-4.605642,143.485308,87,"OC","PG","PG-ESW","Amboin","no",,,,,,,"AMG, AMG"
 355167,"PG-0159","closed","Nutuve Airport",-5.35485,151.6695,1100,"OC","PG","PG-EBR","Parakaman","no",,,,,,,"Nuiuve, NUT"
 356247,"PG-0160","closed","Ningerum Airstrip",-5.669808,141.143214,299,"OC","PG","PG-WPD","Ningerum","no",,,,,,,"NGR, NGR, NIN"
