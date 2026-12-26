@@ -27105,7 +27105,7 @@
 43483,"FR-0143","heliport","Crossma Heliport",49.685123443603516,-1.9099539518356323,482,"EU","FR","FR-NOR","Jobourg","no",,,,,,,
 43484,"FR-0144","heliport","Donville-Les-Bains Heliport",48.8663330078125,-1.5757219791412354,33,"EU","FR","FR-NOR","Donville-Les-Bains","no",,,,,,,
 43485,"FR-0145","heliport","Flamanville Heliport",49.533355712890625,-1.8817059993743896,269,"EU","FR","FR-NOR","Flamanville","no",,,,,,,
-43486,"FR-0146","heliport","Hôpital de Saint-Lo Heliport",49.10527801513672,-1.1061110496520996,131,"EU","FR","FR-NOR","Saint-Lo","no",,,,,,,
+43486,"FR-0146","heliport","Saint-Lô Hospital Heliport",49.104642,-1.107429,131,"EU","FR","FR-NOR","Saint-Lô, Manche","no",,,,,,,
 43487,"FR-0147","heliport","La Ferme Saint Siméon Heliport",49.424686431884766,0.22359499335289001,102,"EU","FR","FR-NOR","Honfleur","no",,,,,,,
 43488,"FR-0148","heliport","Casino Heliport",49.599998474121094,1.5333329439163208,492,"EU","FR","FR-NOR","Forges Les Eaux","no",,,,,,,
 43489,"FR-0149","heliport","Center Parc Heliport",48.724998474121094,0.8361110091209412,643,"EU","FR","FR-NOR","Verneuil","no",,,,,,,
@@ -30526,6 +30526,7 @@
 35297,"GL-0018","closed","Paamiut Heliport",61.992199,-49.662498,63,"NA","GL","GL-SE","Paamiut","no",,,,,,,"JFR, BGFH, Frederikshåb"
 299107,"GL-0019","closed","Moriusaq Heliport",76.753492,-69.845055,44,"NA","GL","GL-AV","Moriusaq","no",,,,,,"https://en.wikipedia.org/wiki/Moriusaq_Heliport","BGMO, MOR"
 312829,"GL-0020","closed","Dundas Airport",76.523062,-68.811836,200,"NA","GL","GL-AV","Pituffik","no",,,,,,,"BGDU, DUN"
+613725,"GL-0021","large_airport","North Pole Santa Airport",90,0,,"NA","GL","GL-U-A","North Pole","yes","XXXX","XXX",,,,"https://en.wikipedia.org/wiki/Christmas","Christmas, Santa, Santa Claus"
 35284,"GL-QCU","heliport","Akunnaaq Heliport",68.744273,-52.340369,59,"NA","GL","GL-QK","Akunnaaq","yes",,"QCU","BGAK",,,"https://en.wikipedia.org/wiki/Akunnaaq_Heliport","Akúnâk"
 35288,"GL-QFI","heliport","[Duplicate] Iginniarfik Heliport",68.1458,-53.1693,,"NA","GL","GL-QK","Iginniarfik","no",,,,,,,
 31533,"GLBU","small_airport","Buchanan Airport",5.905503,-10.058262,41,"AF","LR","LR-GB","Buchanan","no","GLBU","UCN","GLBU",,,"https://en.wikipedia.org/wiki/Buchanan_Airport",
@@ -69991,7 +69992,7 @@
 16936,"US-11198","closed","Bulk Mail Center Heliport",39.800301,-104.901001,5290,"NA","US","US-CO","Commerce City","no",,,,,,,"CO83"
 16939,"US-11199","closed","Granby Sports Park Ultralightport",40.048599,-105.938004,8110,"NA","US","US-CO","Granby","no",,,,,,,"CO86"
 331205,"US-1120","small_airport","TK Farms Airport",36.0575,-86.3955,556,"NA","US","US-TN","Lebanon","no",,,"TN26","TN26",,,
-16944,"US-11200","closed","Heli-Support Heliport",40.583604,-105.035182,4935,"NA","US","US-CO","Fort Collins","no",,,,,,,"CO91"
+16944,"US-11200","closed","Heli-Support Heliport",40.583648,-105.035187,4935,"NA","US","US-CO","Fort Collins","no",,,,,,,"CO91"
 16947,"US-11201","closed","Decker Farms Airport",39.706902,-103.351997,5050,"NA","US","US-CO","Lindon","no",,,,,,,"CO94"
 16951,"US-11202","closed","Bowen Farms Number 1 Airport",39.549999,-105.033997,5450,"NA","US","US-CO","Littleton","no",,,,,,,"CO98"
 16952,"US-11203","closed","Denver ARTCC Heliport",40.1882,-105.12652,5057,"NA","US","US-CO","Longmont","no",,,,,,,"CO99"
