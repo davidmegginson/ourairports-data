@@ -12498,7 +12498,9 @@
 556481,"AYYC","small_airport","Yagiap Airstrip",-4.017672,143.217395,110,"OC","PG","PG-ESW",,"no",,,"AYYC","YGP",,,
 312478,"AYYD","small_airport","Yatoam Airstrip",-5.0949,142.3846,2060,"OC","PG","PG-HLA","Yatoam","no",,,"AYYD",,,,
 313341,"AYYE","small_airport","Yalumet Airport",-6.09,147.0117,2600,"OC","PG","PG-MPL","Yalumet","no","AYYE","KYX","AYYE","YLT",,,
+613744,"AYYF","small_airport","Yamuk Airstrip",-4.068393,143.198853,55,"OC","PG","PG-ESW","Yamuk","no","AYYF",,"AYYF",,,,
 312500,"AYYG","small_airport","Yemin Airstrip",-3.967,142.2912,230,"OC","PG","PG-SAN","Yemin","no",,,"AYYG","YMN",,,
+613743,"AYYH","small_airport","Yanebi Airstrip",-3.522341,141.46248,384,"OC","PG","PG-SAN",,"no","AYYH",,"AYYH","YNB",,,
 312497,"AYYI","small_airport","Yili Airstrip",-3.5322,142.1645,1500,"OC","PG","PG-SAN","Yili","no",,,"AYYI","YILI",,,
 316539,"AYYJ","small_airport","Yanungen Airstrip",-3.4574,142.54,1880,"OC","PG","PG-SAN","Yanungen","no",,,"AYYJ","YGN",,,
 307585,"AYYK","small_airport","Yenkis(Yankisa) Airport",-5.10972222222,143.917666667,3692,"OC","PG","PG-EPW",,"no","AYYK","YEQ","AYYK","YIS",,,
@@ -54607,6 +54609,7 @@
 610749,"PL-0293","small_airport","Lelów Airstrip",50.70846,19.63953,,"EU","PL","PL-SL",,"no",,,,,,,
 611634,"PL-0294","heliport","DOM WESELNY MONIKA Heliport",50.368855,20.341943,,"EU","PL","PL-SK","Chmielów","no","EPMN",,,,,,
 613328,"PL-0295","small_airport","Pojezierce Airstrip",53.92683,20.02885,,"EU","PL","PL-PM",,"no",,,,,,,
+613748,"PL-0296","small_airport","Skępe-Boguchwała",52.8304,19.3869,340,"EU","PL","PL-KP","Skępe","no",,,,,,,"Skepe, Boguchwała, Boguchwala"
 5493,"PLCH","large_airport","Cassidy International Airport",1.986278,-157.350011,5,"OC","KI","KI-L","Kiritimati","yes","PLCH","CXI","PLCH",,,"https://en.wikipedia.org/wiki/Cassidy_International_Airport","Christmas Island, Banana"
 32466,"PLFA","small_airport","Tabuaeran Island Airport",3.89944,-159.389008,,"OC","KI","KI-L","Tabuaeran Island","no","PLFA","TNV","PLFA",,,"https://de.wikipedia.org/wiki/Flugplatz_Tabuaeran","Fanning Island"
 6493,"PLPA","small_airport","Palmyra (Cooper) Airport",5.888748,-162.077866,5,"OC","UM","UM-95","Palmyra Island Atoll","no","PLPA",,"PLPA","P16",,"https://en.wikipedia.org/wiki/Palmyra_(Cooper)_Airport",
@@ -66967,7 +66970,7 @@
 45170,"UA-0047","medium_airport","Dolgintsevo Air Base",47.887,33.533,341,"EU","UA","UA-12","Kryvyi Rih","no",,,,,,,"УКДЙ, Аэродром Долгинцево, UKDJ"
 45177,"UA-0048","small_airport","Poltava Air Base",49.627,34.487,,"EU","UA","UA-53","Poltava","no",,,,,,,"Аэродром Полтава"
 45178,"UA-0049","small_airport","Myrhorod Air Base",49.932,33.641,400,"EU","UA","UA-53","Myrhorod","no",,"MXR","UKBM",,,"https://en.wikipedia.org/wiki/Myrhorod_Air_Base","Mirgorod Air Base, Аэродром Миргород"
-45179,"UA-0050","small_airport","Kakhnovka Airfield",49.136799,33.477893,266,"EU","UA","UA-53","Kremenchuk","no",,"KHU","UKHK",,,"https://en.wikipedia.org/wiki/Kremenchuk_Airport","Аэродром Кахновка, Velyka Kokhnivka"
+45179,"UA-0050","small_airport","Kakhnovka Airfield",49.136799,33.477893,266,"EU","UA","UA-53","Kremenchuk","no","UKHK","KHU","UKHK",,,"https://en.wikipedia.org/wiki/Kremenchuk_Airport","Аэродром Кахновка, Velyka Kokhnivka"
 45180,"UA-0051","small_airport","Lokhvitsya Airfield",50.346,33.296,,"EU","UA","UA-53","Lokhvitsya","no",,,,"ZD9Y",,,"Аэропорт Лохвица"
 45181,"UA-0052","small_airport","Korotych Airfield",49.97482,36.01425,410,"EU","UA","UA-63","Novyy Korotych","no",,,,,"http://www.aeroclub.net.ua/",,"Korotich Airfield, Аэродром Коротыч, Аэродром Коротич"
 45182,"UA-0053","closed","Palmira Airfield",49.763,32.123,,"EU","UA","UA-71","Zolotonosha","no",,,,,,,"Аэродром Пальмира"
@@ -67100,7 +67103,7 @@
 504971,"UA-0180","closed","Sydorenko Airstrip",49.711725,35.385783,551,"EU","UA","UA-63","Sydorenko","no",,,,,,,
 510535,"UA-0181","closed","Novomikolayivka Airfield",47.100432,35.702487,,"EU","UA","UA-23","Novomikolayivka, Polohy Raion","no",,,,,,,
 510536,"UA-0182","closed","Vil'nyanka Airfield",47.966307,35.390482,,"EU","UA","UA-23","Vil'nyanka, Zaporizhzhia Raion","no",,,,,,,
-510537,"UA-0183","closed","Balabyne Airfield",47.768436,35.2604,,"EU","UA","UA-23","Balabyne, Zaporizhzhia Raion","no",,,,,,,
+510537,"UA-0183","closed","Balabyne Airfield",47.768436,35.260399,292,"EU","UA","UA-23","Balabyne, Zaporizhzhia Raion","no",,,,,,,"UKDI, УКДИ, Balabino, Балабине"
 510538,"UA-0184","small_airport","Apostolove Airfield",47.657898,33.752977,,"EU","UA","UA-12","Apostolove","no",,,,,,,
 515381,"UA-0186","closed","Tarasivka Airfield",46.421041,33.055844,44,"EU","UA","UA-65","Tarasivka","no",,,,,,,"UPTA, УПТА, Тарасiвка"
 518015,"UA-0187","heliport","Solovka Heliport",48.364593,22.271009,344,"EU","UA","UA-21","Solovka","no",,,,,,,"HG2K, ХГ2К, Соловка"
@@ -67141,7 +67144,7 @@
 569902,"UA-9870","closed","LyutIvka Airfield",50.290867,35.837666,730,"EU","UA","UA-63","Lyutivka","no",,,,,,,"Lyutovka, Лютівка, УПЛТ, UPLT"
 574533,"UA-9871","closed","Ozeryany Airfield",50.462433,26.010916,749,"EU","UA","UA-19","Ozeryany","no",,,,,,,"ЗБД5, Озеряни, ZBD5"
 595423,"UA-9872","small_airport","Rakytne Airfield",49.83241,35.9175,577,"EU","UA","UA-63","Rakytne","no",,,,,,,
-595629,"UA-9873","heliport","Pekari Heliport",49.69717,31.563172,276,"EU","UA","UA-71","Pekari","no",,,"UKBE",,,,"УКБЕ, Пекарі"
+595629,"UA-9873","heliport","Pekari Heliport",49.69717,31.563172,276,"EU","UA","UA-71","Pekari","no","UKBE",,"UKBE",,,,"УКБЕ, Пекарі"
 595630,"UA-9874","small_airport","Petrykivka Airfield",48.74488,34.63659,240,"EU","UA","UA-12","Petrykivka","no",,,,,,,
 595631,"UA-9875","closed","Polonne Airstrip",50.11822,27.45884,,"EU","UA","UA-68","Polonne","no",,,,,,,
 595633,"UA-9876","closed","Podorozhnje Airfield",49.03422,33.10005,456,"EU","UA","UA-35","Podorozhnje","no",,,,,,,
@@ -67500,21 +67503,21 @@
 44296,"UKFI","medium_airport","Saky Air Base",45.090611,33.598536,36,"EU","UA","UA-43","Novofedorivka","no",,,"UKFI",,,"https://en.wikipedia.org/wiki/Saky_(air_base)","Аэродом Саки, URFI"
 31747,"UKFK","small_airport","Kerch Airport",45.372501,36.401402,171,"EU","UA","UA-43","Kerch","no","UKFK","KHC","UKFK",,,"https://en.wikipedia.org/wiki/Kerch_Airport",
 32531,"UKFV","closed","Yevpatoriya Airport",45.225462,33.375212,33,"EU","UA","UA-43","Yevpatoriya","no",,,,,,"https://en.wikipedia.org/wiki/Yevpatoria_Airport","UKFE, Yevpatoria Aircraft Repair Plant Airport"
-44430,"UKFW","small_airport","Zavodskoe Airfield",44.916281,34.061586,955,"EU","UA","UA-43","Simferopol","no",,,"UKFW",,"https://web.archive.org/web/20090717025942/http://www.unavia.narod.ru:80/engl/index.html","https://en.wikipedia.org/wiki/Zavodske_Airfield","Zavodskoye Airfield, Аэродром Заводское"
+44430,"UKFW","small_airport","Zavodskoe Airfield",44.916281,34.061586,955,"EU","UA","UA-43","Simferopol","no","UKFW",,"UKFW",,"https://web.archive.org/web/20090717025942/http://www.unavia.narod.ru:80/engl/index.html","https://en.wikipedia.org/wiki/Zavodske_Airfield","Zavodskoye Airfield, Аэродром Заводское"
 43680,"UKFY","medium_airport","Dzhankoy Air Base",45.700901,34.4189,75,"EU","UA","UA-43","Dzhankoy","no",,,"UKFY","XRFY",,"https://en.wikipedia.org/wiki/Dzhankoi_(air_base)","Аэропорт Джанкой, ЬРФЫ"
 335516,"UKGW","small_airport","Voroniv Airfield",50.695956,26.699958,722,"EU","UA","UA-19","Voroniv","no",,,"UKGW",,,,
 300610,"UKH","small_airport","Mukhaizna Airport",19.386389,56.401389,473,"AS","OM","OM-WU","Mukhaizna Oil Field","no",,"UKH","OOMK",,,"https://en.wikipedia.org/wiki/Mukhaizna_Airport",
-44431,"UKHD","small_airport","Kharkiv North Airport",50.024675,36.266775,592,"EU","UA","UA-63","Kharkiv","no",,,"UKHD",,,"https://en.wikipedia.org/wiki/Kharkiv_North_Airport","Kharkiv North Airport, Kharkiv Sokolniki Airport, Kharkоv Severny Airport, Аэропорт Харьков Северный, Аэропорт Харьков Сокольники, Аеропорт Харків-Північний"
+44431,"UKHD","small_airport","Kharkiv North Airport",50.024675,36.266775,592,"EU","UA","UA-63","Kharkiv","no","UKHD",,"UKHD",,,"https://en.wikipedia.org/wiki/Kharkiv_North_Airport","Kharkiv North Airport, Kharkiv Sokolniki Airport, Kharkоv Severny Airport, Аэропорт Харьков Северный, Аэропорт Харьков Сокольники, Аеропорт Харків-Північний"
 600932,"UKHG","closed","Globino Heliport",49.410974,33.265602,333,"EU","UA","UA-53","Globino","no",,,,,,,"UKHG, УКХГ, Глобине"
-6476,"UKHH","medium_airport","Kharkiv International Airport",49.926943,36.290814,508,"EU","UA","UA-U-A","Kharkiv","no","UKHH","HRK","UKHH",,"https://hrk.aero/","https://en.wikipedia.org/wiki/Kharkiv_International_Airport","Osnova International Airport, Міжнародний аеропорт ""Харків"""
+6476,"UKHH","medium_airport","Kharkiv International Airport",49.926943,36.290814,508,"EU","UA","UA-63","Kharkiv","no","UKHH","HRK","UKHH",,"https://hrk.aero/","https://en.wikipedia.org/wiki/Kharkiv_International_Airport","Osnova International Airport, Міжнародний аеропорт ""Харків"""
 32532,"UKHP","medium_airport","Suprunovka Airport",49.5686,34.397202,505,"EU","UA","UA-53","Poltava","no","UKHP","PLV","UKHP",,,"https://en.wikipedia.org/wiki/Poltava_International_Airport",
 32541,"UKHS","small_airport","Sumy Airport",50.858299,34.762501,594,"EU","UA","UA-59","Sumy","no","UKHS","UMY","UKHS",,,"https://en.wikipedia.org/wiki/Sumy_Airport",
 549628,"UKIN","small_airport","Haisyn Airfield",48.825876,29.33431,790,"EU","UA","UA-05","Haisyn","no",,,"UKIN",,,,"Gaysin, Гайсин, УКИН"
 6477,"UKKE","medium_airport","Cherkasy International Airport",49.4156,31.9953,375,"EU","UA","UA-71","Cherkasy","no","UKKE","CKC","UKKE",,,"https://en.wikipedia.org/wiki/Cherkasy_International_Airport",
 31744,"UKKG","small_airport","Kirovograd Airport",48.542801,32.285,568,"EU","UA","UA-35","Kirovograd","no","UKKG","KGO","UKKG",,,"https://en.wikipedia.org/wiki/Kropyvnytskyi_Airport",
 6478,"UKKK","medium_airport","Igor Sikorsky Kyiv International Airport (Zhuliany)",50.40194,30.45194,587,"EU","UA","UA-30","Kyiv","no","UKKK","IEV",,,"https://iev.aero/","https://en.wikipedia.org/wiki/Kyiv_International_Airport_(Zhuliany)","Міжнародний аеропорт ""Київ"", Kiev, UKKK, IEV"
-6479,"UKKM","medium_airport","Hostomel Airport",50.6035,30.1919,517,"EU","UA","UA-32","Kiev","no",,,"UKKM",,,"https://en.wikipedia.org/wiki/Hostomel_Airport","Antonov International Airport, Аеропорт „Антонов”, Gostomel Airport"
-44432,"UKKO","medium_airport","Ozerne Air Base",50.158298,28.7383,761,"EU","UA","UA-18","Zhytomyr","no",,,"UKKO",,,"https://en.wikipedia.org/wiki/Ozerne_(air_base)","Zhitomyr Ozernoye, Oziernoye, Ozernoe, Ozernoye, Ozyornoye, Ozerne, Ozernyy, Ozyornaya"
+6479,"UKKM","medium_airport","Hostomel Airport",50.6035,30.1919,517,"EU","UA","UA-32","Kiev","no","UKKM",,"UKKM",,,"https://en.wikipedia.org/wiki/Hostomel_Airport","Antonov International Airport, Аеропорт „Антонов”, Gostomel Airport"
+44432,"UKKO","medium_airport","Ozerne Air Base",50.158298,28.7383,761,"EU","UA","UA-18","Zhytomyr","no","UKKO",,"UKKO",,,"https://en.wikipedia.org/wiki/Ozerne_(air_base)","Zhitomyr Ozernoye, Oziernoye, Ozernoe, Ozernoye, Ozyornoye, Ozerne, Ozernyy, Ozyornaya"
 302309,"UKKV","medium_airport","Zhytomyr Airport",50.270556,28.738611,,"EU","UA","UA-18","Zhytomyr","no","UKKV","ZTR","UKKV",,,"https://en.wikipedia.org/wiki/Zhytomyr_Airport",
 613740,"UKKY","closed","Aleksandriya Airfield",48.707797,33.116876,497,"EU","UA","UA-35","Aleksandriya","no",,,,,,,"UKKY, УККЫ, Олександрія"
 28146,"UKLC","small_airport","Lutsk Airport",50.678404,25.487165,774,"EU","UA","UA-07","Lutsk","no","UKLC","UCK","UKLC",,,"https://en.wikipedia.org/wiki/Lutsk_Airport",
