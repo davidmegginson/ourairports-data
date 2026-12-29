@@ -43027,7 +43027,7 @@
 21122,"KSVE","small_airport","Susanville Municipal Airport",40.375702,-120.572998,4149,"NA","US","US-CA","Susanville","no","KSVE","SVE","KSVE","SVE",,"https://en.wikipedia.org/wiki/Susanville_Municipal_Airport",
 21123,"KSVH","small_airport","Statesville Regional Airport",35.765301,-80.953903,968,"NA","US","US-NC","Statesville","no","KSVH","SVH","KSVH","SVH","http://www.statesvillenc.net/Resident/Airport/tabid/82/Default.aspx","https://en.wikipedia.org/wiki/Statesville_Regional_Airport",
 3910,"KSVN","medium_airport","Hunter Army Air Field",32.00999832,-81.14569855,41,"NA","US","US-GA","Savannah","no","KSVN","SVN","KSVN","SVN","http://www.stewart.army.mil/units/home.asp?id=186","https://en.wikipedia.org/wiki/Hunter_Army_Airfield",
-3911,"KSWF","medium_airport","New York Stewart International Airport",41.50421,-74.108901,491,"NA","US","US-NY","Newburgh","yes","KSWF","SWF","KSWF","SWF","https://www.swfny.com/","https://en.wikipedia.org/wiki/Stewart_International_Airport",
+3911,"KSWF","large_airport","New York Stewart International Airport",41.50421,-74.108901,491,"NA","US","US-NY","Newburgh","yes","KSWF","SWF","KSWF","SWF","https://www.swfny.com/","https://en.wikipedia.org/wiki/Stewart_International_Airport",
 21124,"KSWI","small_airport","Sherman Municipal Airport",33.624199,-96.586098,745,"NA","US","US-TX","Sherman","no",,,"KSWI","SWI",,"https://en.wikipedia.org/wiki/Sherman_Municipal_Airport",
 3912,"KSWO","medium_airport","Stillwater Regional Airport",36.162132,-97.085581,1000,"NA","US","US-OK","Stillwater","yes","KSWO","SWO","KSWO","SWO","http://stillwater.org/government/city_facilities/stillwater_regional_airport/","https://en.wikipedia.org/wiki/Stillwater_Regional_Airport",
 21125,"KSWT","small_airport","Seward Municipal Airport",40.86470032,-97.10919952,1506,"NA","US","US-NE","Seward","no",,,"KSWT","SWT",,,
@@ -65042,6 +65042,8 @@
 613471,"SW1F","small_airport","Fazenda Alvorada Airport",-12.287724,-61.711256,1464,"SA","BR","BR-RO","Santa Luzia d'Oeste","no",,,"SW1F","RO0125",,,"Alvorada Ranch Aerodrome"
 604794,"SW1G","heliport","Vila Galé Heliport",-20.365594,-43.659472,3576,"SA","BR","BR-MG","Ouro Preto","no",,,"SW1G","MG0666",,,
 607514,"SW1H","small_airport","Fazenda Belo Horizonte Airstrip",-15.396,-53.1566,1473,"SA","BR","BR-MT","Barra do Garças","no",,,"SW1H","MT1177",,,
+613760,"SW1J","small_airport","Fazenda Barreirinho Airstrip",-21.626358,-55.915319,1100,"SA","BR","BR-MS","Guia Lopes da Laguna","no",,,"SW1J","MS0814",,,
+613759,"SW1K","small_airport","Fazenda Estrela do Norte Airport",-11.57412,-55.967167,1263,"SA","BR","BR-MT","Tabaporã","no",,,"SW1K","MT1211",,,
 608987,"SW1L","small_airport","Fazenda São Lourenço Airstrip",-22.90979,-54.771556,1119,"SA","BR","BR-MS","Amambai","no",,,"SW1L","MS0809",,,
 599808,"SW1M","heliport","Agripark Heliport",-16.518383,-43.964106,2848,"SA","BR","BR-MG","Montes Claros","no",,,"SW1M","MG0652",,,
 599811,"SW1N","heliport","Novo Horizonte Heliport",-23.006789,-46.412147,2897,"SA","BR","BR-SP","Piracaia","no",,,"SW1N","SP1488",,,
@@ -65135,15 +65137,15 @@
 37844,"SWED","small_airport","Fazenda Eldorado Airport",-7.758636,-49.127489,686,"SA","BR","BR-TO","Arapoema","no",,,"SWED","TO0043",,,
 531,"SWEE","small_airport","Estirão do Equador Airport",-4.52378,-71.560799,98,"SA","BR","BR-AM","Atalaia Do Norte","no",,,"SWEE","AM9004",,,
 37845,"SWEF","small_airport","Fazenda Europa Airport",-14.812989,-51.1567,846,"SA","BR","BR-MT","Cocalinho","no",,,"SWEF","MT0333",,,
-532,"SWEI","small_airport","Eirunepé Airport",-6.639533,-69.879709,400,"SA","BR","BR-AM","Eirunepé","no","SWEI","ERN","SWEI","AM0009",,"https://en.wikipedia.org/wiki/Eirunep%C3%A9_Airport","Amaury Feitosa Tomaz"
+532,"SWEI","small_airport","Eirunepé Airport",-6.639533,-69.879709,416,"SA","BR","BR-AM","Eirunepé","no","SWEI","ERN","SWEI","AM0009",,"https://en.wikipedia.org/wiki/Eirunep%C3%A9_Airport","Amaury Feitosa Tomaz"
 37848,"SWEK","small_airport","Canarana Airport",-13.576545,-52.268296,1306,"SA","BR","BR-MT","Canarana","no","SWEK","CQA","SWEK","MT0024",,"https://en.wikipedia.org/wiki/Canarana_Airport",
 37850,"SWEM","small_airport","Emal - Empresa de Mineiração Aripuanã Ltda. Airport",-14.618888855,-54.003334045399995,1837,"SA","BR","BR-MT","Primavera Do Leste","no",,,"SWEM",,,,
 37851,"SWEN","small_airport","Estância Recanto Airport",-9.937751,-56.087244,1004,"SA","BR","BR-MT","Alta Floresta","no",,,"SWEN","MT0336",,,
-37852,"SWEO","small_airport","Itapara Sport Fishing Airport",0.20972199738025665,-61.54999923706055,262,"SA","BR","BR-RR","Rorainópolis","no",,,"SWEO",,,,
+37852,"SWEO","small_airport","Itapara Sport Fishing Airport",0.20877,-61.545356,108,"SA","BR","BR-RR","Rorainópolis","no",,,"SWEO","RR0109",,,
 335533,"SWEP","small_airport","Estância Punta del Este Airport",-22.804394,-50.982379,1148,"SA","BR","BR-PR","Sertaneja","no",,,"SWEP","PR0198",,,
 37857,"SWET","small_airport","Fazenda Encantado Airport",-13.312904,-58.799697,558,"SA","BR","BR-MT","Sapezal","no",,,"SIEM","MT0091",,,"SWET"
 37858,"SWEU","small_airport","Ecotur Univini Park Airport",0.797558,-61.662983,266,"SA","BR","BR-RR","Caracaraí","no",,,"SIRR","RR0031",,,"SWEU"
-37860,"SWEW","small_airport","Fazenda Felicidade Airport",-15.842222213745117,-58.63166809082031,656,"SA","BR","BR-MT","Porto Esperidião","no",,,"SWEW",,,,
+37860,"SWEW","small_airport","Fazenda Felicidade Airport",-15.840556,-58.635278,656,"SA","BR","BR-MT","Porto Esperidião","no",,,"SWEW","MT0337",,,
 37864,"SWFA","small_airport","Fazenda Pamplona Airport",-16.25055694580078,-47.61722183227539,3281,"SA","BR","BR-GO","Cristalina","no",,,"SWFA",,,,
 337283,"SWFB","heliport","Fazendas Bergamini Heliport",-23.78721,-49.424154,1982,"SA","BR","BR-SP","Riversul","no",,,"SWFB","SP1282",,,
 37869,"SWFG","small_airport","Fazenda Guanabara Airport",-12.03,-51.677502,1116,"SA","BR","BR-MT","Barra do Garças","no",,,,,,,
@@ -65264,7 +65266,7 @@
 324192,"SWLY","small_airport","Chácara MCL Airport",-20.880883,-51.356143,1345,"SA","BR","BR-SP","Andradina","no",,,"SWLY",,,,
 37957,"SWMA","small_airport","Aero Agrícola Fulanete Airport",-11.833610534667969,-46.266666412353516,2828,"SA","BR","BR-BA","Barreiras","no",,,"SWMA",,,,
 37958,"SWMB","small_airport","Fazenda Marimbondo Airport",-17.977222442626953,-49.58833312988281,2165,"SA","BR","BR-GO","Goiatuba","no",,,"SWMB",,,,
-37959,"SWMC","small_airport","Capão da Cruz Airport",-21.458332061767578,-47.887779235839844,1936,"SA","BR","BR-SP","Luís Antônio","no",,,"SWMC",,,,
+37959,"SWMC","small_airport","Capão da Cruz Airport",-21.460669,-47.889333,2133,"SA","BR","BR-SP","Luís Antônio","no",,,"SW18","SP0278",,,"SWMC"
 37960,"SWMD","heliport","Francisca Mendes Heliport",-3.032591,-59.964081,371,"SA","BR","BR-AM","Manaus","no",,,"SIAM","AM0057",,,"SWMD"
 560,"SWME","small_airport","Mineiros Airport",-17.551399,-52.556702,2707,"SA","BR","BR-GO","Mineiros","no",,,"SWME","SWME",,"https://pt.wikipedia.org/wiki/Aeroporto_de_Mineiros",
 37961,"SWMG","small_airport","Fazenda Caraíbas Airport",-13.3855562210083,-46.775001525878906,1637,"SA","BR","BR-GO","Monte Alegre De Goiás","no",,,"SWMG",,,,
@@ -67175,6 +67177,7 @@
 613739,"UA-9901","closed","Alchevsk Heliport",48.459256,38.855291,786,"EU","UA","UA-09","Alchevsk","no",,,,,,,"HE6M, ХЕ6М, Алчевськ"
 613741,"UA-9902","closed","Aleksandrovka Airfield",46.10429,33.502068,11,"EU","UA","UA-65","Aleksandrovka","no",,,,,,,"ZDM4, ЗДМ4, Олексанврiвка"
 613742,"UA-9903","closed","Bakhmut/Artemivsk Airfield",48.568172,37.945233,637,"EU","UA","UA-14","Bakhmut","no",,,,,,,"ZC0Q, ЗЦ0Я, Бахмут, Артемівськ"
+613762,"UA-9904","closed","Davydovka Airfield",46.50206,35.156154,10,"EU","UA","UA-23","Davydivka","no",,,,,,,"ZE2P, ЗЕ2П, Давыдовка"
 3549,"UA30","medium_airport","Batken Airport",40.042899,70.83784,3602,"AS","KG","KG-B","Batken","yes","UCFB",,"UCFB",,"http://www.airport.kg/index.php?option=com_content&view=article&id=4&Itemid=6","https://en.wikipedia.org/wiki/Batken_Airport","UAFB, Баткен"
 3964,"UA34","small_airport","Chardara Airport",41.2765007019043,67.97100067138672,709,"AS","KZ","KZ-YUZ","Shardara","no",,,"UA34","UA34",,,
 3966,"UA36","small_airport","Lugovoy Airport",42.972565,72.728051,2130,"AS","KZ","KZ-ZHA","Lugovoy","no",,,"UA36","XAAL",,,
