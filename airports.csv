@@ -7538,7 +7538,7 @@
 338727,"7FA3","small_airport","Flying L Airport",26.797887,-81.525448,40,"NA","US","US-FL","LaBelle","no",,,"7FA3","7FA3",,,
 322215,"7FA5","heliport","Premium Heliport",28.389166,-81.488496,128,"NA","US","US-FL","Orlando","no",,,"7FA5","7FA5",,,
 611222,"7FA7","heliport","Orlando Health Heliport",28.823464,-81.6965,107,"NA","US","US-FL","Eustis","no",,,"7FA7","7FA7",,,
-14096,"7FA8","small_airport","Berry Grove Airport",26.695600509643555,-81.4906005859375,28,"NA","US","US-FL","La Belle","no",,,"7FA8","7FA8",,,
+14096,"7FA8","closed","Berry Grove Airport",26.695601,-81.490601,28,"NA","US","US-FL","La Belle","no",,,,,,,"7FA8"
 355666,"7FD0","heliport","Baptist Emergency Center Clay Heliport",30.078508,-81.710386,12,"NA","US","US-FL","Orange Park","no",,,"7FD0","7FD0",,,
 14098,"7FD2","small_airport","Drake Ranch Airport",28.990299224853516,-82.33039855957031,50,"NA","US","US-FL","Hernando","no",,,"7FD2","7FD2",,,
 14100,"7FD4","heliport","Baptist Jacksonville Medical Center Heliport",30.316221,-81.664562,65,"NA","US","US-FL","Jacksonville","no",,,"7FD4","7FD4",,,
@@ -15369,7 +15369,7 @@
 308,"BR-2172","small_airport","Belém de São Francisco Airport",-8.76959,-38.9496,1034,"SA","BR","BR-PE","Belém de São Francisco","no",,,,,,,"SNFR"
 338,"BR-2173","small_airport","Jaraguá Airport",-20.0403,-47.421501,1909,"SA","BR","BR-MG","Sacramento","no",,,,,,,"SNJW"
 356,"BR-2174","small_airport","Bertin Ltda Airport",-18.935313,-49.473345,1815,"SA","BR","BR-MG","Ituiutaba","no",,,,,,,"SNND"
-357,"BR-2175","closed","Carinhanha Airport",-14.299432,-43.797694,1483,"SA","BR","BR-BA","Carinhanha","no",,,,,,,"SNNH, BA0024"
+357,"BR-2175","small_airport","Carinhanha Airport",-14.299183,-43.798275,1483,"SA","BR","BR-BA","Carinhanha","no",,,"SID0","BA0024",,,"SNNH"
 358,"BR-2176","small_airport","Nova Ponte Airport",-19.1984,-47.728699,3261,"SA","BR","BR-MG","Nova Ponte","no",,,"SSYD","MG0193",,,"SNNT"
 362,"BR-2177","small_airport","Fazenda Quatrilho Airport",-13.395093,-55.642545,1457,"SA","BR","BR-MT","Sorriso","no",,,,,,,"SNOO"
 365,"BR-2178","small_airport","Ouricuri Airport",-7.87652,-40.091801,1529,"SA","BR","BR-PE","Ouricuri","no",,,,,,"https://pt.wikipedia.org/wiki/Aeroporto_de_Ouricuri","SNOY"
@@ -16511,6 +16511,8 @@
 611802,"BR-3316","small_airport","Chácara São Matheus Airport",-23.485153,-52.570233,1447,"SA","BR","BR-PR","Japurá","no",,,"SWMT","PR0097",,,
 611991,"BR-3317","heliport","Fazenda da Máquina Heliport",-19.440018,-44.313811,2493,"SA","BR","BR-MG","Sete Lagoas","no",,,"SWMD","MG0283",,,
 613431,"BR-3318","heliport","Ponte Nova Heliport",-15.82786,-47.826313,3294,"SA","BR","BR-DF","Brasília","no",,,"SN61","DF0061",,,
+613781,"BR-3319","small_airport","Fazenda Tujuri Airstrip",-23.692884,-54.378635,1234,"SA","BR","BR-U-A","Eldorado","no",,,"SSTU","MS0334",,,"Tujuri Ranch Aerodrome"
+613782,"BR-3320","small_airport","Fazenda Toledo I Airstrip",-13.097259,-55.383721,1421,"SA","BR","BR-MT","Sorriso","no",,,,,,,"SSTU"
 30637,"BR-ALT","small_airport","Alenquer Municipal Airport",-1.917,-54.7231,55,"SA","BR","BR-PA","Alenquer","no",,"ALT","SDWQ","PA0027",,"https://en.wikipedia.org/wiki/Alenquer_Airport",
 46168,"BS-0001","closed","Fowl Cay Airstrip",24.2707432941,-76.5409862995,,"NA","BS","BS-EX","Fowl Cay","no",,,,,,,
 46379,"BS-0002","closed","Port Nelson Airstrip",23.651411,-74.845051,,"NA","BS","BS-RC","Port Nelson","no",,,,,,,
@@ -23334,6 +23336,7 @@
 301622,"DO-0016","closed","Jimaní Airport",18.492451,-71.871663,,"NA","DO","DO-10","Jimaní","no",,,,,,"https://en.wikipedia.org/wiki/Jimani_Field","MDJI"
 602117,"DO-0017","closed","Hyugiviton Field",18.602272,-68.725276,,"NA","DO","DO-08","El Seibo","no",,,,,,,
 602232,"DO-0018","seaplane_base","Punta Cana Parasailing",18.736613,-68.474157,,"NA","DO","DO-14","Punta Cana","no",,,,,,,
+613803,"DO-0019","small_airport","Lychobaga Field",18.598901,-68.737029,,"NA","DO","DO-22","Higüey","no",,,,,,,
 315624,"DPT","small_airport","Deputatskiy Airport",69.392503,139.890012,950,"AS","RU","RU-SA","Deputatskiy","yes",,"DPT","UEBD",,,"https://en.wikipedia.org/wiki/Deputatsky_Airport","УЕБД, Deputatsky Airport, Аэропорт Депутатский, Deputy Airport"
 30938,"DRRA","small_airport","Tessaoua Airport",13.756598,8.020477,1358,"AF","NE","NE-4","Tessaoua","no","DRRA",,"DRRA",,,"https://en.wikipedia.org/wiki/Tessaoua_Airport",
 30939,"DRRC","small_airport","Dogondoutchi Airport",13.663003,4.099674,961,"AF","NE","NE-3","Dogondoutchi","no","DRRC",,"DRRC",,,"https://en.wikipedia.org/wiki/Dogondoutchi_Airport",
@@ -24742,7 +24745,7 @@
 594589,"EIAC","heliport","Custume Barracks Heliport",53.42408,-7.947587,135,"EU","IE","IE-WH","Athlone","no",,,"EIAC",,,"https://en.wikipedia.org/wiki/Custume_Barracks",
 594583,"EIAH","heliport","Adona Heliport",53.442752,-6.26176,220,"EU","IE","IE-D","Dublin","no","EIAH",,"EIAH",,,,
 30992,"EIBA","small_airport","Ballyboughal Aerodrome",53.505556,-6.237778,180,"EU","IE","IE-D","Fingal","no","EIBB",,"EIBB",,"http://www.eibb.ie",,
-517755,"EIBF","small_airport","Benfield Aerodrome",53.16147,-7.26737,260,"EU","IE","IE-OY","Benfield","no",,,"EIBF",,,,
+517755,"EIBF","small_airport","Benfield Aerodrome",53.16147,-7.26737,260,"EU","IE","IE-OY","Benfield","no","EIBF",,"EIBF",,,,
 29214,"EIBN","small_airport","Bantry Aerodrome",51.6772,-9.487123,7,"EU","IE","IE-CO","Bantry","no","EIBN","BYT","EIBN",,,"https://en.wikipedia.org/wiki/Bantry_Aerodrome","Beanntraí"
 29215,"EIBR","small_airport","Birr Aerodrome",53.070599,-7.897468,250,"EU","IE","IE-OY","Birr","no","EIBR",,"EIBR",,"http://www.ormandflyingclub.com/","https://en.wikipedia.org/wiki/Birr_Aerodrome","Biorra"
 29216,"EIBT","small_airport","Belmullet Aerodrome",54.2228012085,-10.0307998657,150,"EU","IE","IE-MO","Belmullet","no","EIBT","BLY","EIBT",,,"https://en.wikipedia.org/wiki/Belmullet_Aerodrome","Béal an Mhuirthead"
@@ -24763,13 +24766,13 @@
 43996,"EIIH","heliport","Midland Heliport",52.892223,-7.262778,614,"EU","IE","IE-LS","Abbeyleix","no",,,"EIIH",,,,"Midland Microlight Centre, Aughnacross"
 29221,"EIIM","small_airport","Inishmore Aerodrome",53.1067008972168,-9.653610229492188,24,"EU","IE","IE-G","Inis Mór","yes","EIIM","IOR","EIIM",,,"https://en.wikipedia.org/wiki/Inishmore_Aerodrome","Aran Islands"
 29222,"EIIR","small_airport","Inisheer Aerodrome",53.064701,-9.5109,40,"EU","IE","IE-G","Inis Oírr","yes","EIIR","INQ","EIIR",,,"https://en.wikipedia.org/wiki/Inisheer_Aerodrome","Aran Islands"
-29223,"EIKH","small_airport","Kildare Aerodrome",53.0635986328125,-6.855279922485352,260,"EU","IE","IE-KE","Kilrush","no",,,"EIKH",,,,
+29223,"EIKH","small_airport","Kildare Aerodrome",53.063599,-6.85528,260,"EU","IE","IE-KE","Kilrush","no","EIKH",,"EIKH",,"https://www.kilrushairfield.com/",,"kilrush"
 29224,"EIKK","small_airport","Kilkenny Airport",52.65079879760742,-7.296110153198242,319,"EU","IE","IE-KK","Kilkenny","no","EIKK","KKY","EIKK",,"http://www.kilkennyflying-glidingclub.com/","https://en.wikipedia.org/wiki/Kilkenny_Airport","EIKL"
 2534,"EIKN","large_airport","Ireland West Airport Knock",53.910439,-8.817002,665,"EU","IE","IE-MO","Charlestown","yes","EIKN","NOC","EIKN",,"http://www.irelandwestairport.com/","https://en.wikipedia.org/wiki/Ireland_West_Airport_Knock","Connaught, Horan International Airport"
 2535,"EIKY","medium_airport","Kerry Airport",52.180901,-9.52378,112,"EU","IE","IE-KY","Farranfore","yes","EIKY","KIR","EIKY",,"http://www.kerryairport.ie/","https://en.wikipedia.org/wiki/Kerry_Airport",
 29225,"EILT","small_airport","Letterkenny Airfield",54.951302,-7.67283,20,"EU","IE","IE-DL","Letterkenny","no","EILT",,"EILT",,,,
 2536,"EIME","medium_airport","Casement Air Base",53.301700592,-6.451330184940001,319,"EU","IE","IE-D","Baldonnel","no",,,"EIME",,,"https://en.wikipedia.org/wiki/Casement_Aerodrome","RAF Baldonnel"
-43997,"EIMH","small_airport","Athboy Airfield",53.637779,-6.878611,230,"EU","IE","IE-MH","Athboy","no",,,"EIMH",,"https://www.ballyboyairfield.com/","https://en.wikipedia.org/wiki/Athboy_Aerodrome",
+43997,"EIMH","small_airport","Athboy Airfield",53.637779,-6.878611,230,"EU","IE","IE-MH","Athboy","no","EIMH",,"EIMH",,"https://www.ballyboyairfield.com/","https://en.wikipedia.org/wiki/Athboy_Aerodrome","Ballyboy"
 29226,"EIMN","small_airport","Inishmaan Aerodrome",53.092999,-9.56806,15,"EU","IE","IE-G","Inis Meáin","yes","EIMN","IIA","EIMN",,,"https://en.wikipedia.org/wiki/Inishmaan_Aerodrome","Aran Islands"
 321626,"EIMS","closed","Mountshannon Seaplane Base",52.9305,-8.4245,103,"EU","IE","IE-CE","Mountshannon","no",,,,,"http://www.harbourflights.com",,"EIMS"
 29228,"EINC","small_airport","Newcastle Aerodrome",53.071098,-6.04528,1,"EU","IE","IE-WW","Newcastle","no",,,"EINC",,,"https://en.wikipedia.org/wiki/Newcastle_Aerodrome",
@@ -26677,7 +26680,7 @@
 17452,"FL85","heliport","Baptist Hospital Heliport",30.429609,-87.230689,115,"NA","US","US-FL","Pensacola","no",,,"FL85","FL85",,,
 17453,"FL86","small_airport","Woodstock Airport",26.582599639892578,-82.09839630126953,5,"NA","US","US-FL","Fort Myers","no",,,"FL86","FL86",,,
 17454,"FL87","heliport","Intra Coastal Police Sub-Station Heliport",25.91699981689453,-80.1498031616211,6,"NA","US","US-FL","North Miami Beach","no",,,"FL87","FL87",,,
-17455,"FL88","small_airport","Bob Paul Airport",26.683700561523438,-81.44979858398438,28,"NA","US","US-FL","La Belle","no",,,"FL88","FL88",,,
+17455,"FL88","small_airport","Bob Paul Airport",26.689418,-81.446945,28,"NA","US","US-FL","La Belle","no",,,"FL88","FL88",,,
 17457,"FL90","small_airport","Salty Approach Airport",26.603585,-82.220055,6,"NA","US","US-FL","North Captiva","no",,,"FL90","FL90","https://visitnorthcaptivaisland.com/north-captiva-island/salty-approach/",,
 17458,"FL91","small_airport","Big Cypress Ranch Airfield",26.309799,-81.227303,22,"NA","US","US-FL","Sunniland","no",,,"FA02","FA02",,,"FL91, Hendry Correctional Institution, Counter Terrorism Advanced Training Center"
 17459,"FL92","heliport","L M Hughey Heliport",27.9414005279541,-82.535400390625,27,"NA","US","US-FL","Tampa","no",,,"FL92","FL92",,,
@@ -29359,7 +29362,7 @@
 320071,"GB-0367","small_airport","Chatteris Airfield",52.4873,0.089111,5,"EU","GB","GB-ENG","Chatteris","no",,,,,,,"EG17"
 320072,"GB-0368","small_airport","Long Acres Farm",52.129787,-0.310853,80,"EU","GB","GB-ENG","Sandy, Central Bedfordshire","no",,,,,,,"Longacre Farm, Bedford Microlight"
 320075,"GB-0369","small_airport","Darley Moor Airfield",52.9693,-1.74868,580,"EU","GB","GB-ENG","Ashbourne, Derbyshire","no",,,,,"http://www.airways-airsports.com",,
-320078,"GB-0370","small_airport","Derryogue",54.0517,-6.029625,68,"EU","GB","GB-NIR","Derryogue","no",,,,,,,
+320078,"GB-0370","small_airport","Derryogue",54.0517,-6.029625,68,"EU","GB","GB-NIR","Derryogue","no",,,,,"https://kilkeelairfield.com/",,"kilkeel"
 320079,"GB-0371","small_airport","Decoy Farm Airstrip",52.865514,-0.303276,9,"EU","GB","GB-ENG","Sleaford, Lincolnshire","no",,,,,,,"Pointon"
 320089,"GB-0372","small_airport","Shifnal Airfield",52.668116,-2.401969,420,"EU","GB","GB-ENG","Shifnal, Shropshire","no",,,,,"http://www.wrekinmfc.co.uk",,"Wrekin Microlight Flying Club, Shaw Lane"
 320144,"GB-0373","small_airport","Forest Farm Airstrip",52.669214,-3.0299325,,"EU","GB","GB-ENG",,"no",,,,,,,
@@ -32218,7 +32221,7 @@
 317526,"IE-0007","closed","Inishbofin Airfield",53.6196,-10.21085,,"EU","IE","IE-G","Middlequarter","no",,,,,,,"EIIB"
 319345,"IE-0008","small_airport","Lough Conn Airstrip",54.044059,-9.216109,,"EU","IE","IE-MO","Cloghans","no",,,,,,,
 320225,"IE-0009","closed","Dowth Hall Airfield",53.709054,-6.438029,,"EU","IE","IE-MH","Dowth","no",,,,,,,
-320368,"IE-0010","small_airport","ILAS Wexford Airfield",52.2981,-6.68194,125,"EU","IE","IE-WX","Taghmon","no",,,"EIIF",,,,"Irish Light Aviation Society, Taghmon"
+320368,"IE-0010","small_airport","ILAS Wexford Airfield",52.2981,-6.68194,125,"EU","IE","IE-WX","Taghmon","no","EIIF",,"EIIF",,,,"Irish Light Aviation Society, Taghmon"
 320593,"IE-0011","small_airport","Limetree Airfield",53.1155,-7.2443,210,"EU","IE","IE-LS","Limetree","no",,,,,,,
 320772,"IE-0012","closed","Ballinvally Farm Airstrip",52.570456,-6.318448,200,"EU","IE","IE-WX","Court","no",,,,,,,
 321136,"IE-0013","small_airport","Ashfield - Russell's field UL",54.989617,-7.738113,,"EU","IE","IE-DL","Coolboy Little","no",,,,,,,
@@ -32254,7 +32257,7 @@
 321724,"IE-0043","small_airport","Whites Airstrip",53.66317,-8.63488,,"EU","IE","IE-G","Ballymaglancy","no",,,,,,,
 321832,"IE-0044","small_airport","Ballyvarry Airstrip",53.892707,-9.122479,,"EU","IE","IE-MO","Loughkeeran","no",,,,,,,
 321836,"IE-0045","small_airport","Maganey Airstrip",52.898174,-6.928672,,"EU","IE","IE-KE","Maganey Lower","no",,,,,,,
-321990,"IE-0046","small_airport","Clonakilty Airstrip",51.6258872,-8.916197,,"EU","IE","IE-CO",,"no",,,,,,,
+321990,"IE-0046","small_airport","Clonakilty Airstrip",51.625887,-8.916197,,"EU","IE","IE-CO",,"no",,,,,,,"crannmore"
 322003,"IE-0047","small_airport","Fethard Airstrip",52.471738,-7.734409,,"EU","IE","IE-TA","Fethard","no",,,,,,,
 322072,"IE-0048","small_airport","Camus Airstrip",53.17147,-8.11363,108,"EU","IE","IE-G","Friarsland","no",,,,,,,
 322163,"IE-0049","small_airport","Millicent Airfield",53.271783,-6.68574,,"EU","IE","IE-KE","Millicent","no",,,,,,,
@@ -59490,6 +59493,7 @@
 610308,"SE-0119","small_airport","Finnberga Gård Private Airstrip",59.64915,18.17146,,"EU","SE","SE-AB",,"no",,,,,,,
 610546,"SE-0120","medium_airport","Gävle–Sandviken Airport",60.594444,16.951111,,"EU","SE","SE-U-A","Sandviken","no",,"GVX",,"GVX",,"https://en.wikipedia.org/wiki/G%C3%A4vle%E2%80%93Sandviken_Airport",
 611072,"SE-0121","closed","Malmö Bulltofta Airport",55.602824,13.063227,,"EU","SE","SE-M","Malmö","no",,,,,,"https://en.wikipedia.org/wiki/Malm%C3%B6_Bulltofta_Airport","ESMM, MMA"
+613776,"SE-0122","small_airport","Skellefteå Droneport",64.7276,20.95314,,"EU","SE","SE-AC",,"no",,,,,,,
 2170,"SE01","small_airport","Alba Elena Airport",-2.173581,-79.280763,150,"SA","EC","EC-G","Bucay","no",,,"SEAE",,,,"SE01, Coronel Marcelino Mariduena"
 2171,"SE02","small_airport","Guabital Airport",-2.773399,-79.702411,45,"SA","EC","EC-G","Soledad","no",,,"SEGB",,,,"SE02"
 2172,"SE03","small_airport","Las Peñas Airport",-2.94716,-80.1007,3,"SA","EC","EC-G","Puerto Grande","no",,,"SEEN",,,,"SE03"
@@ -60277,6 +60281,7 @@
 518359,"SI9X","small_airport","Fazenda Rio Branco Airport",-11.93359,-56.154309,1249,"SA","BR","BR-MT","Ipiranga do Norte","no",,,"SI9X","MT0973",,,
 518360,"SI9Y","small_airport","Fazenda Santana Airport",-18.066521,-56.556598,384,"SA","BR","BR-MS","Corumbá","no",,,"SI9Y","MS0721",,,
 518361,"SI9Z","small_airport","Fazenda Bandeirantes Airport",-24.203882,-52.982906,1673,"SA","BR","BR-PR","Goioerê","no",,,"SI9Z","PR0242",,,
+613804,"SIA0","small_airport","Fazenda Cristo Rei Airstrip",-9.535278,-54.840556,1473,"SA","BR","BR-MT","Guarantã do Norte","no",,,"SIA0","MT1207",,,"Cristo Rei Ranch Aerodrome"
 610941,"SIA1","heliport","Shopping Parque Dom Pedro Heliport",-22.844932,-47.066061,2070,"SA","BR","BR-SP","Campinas","no",,,"SIA1","SP1523",,,
 518363,"SIA2","heliport","July Quartzo Heliport",-12.388889,-38.740833,699,"SA","BR","BR-BA","Amélia Rodrigues","no",,,"SIA2","BA0454",,,
 518429,"SIA4","heliport","Santo Amaro Grand House Helipad",-2.50968,-43.247541,16,"SA","BR","BR-MA","Santo Amaro do Maranhão","no",,,"SIA4","MA0181",,,
@@ -60370,6 +60375,7 @@
 335321,"SIDW","small_airport","Fazenda Cortezia Airport",-13.004636,-56.087606,1355,"SA","BR","BR-MT","Lucas do Rio Verde","no",,,"SIDW","MT0089",,,
 35923,"SIDX","heliport","Polícia Federal - Florianópolis Heliport",-27.572937,-48.531638,98,"SA","BR","BR-SC","Florianópolis","no",,,"SDSF","SC0044",,,"SIDX"
 35924,"SIDY","small_airport","Fazenda Yanduy Airport",-24.07771,-51.819447,1483,"SA","BR","BR-PR","Lunardelli","no",,,"SIDY","PR0043",,,
+613801,"SIE0","small_airport","Fazenda Serra Caldas Novas",-17.51736,-48.68475,2444,"SA","BR","BR-GO","Caldas Novas","no",,,"SIE0","GO0458",,,
 610931,"SIE1","small_airport","Rancho Cardoso",-5.219056,-44.289914,459,"SA","BR","BR-MA","Gonçalves Dias","no",,,"SIE1","MA0149",,,
 518720,"SIE2","small_airport","Fazenda Marape Airport",-13.164972,-56.176833,1355,"SA","BR","BR-MT","Lucas do Rio Verde","no",,,"SIE2","MT0990",,,
 518723,"SIE3","small_airport","Taiga Agropecuária Airport",-9.060556,-59.120047,525,"SA","BR","BR-MT","Colniza","no",,,"SIE3","MT0989",,,
@@ -60415,6 +60421,7 @@
 35965,"SIFW","small_airport","Fazenda São Lourenço Airport",-17.719113,-56.996706,400,"SA","BR","BR-MS","Corumbá","no",,,"SIFW","MS0084",,,
 35967,"SIFY","small_airport","Fazenda Yndiana Airport",-21.777778,-57.496389,530,"SA","BR","BR-MS","Porto Murtinho","no",,,"SIE4","MS0661",,,"SIFY"
 35968,"SIFZ","heliport","Hungria 1100 Heliport",-23.577813,-46.69435,2514,"SA","BR","BR-SP","São Paulo","no",,,"SIFZ","SP0491",,,
+613799,"SIG0","heliport","UX Group Helistop",-23.4997,-46.856628,2520,"SA","BR","BR-SP","Barueri","no",,,"SIG0","SP1503",,,
 520603,"SIG2","small_airport","Pandorga Airport",-23.013259,-45.679296,1804,"SA","BR","BR-SP","Taubaté","no",,,"SIG2","SP1463",,,
 523955,"SIG3","small_airport","Rancho Veneza Airport",-14.8357,-40.7611,3002,"SA","BR","BR-BA","Vitória da Conquista","no",,,"SIG3","BA0455",,,
 530814,"SIG4","small_airport","Fazenda Rainha do Curuá Airport",-6.487057,-54.897358,764,"SA","BR","BR-PA","Altamira","no",,,"SIG4","PA0372",,,
@@ -60463,9 +60470,11 @@
 36013,"SIHW","small_airport","Agrishow Airport",-21.211237,-47.865781,1952,"SA","BR","BR-SP","Ribeirão Preto","no",,,"SIHW","SP0180",,,
 36014,"SIHX","heliport","Hospital da Bahia Heliport",-12.987727,-38.450872,105,"SA","BR","BR-BA","Salvador","no",,,"SJOB","BA0209",,,"SIHX"
 36016,"SIHZ","heliport","Nannai Resort e Spa Heliport",-8.431876,-34.98137,9,"SA","BR","BR-PE","Ipojuca","no",,,"SIHZ","PE0028",,,"Nannai Beach Resort"
+613797,"SII1","small_airport","Fazenda Dourado - Agricultural Runway",-14.393993,-56.751555,1385,"SA","BR","BR-MT","Nortelândia","no",,,"SII1","MT1200",,,
 529408,"SII2","small_airport","Fazenda Dona Augusta Airport",-0.980147,-48.2894,56,"SA","BR","BR-PA","Colares","no",,,"SII2","PA0344",,,
 529406,"SII3","small_airport","Fazenda São Sebastião Airstrip",-14.074208,-50.28345,1106,"SA","BR","BR-GO","Nova Crixás","no",,,"SII3","GO0373",,,
 529407,"SII4","small_airport","Fazenda Boqueirão Airport",-17.240872,-46.282036,1726,"SA","BR","BR-MG","João Pinheiro","no",,,"SII4","MG0598",,,
+613795,"SII5","small_airport","Agropecuária Santa Sônia Airstrip",-14.174167,-48.727222,1608,"SA","BR","BR-GO","Niquelândia","no",,,"SII5","GO0452",,,
 539303,"SII6","small_airport","Fazenda Nossa Senhora de Nazaré Airstrip",-15.110392,-50.629858,1033,"SA","BR","BR-GO","Araguapaz","no",,,"SII6","GO0375",,,
 534493,"SII7","heliport","Socó Beach Residence Helipad",-2.929736,-41.334283,20,"SA","BR","BR-PI","Cajueiro da Praia","no",,,"SII7","PI0112",,,
 549389,"SII8","small_airport","Fazenda Horizontina Leste Airport",-7.874319,-45.751614,1545,"SA","BR","BR-MA","Tasso Fragoso","no",,,"SII8","MA0186",,,
@@ -60520,6 +60529,8 @@
 36057,"SIJX","heliport","Internacional Plaza Heliport",-23.591255,-46.6816,2615,"SA","BR","BR-SP","São Paulo","no",,,"SIJX","SP0513",,,
 329420,"SIJY","small_airport","Campo Comandantes Airport",-26.983055,-48.816387,33,"SA","BR","BR-SC","Itajaí","no",,"ITJ","SIJY","SC0027",,,"ITJ, Itajaí/Campo Comandantes"
 36058,"SIJZ","small_airport","Fazenda Vera Paz Airport",-7.394722,-56.764721,801,"SA","BR","BR-PA","Itaituba","no",,,"SIJZ","PA0049",,,
+613794,"SIK0","small_airport","Barra de São Manoel Airport",-7.34655,-58.152664,558,"SA","BR","BR-AM","Apuí","no",,,"SIK0","AM0123",,,
+613792,"SIK1","small_airport","Fazenda Iturama Airport",-8.853278,-50.344842,821,"SA","BR","BR-PA","Santa Maria das Barreiras","no",,,"SIK1","PA0467",,,
 524653,"SIK2","small_airport","Fazenda Santa Maria Airstrip",-0.791275,-52.469769,295,"SA","BR","BR-AP","Laranjal do Jari","no",,,"SIK2","AP0026",,,
 532170,"SIK3","heliport","IGESP Praia Grande Helipad",-24.007144,-46.431087,220,"SA","BR","BR-SP","Praia Grande","no",,,"SIK3","SP1272",,,
 532174,"SIK4","small_airport","Fazenda Bomfim Airport",-3.366389,-43.178889,338,"SA","BR","BR-MA","Urbano Santos","no",,,"SIK4","MA0185",,,
@@ -60549,6 +60560,7 @@
 36075,"SIKW","heliport","Luciano Peixoto Heliport",-15.930618,-48.925488,2093,"SA","BR","BR-GO","Pirenópolis","no",,,"SNLS","GO0166",,,"SIKW"
 36076,"SIKX","small_airport","Fazenda Continental Airport",-20.236006,-48.651109,1476,"SA","BR","BR-SP","Colômbia","no",,,"SWBP","SP0271",,,"SIKX"
 36078,"SIKZ","small_airport","Fazenda Olho D`Água Airport",-5.663818,-43.536072,390,"SA","BR","BR-MA","Parnarama","no",,,"SIKZ","MA0022",,,
+613789,"SIL0","small_airport","Pouso Bom Airport",-21.97166,-52.798773,1057,"SA","BR","BR-MS","Anaurilândia","no",,,"SIL0","MS0832",,,
 601247,"SIL1","small_airport","Fazenda Lageado Airstrip",-19.150296,-48.673488,2407,"SA","BR","BR-MG","Uberlândia","no",,,"SIL1","MG0642",,,
 516762,"SIL2","small_airport","Fazenda Cruzero I Airport",-10.756728,-55.133358,1119,"SA","BR","BR-MT","Nova Santa Helena","no",,,"SIL2","MT0981",,,
 548434,"SIL3","small_airport","Fazenda Jacarandá Airport",-15.66271,-51.870067,1184,"SA","BR","BR-MT","Araguaiana","no",,,"SIL3","MT0968",,,
@@ -60574,8 +60586,10 @@
 36098,"SILU","small_airport","BRPEC Agro-Pecuária Airport",-19.865306,-56.987917,427,"SA","BR","BR-MS","Miranda","no",,,"SILU","MS0098",,,"Fazenda Cristo Redentor"
 36099,"SILV","heliport","Locar Heliport",-23.471493,-46.483487,2720,"SA","BR","BR-SP","Guarulhos","no",,,"SILX","SP0525",,,"SILV"
 601089,"SIM0","small_airport","Fazenda Monte Alto Airport",-23.93382,-52.275971,1488,"SA","BR","BR-PR","Peabiru","no",,,"SIM0","PR0255",,,
+613784,"SIM1","small_airport","Miranda Airport",-9.993346,-63.021576,476,"SA","BR","BR-RO","Ariquemes","no",,,"SIM1","RO0127",,,
 534218,"SIM3","small_airport","Fazenda Metropolitana Airport",-7.414449,-45.029271,1342,"SA","BR","BR-PI","São Félix de Balsas","no",,,"SIM3","PI0097",,,
 534515,"SIM4","small_airport","PCH Parecis Airstrip",-13.074358,-59.002242,1440,"SA","BR","BR-MT","Campos de Júlio","no",,,"SIM4","MT1001",,,
+613786,"SIM5","heliport","WT-02 Heliport",-15.845055,-47.858517,3296,"SA","BR","BR-DF","Brasília","no",,,"SIM5","DF0058",,,
 541620,"SIM7","small_airport","Vila Gadelha Airport",-6.42005,-39.278517,751,"SA","BR","BR-CE","Vila Gadelha","no",,,"SIM7","CE0165",,,
 534911,"SIM8","small_airport","Fazenda Bonanza Airport",-8.769167,-50.933056,1063,"SA","BR","BR-PA","Santana do Araguaia","no",,,"SIM8","PA0382",,,
 548435,"SIM9","small_airport","Fazenda Piqui Airport",-16.416233,-52.833931,1867,"SA","BR","BR-MT","Torixoréu","no",,,"SIM9","MT0974",,,
@@ -64505,9 +64519,10 @@
 335052,"SSTR","small_airport","Usina CEM Airport",-17.93653,-49.24176,2805,"SA","BR","BR-GO","Morrinhos","no",,,"SSTR","GO0193",,,
 37668,"SSTS","small_airport","Fazenda Bandeirantes Airport",-22.610683,-53.444055,813,"SA","BR","BR-MS","Taquarussu","no",,,"SWDR","MS0369",,,"SSTS"
 45604,"SSTT","heliport","Lemon Hotel Heliport",-8.074722,-34.905278,13,"SA","BR","BR-PE","Recife","no",,,"SSTT",,,,
-37669,"SSTU","small_airport","Fazenda Jauru Airport",-18.729999542236328,-54.10499954223633,1250,"SA","BR","BR-MS","Camapuã","no",,,"SSTU",,,,
+37669,"SSTU","small_airport","Fazenda Jauru Airport",-18.729816,-54.106264,1250,"SA","BR","BR-MS","Camapuã","no",,,,,,,"SSTU"
 337259,"SSTV","small_airport","Fazenda Diamantino Airport",-12.120698,-55.40103,1227,"SA","BR","BR-MT","Sinop","no",,,"SSTV","MT0584",,,
 343535,"SSTW","small_airport","Quissamã Airstrip",-22.059444,-41.481111,52,"SA","BR","BR-RJ","Quissamã","no",,,"SSTW","RJ0191",,,
+613779,"SSTX","small_airport","Fazenda Lagoa dos Patos Airport",-16.194021,-43.072865,2920,"SA","BR","BR-MG","Riacho dos Machados","no",,,"SSTX","MG0189",,,"Lagoa dos Patos Ranch Aerodrome"
 37670,"SSTY","small_airport","Usina Foz do Chopim Airport",-25.556813,-53.166547,1640,"SA","BR","BR-PR","Cruzeiro do Iguaçu","no",,,,,,,"SSTY"
 37672,"SSUA","small_airport","Fazenda Sonora Estância Airport",-17.63111114501953,-54.77000045776367,1575,"SA","BR","BR-MS","Sonora","no",,,"SSUA",,,,
 37673,"SSUC","small_airport","Fazenda Aurora II Airport",-21.491111755371094,-53.203887939453125,1194,"SA","BR","BR-MS","Ribas Do Rio Pardo","no",,,"SSUC",,,,
@@ -83671,7 +83686,7 @@
 313435,"XMA","small_airport","Maramag Airport",7.7538,125.0333,919,"AS","PH","PH-BUK","Maramag","no",,"XMA",,,"http://www.pbase.com/philippineaviation/maramagoadi_airport_bukidnon",,"Oadi"
 354410,"XP-0001","heliport","Zhongjian Dao (Triton Island) Heliport",15.782977,111.198893,,"AS","XP","XP-U-A","Triton Island","no",,,,,,"https://en.wikipedia.org/wiki/Triton_Island",
 511181,"XP-0002","small_airport","Zhongjian Dao (Triton Island) Air Base",15.783471,111.20274,,"AS","XP","XP-U-A","Triton Island","no",,,,,,,
-32745,"XP-0003","small_airport","Yongxing Dao (Woody Island) Air Base",16.8328,112.344002,,"AS","XP","XP-U-A","Woody Island","yes",,,,,,"https://en.wikipedia.org/wiki/Woody_Island%2C_South_China_Sea","VH84, ZJYX,"
+32745,"XP-0003","medium_airport","Sansha Yongxing Airport",16.8328,112.344002,,"AS","XP","XP-U-A","Woody Island","yes","ZJYX","XYI",,,,"https://en.wikipedia.org/wiki/Sansha_Yongxing_Airport","VH84, ZJYX, Yongxing"
 354409,"XP-0004","heliport","Chenhang Dao (Duncan Island) Heliport",16.454206,111.706946,,"AS","XP","XP-U-A","Duncan Island","no",,,,,,"https://sv.wikipedia.org/wiki/Duncan_Islands_(%C3%B6)",
 354408,"XP-0005","heliport","Lingyang Jiao (Antelope Reef) Heliport",16.44635,111.606529,,"AS","XP","XP-U-A","Antelope Reef","no",,,,,,"https://sv.wikipedia.org/wiki/Antelope_Reef",
 342167,"XP-0006","heliport","Jinyin Dao (Money Island) Heliport",16.447476,111.507111,23,"AS","XP","XP-U-A","Money Island","no",,,,,,,
