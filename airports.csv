@@ -191,7 +191,7 @@
 6709,"03IL","small_airport","Wix Airport",41.40230178833008,-87.81670379638672,750,"NA","US","US-IL","Monee","no",,,"03IL","03IL",,,
 6710,"03IN","closed","Heinzman Airport",40.18,-86.012497,850,"NA","US","US-IN","Arcadia","no",,,,,,,"03IN"
 6711,"03IS","heliport","OSF St Anthony's Health Center Heliport",38.904999,-90.173401,580,"NA","US","US-IL","Alton","no",,,"03IS","03IS",,,"St Anthony's Hospital"
-6712,"03KS","heliport","Valley Grain Heliport",39.86470031738281,-95.26409912109375,1160,"NA","US","US-KS","Highland","no",,,"03KS","03KS",,,
+6712,"03KS","closed","Valley Grain Heliport",39.8647,-95.264099,1160,"NA","US","US-KS","Highland","no",,,,,,,"03KS"
 6713,"03KY","small_airport","Flying H Farms Airport",37.796085,-87.53859,385,"NA","US","US-KY","Henderson","no",,,"03KY","03KY",,,
 6714,"03LA","heliport","Damien Heliport",30.199600219726562,-91.12789916992188,25,"NA","US","US-LA","Carville","no",,,"03LA","03LA",,,
 6715,"03LS","heliport","Fmc Nr 1 Heliport",32.159000396728516,-91.70800018310547,79,"NA","US","US-LA","Winnsboro","no",,,"03LS","03LS",,,
@@ -4441,7 +4441,7 @@
 22658,"42PA","heliport","Ransome Heliport",40.022598,-75.585999,575,"NA","US","US-PA","Exton","no",,,"42PA","42PA",,,"N02, Keystone Heliport"
 11014,"42PN","heliport","Allegheny General Hospital Emergency Heliport",40.45090103149414,-80.00060272216797,811,"NA","US","US-PA","Pittsburgh","no",,,"42PN","42PN",,,
 345435,"42SC","small_airport","Chicken Coop Airport",34.162866,-79.666066,74,"NA","US","US-SC","Florence","no",,,"42SC","42SC",,,
-11015,"42TA","heliport","Rental Tools Heliport",29.7012996673584,-95.07830047607422,28,"NA","US","US-TX","La Porte","no",,,"42TA","42TA",,,
+11015,"42TA","closed","Rental Tools Heliport",29.7013,-95.0783,28,"NA","US","US-TX","La Porte","no",,,,,,,"42TA"
 45790,"42TN","small_airport","Oliver Landing Airport",36.411944,-88.265556,475,"NA","US","US-TN","Paris","no",,,"42TN","42TN",,,
 348554,"42TT","small_airport","Duke International Airport",30.45562,-95.230785,250,"NA","US","US-TX","Cleveland","no",,,"42TT","42TT",,,
 11018,"42TX","small_airport","Magee Airport",33.321608,-96.065986,620,"NA","US","US-TX","Wolfe City","no",,,"42TX","42TX",,,
@@ -4571,7 +4571,7 @@
 11123,"45KY","heliport","Medical Center Albany Heliport",36.697903,-85.145764,955,"NA","US","US-KY","Albany","no",,,"45KY","45KY",,,"Clinton County Hospital"
 11125,"45LA","heliport","Air Logistics (Venice) N Heliport",29.301901,-89.374496,-1,"NA","US","US-LA","Venice","no",,,,,,,"45LA"
 356192,"45ME","heliport","Miles Hospital Heliport",44.026651,-69.53011,8,"NA","US","US-ME","Damariscotta","no",,,"45ME","45ME",,,
-11127,"45MN","small_airport","Kaml Airstrip",47.92610168457031,-96.61419677734375,898,"NA","US","US-MN","Euclid","no",,,"45MN","45MN",,,
+11127,"45MN","closed","Kaml Airstrip",47.923508,-96.606789,898,"NA","US","US-MN","Euclid","no",,,,,,,"45MN"
 11128,"45MO","small_airport","Waldmeister Farm Airport",38.848967,-90.639098,424,"NA","US","US-MO","St Peters","no",,,"45MO","45MO",,,
 341570,"45MS","small_airport","Box Field",33.547164,-90.567094,123,"NA","US","US-MS","Sunflower","no",,,"45MS","45MS",,,"Sunflower Flying Services"
 45511,"45MT","small_airport","Pester Airport",48.628333,-110.469667,3055,"NA","US","US-MT","Hingham","no",,,"45MT","45MT",,,
@@ -12500,7 +12500,7 @@
 313341,"AYYE","small_airport","Yalumet Airport",-6.09,147.0117,2600,"OC","PG","PG-MPL","Yalumet","no","AYYE","KYX","AYYE","YLT",,,
 613744,"AYYF","small_airport","Yamuk Airstrip",-4.068393,143.198853,55,"OC","PG","PG-ESW","Yamuk","no","AYYF",,"AYYF",,,,
 312500,"AYYG","small_airport","Yemin Airstrip",-3.967,142.2912,230,"OC","PG","PG-SAN","Yemin","no",,,"AYYG","YMN",,,
-613743,"AYYH","small_airport","Yanebi Airstrip",-3.522341,141.46248,384,"OC","PG","PG-SAN",,"no","AYYH",,"AYYH","YNB",,,
+613743,"AYYH","small_airport","Yanebi Airstrip",-3.522341,141.46248,384,"OC","PG","PG-SAN","Yenabi","no","AYYH",,"AYYH","YNB",,,
 312497,"AYYI","small_airport","Yili Airstrip",-3.5322,142.1645,1500,"OC","PG","PG-SAN","Yili","no",,,"AYYI","YILI",,,
 316539,"AYYJ","small_airport","Yanungen Airstrip",-3.4574,142.54,1880,"OC","PG","PG-SAN","Yanungen","no",,,"AYYJ","YGN",,,
 307585,"AYYK","small_airport","Yenkis(Yankisa) Airport",-5.10972222222,143.917666667,3692,"OC","PG","PG-EPW",,"no","AYYK","YEQ","AYYK","YIS",,,
@@ -23337,6 +23337,7 @@
 602117,"DO-0017","closed","Hyugiviton Field",18.602272,-68.725276,,"NA","DO","DO-08","El Seibo","no",,,,,,,
 602232,"DO-0018","seaplane_base","Punta Cana Parasailing",18.736613,-68.474157,,"NA","DO","DO-14","Punta Cana","no",,,,,,,
 613803,"DO-0019","small_airport","Lychobaga Field",18.598901,-68.737029,,"NA","DO","DO-22","Higüey","no",,,,,,,
+613806,"DO-0020","small_airport","Marquesas Landing Strip",18.444247,-69.540552,,"NA","DO","DO-18","Santo Domingo","no",,,,,,,
 315624,"DPT","small_airport","Deputatskiy Airport",69.392503,139.890012,950,"AS","RU","RU-SA","Deputatskiy","yes",,"DPT","UEBD",,,"https://en.wikipedia.org/wiki/Deputatsky_Airport","УЕБД, Deputatsky Airport, Аэропорт Депутатский, Deputy Airport"
 30938,"DRRA","small_airport","Tessaoua Airport",13.756598,8.020477,1358,"AF","NE","NE-4","Tessaoua","no","DRRA",,"DRRA",,,"https://en.wikipedia.org/wiki/Tessaoua_Airport",
 30939,"DRRC","small_airport","Dogondoutchi Airport",13.663003,4.099674,961,"AF","NE","NE-3","Dogondoutchi","no","DRRC",,"DRRC",,,"https://en.wikipedia.org/wiki/Dogondoutchi_Airport",
@@ -24623,7 +24624,7 @@
 2515,"EHBK","large_airport","Maastricht Aachen Airport",50.911087,5.769401,375,"EU","NL","NL-LI","Maastricht","yes","EHBK","MST","EHBK",,,"https://en.wikipedia.org/wiki/Maastricht_Aachen_Airport",
 515266,"EHBL","heliport","B13-A Platform Helipad",55.284722,4.096667,,"EU","NL","NL-XX","North Sea","no",,,"EHBL",,,,
 2516,"EHDL","medium_airport","Deelen Air Base",52.0606,5.87306,158,"EU","NL","NL-GE","Arnhem","no","EHDL",,,,,"https://en.wikipedia.org/wiki/Deelen_Air_Base","QAR"
-2517,"EHDR","small_airport","Drachten Airfield",53.117933,6.127324,14,"EU","NL","NL-FR","Drachten","no","EHDR",,,,,"https://en.wikipedia.org/wiki/Drachten_Airfield",
+2517,"EHDR","small_airport","Drachten Airport",53.117933,6.127324,14,"EU","NL","NL-FR","Smallingerland","no","EHDR",,,,"https://www.ehdr.aero/","https://en.wikipedia.org/wiki/Drachten_Airfield",
 515199,"EHDT","heliport","D12-A Heliport",54.34222,2.86444,,"EU","NL","NL-XX",,"no",,,"EHDT",,,,
 515200,"EHDV","heliport","D15-FA-1 Heliport",54.32472,2.93417,,"EU","NL","NL-XX",,"no","EHDV",,,,,,
 515201,"EHDY","heliport","D18-A Heliport",54.14917,2.82194,,"EU","NL","NL-XX",,"no",,,"EHDY",,,,
@@ -24750,19 +24751,19 @@
 29215,"EIBR","small_airport","Birr Aerodrome",53.070599,-7.897468,250,"EU","IE","IE-OY","Birr","no","EIBR",,"EIBR",,"http://www.ormandflyingclub.com/","https://en.wikipedia.org/wiki/Birr_Aerodrome","Biorra"
 29216,"EIBT","small_airport","Belmullet Aerodrome",54.2228012085,-10.0307998657,150,"EU","IE","IE-MO","Belmullet","no","EIBT","BLY","EIBT",,,"https://en.wikipedia.org/wiki/Belmullet_Aerodrome","Béal an Mhuirthead"
 27309,"EICA","small_airport","Connemara Regional Airport",53.23030090332031,-9.467780113220215,70,"EU","IE","IE-G","Inverin","yes","EICA","NNR","EICA",,"http://www.aerarannislands.ie/","https://en.wikipedia.org/wiki/Aerfort_na_Minna","Aerfort na Minna, Indreabhán"
-594591,"EICD","small_airport","Craddenstown Airfield",53.542749,-7.061153,256,"EU","IE","IE-WH","Craddanstown","no",,,"EICD",,,,"Raharney"
+594591,"EICD","small_airport","Craddenstown Airfield",53.542749,-7.061153,256,"EU","IE","IE-WH","Craddanstown","no","EICD",,"EICD",,,,"Raharney"
 2530,"EICK","large_airport","Cork International Airport",51.841301,-8.49111,502,"EU","IE","IE-CO","Cork","yes","EICK","ORK","EICK",,"http://www.corkairport.com/","https://en.wikipedia.org/wiki/Cork_Airport","Aerfort Chorcaí"
 29218,"EICL","small_airport","Clonbullogue Aerodrome",53.249657,-7.122746,240,"EU","IE","IE-OY","Clonbullogue","no","EICL",,"EICL",,"http://www.skydive.ie/about/location.html","https://en.wikipedia.org/wiki/Clonbullogue_Aerodrome",
-2531,"EICM","closed","Galway Airport",53.300201,-8.94159,81,"EU","IE","IE-G","Galway","no",,,,,"http://www.galwayairport.com/","https://en.wikipedia.org/wiki/Galway_Airport","GWY, EICM"
+2531,"EICM","small_airport","Galway Airport",53.300201,-8.94159,81,"EU","IE","IE-G","Galway","no","EICM",,,,"http://www.galwayairport.com/","https://en.wikipedia.org/wiki/Galway_Airport","GWY, EICM"
 29219,"EICN","small_airport","Coonagh Aerodrome",52.6665,-8.68183,6,"EU","IE","IE-LK","Limerick","no","EICN",,"EICN",,,"https://en.wikipedia.org/wiki/Coonagh_Aerodrome",
 2532,"EIDL","medium_airport","Donegal Airport",55.0442008972168,-8.340999603271484,30,"EU","IE","IE-DL","Donegal","yes","EIDL","CFN","EIDL",,"http://www.donegalairport.ie/","https://en.wikipedia.org/wiki/Donegal_Airport","Gweedore"
 2533,"EIDW","large_airport","Dublin Airport",53.428713,-6.262121,242,"EU","IE","IE-D","Dublin","yes","EIDW","DUB","EIDW",,"http://www.dublinairport.com/","https://en.wikipedia.org/wiki/Dublin_Airport","Aerfort Bhaile Átha Cliath"
-43999,"EIER","small_airport","Erinagh Airfield",52.8125,-8.282222,155,"EU","IE","IE-TA","Nenagh","no",,,"EIER",,,,
+43999,"EIER","small_airport","Erinagh Airfield",52.8125,-8.282222,155,"EU","IE","IE-TA","Nenagh","no","EIER",,"EIER",,,,
 312096,"EIFR","heliport","Finner Camp Heliport",54.49273,-8.24091,107,"EU","IE","IE-DL","Ballyshannon","no","EIFR",,"EIFR",,,"https://en.wikipedia.org/wiki/Finner_Camp",
 599987,"EIGM","closed","Gormanston Camp Airfield",53.645325,-6.23001,59,"EU","IE","IE-MH","Gormanston","no",,,,,,"https://en.wikipedia.org/wiki/Gormanston_Camp","RAF Gormanston, EIGM"
-29906,"EIGN","small_airport","Gowran Grange Aerodrome",53.1786,-6.63528,489,"EU","IE","IE-KE","Swordlestown","no",,,"EIGN",,,"https://en.wikipedia.org/wiki/Gowran_Grange_Airfield",
+29906,"EIGN","small_airport","Gowran Grange Aerodrome",53.1786,-6.63528,489,"EU","IE","IE-KE","Swordlestown","no","EIGN",,"EIGN",,,"https://en.wikipedia.org/wiki/Gowran_Grange_Airfield",
 315675,"EIHH","small_airport","Navan Airfield",53.695885,-6.654085,250,"EU","IE","IE-MH","Navan","no","EIHH",,"EIHH",,"http://www.navanairfield.com/",,
-29220,"EIHN","small_airport","Hacketstown Aerodrome",52.85499954223633,-6.547220230102539,610,"EU","IE","IE-CW","Hacketstown","no",,,"EIHN",,,,"Baile Haicéid"
+29220,"EIHN","small_airport","Hacketstown Aerodrome",52.855,-6.54722,610,"EU","IE","IE-CW","Hacketstown","no","EIHN",,"EIHN",,,,"Baile Haicéid"
 43996,"EIIH","heliport","Midland Heliport",52.892223,-7.262778,614,"EU","IE","IE-LS","Abbeyleix","no",,,"EIIH",,,,"Midland Microlight Centre, Aughnacross"
 29221,"EIIM","small_airport","Inishmore Aerodrome",53.1067008972168,-9.653610229492188,24,"EU","IE","IE-G","Inis Mór","yes","EIIM","IOR","EIIM",,,"https://en.wikipedia.org/wiki/Inishmore_Aerodrome","Aran Islands"
 29222,"EIIR","small_airport","Inisheer Aerodrome",53.064701,-9.5109,40,"EU","IE","IE-G","Inis Oírr","yes","EIIR","INQ","EIIR",,,"https://en.wikipedia.org/wiki/Inisheer_Aerodrome","Aran Islands"
@@ -24771,17 +24772,17 @@
 2534,"EIKN","large_airport","Ireland West Airport Knock",53.910439,-8.817002,665,"EU","IE","IE-MO","Charlestown","yes","EIKN","NOC","EIKN",,"http://www.irelandwestairport.com/","https://en.wikipedia.org/wiki/Ireland_West_Airport_Knock","Connaught, Horan International Airport"
 2535,"EIKY","medium_airport","Kerry Airport",52.180901,-9.52378,112,"EU","IE","IE-KY","Farranfore","yes","EIKY","KIR","EIKY",,"http://www.kerryairport.ie/","https://en.wikipedia.org/wiki/Kerry_Airport",
 29225,"EILT","small_airport","Letterkenny Airfield",54.951302,-7.67283,20,"EU","IE","IE-DL","Letterkenny","no","EILT",,"EILT",,,,
-2536,"EIME","medium_airport","Casement Air Base",53.301700592,-6.451330184940001,319,"EU","IE","IE-D","Baldonnel","no",,,"EIME",,,"https://en.wikipedia.org/wiki/Casement_Aerodrome","RAF Baldonnel"
+2536,"EIME","medium_airport","Casement Air Base",53.301701,-6.45133,319,"EU","IE","IE-D","Baldonnel","no","EIME",,"EIME",,,"https://en.wikipedia.org/wiki/Casement_Aerodrome","RAF Baldonnel"
 43997,"EIMH","small_airport","Athboy Airfield",53.637779,-6.878611,230,"EU","IE","IE-MH","Athboy","no","EIMH",,"EIMH",,"https://www.ballyboyairfield.com/","https://en.wikipedia.org/wiki/Athboy_Aerodrome","Ballyboy"
 29226,"EIMN","small_airport","Inishmaan Aerodrome",53.092999,-9.56806,15,"EU","IE","IE-G","Inis Meáin","yes","EIMN","IIA","EIMN",,,"https://en.wikipedia.org/wiki/Inishmaan_Aerodrome","Aran Islands"
 321626,"EIMS","closed","Mountshannon Seaplane Base",52.9305,-8.4245,103,"EU","IE","IE-CE","Mountshannon","no",,,,,"http://www.harbourflights.com",,"EIMS"
-29228,"EINC","small_airport","Newcastle Aerodrome",53.071098,-6.04528,1,"EU","IE","IE-WW","Newcastle","no",,,"EINC",,,"https://en.wikipedia.org/wiki/Newcastle_Aerodrome",
+29228,"EINC","small_airport","Newcastle Aerodrome",53.074078,-6.036527,1,"EU","IE","IE-WW","Newcastle","no","EINC",,"EINC",,,"https://en.wikipedia.org/wiki/Newcastle_Aerodrome",
 2537,"EINN","large_airport","Shannon Airport",52.702,-8.92482,46,"EU","IE","IE-CE","Shannon","yes","EINN","SNN","EINN",,"http://www.shannonairport.com/","https://en.wikipedia.org/wiki/Shannon_Airport",
-29229,"EIRT","small_airport","Rathcoole Aerodrome",52.105598,-8.98333,281,"EU","IE","IE-CO","Rathcoole","no",,,"EIRT",,,"https://en.wikipedia.org/wiki/Rathcoole_Aerodrome",
+29229,"EIRT","small_airport","Rathcoole Aerodrome",52.105598,-8.98333,281,"EU","IE","IE-CO","Rathcoole","no","EIRT",,"EIRT",,,"https://en.wikipedia.org/wiki/Rathcoole_Aerodrome",
 2538,"EISG","medium_airport","Sligo Airport",54.280200958252,-8.5992097854614,11,"EU","IE","IE-SO","Sligo","no","EISG","SXL","EISG",,"http://www.sligoairport.com/","https://en.wikipedia.org/wiki/Sligo_Airport",
-29230,"EISP","small_airport","Spanish Point Airfield",52.845839,-9.414876,75,"EU","IE","IE-CE","Spanish Point","no",,,"EISP",,,,
-525746,"EISS","small_airport","Ballyhavil Farm Airfield",53.56139,-6.092778,39,"EU","IE","IE-D",,"no",,,"EISS",,,,
-29231,"EITM","small_airport","Trim Aerodrome",53.5746994019,-6.7386097908,200,"EU","IE","IE-MH","Trim","no",,,"EITM",,,"https://en.wikipedia.org/wiki/Trim_Aerodrome",
+29230,"EISP","small_airport","Spanish Point Airfield",52.845839,-9.414876,75,"EU","IE","IE-CE","Spanish Point","no","EISP",,"EISP",,,,
+525746,"EISS","small_airport","Ballyhavil Farm Airfield",53.56139,-6.092778,39,"EU","IE","IE-D",,"no","EISS",,"EISS",,,,
+29231,"EITM","small_airport","Trim Aerodrome",53.574221,-6.737993,200,"EU","IE","IE-MH","Trim","no","EITM",,"EITM",,,"https://en.wikipedia.org/wiki/Trim_Aerodrome",
 2539,"EIWF","medium_airport","Waterford Airport",52.187199,-7.08696,119,"EU","IE","IE-WD","Waterford","no","EIWF","WAT","EIWF",,"http://flywaterford.com/","https://en.wikipedia.org/wiki/Waterford_Airport",
 27310,"EIWT","medium_airport","Weston Airport",53.351622,-6.490357,150,"EU","IE","IE-D","Leixlip","no","EIWT",,,,"http://www.westonairport.com/","https://en.wikipedia.org/wiki/Weston_Airport","Dublin"
 314559,"EJN","small_airport","Ejin Banner Taolai Airport",42.0155,101.0005,3077,"AS","CN","CN-15","Ejin Banner","no","ZBEN","EJN","ZBEN",,,"https://en.wikipedia.org/wiki/Ejin_Banner_Taolai_Airport",
@@ -32229,9 +32230,9 @@
 321138,"IE-0015","small_airport","Ruskey Airstrip",54.8405299,-7.6547115,,"EU","IE","IE-DL",,"no",,,,,"http://www.RuskeyAirfield.com",,
 321139,"IE-0016","small_airport","Drumavish Airstrip",54.78812,-7.724356,,"EU","IE","IE-DL",,"no",,,,,,,
 321140,"IE-0017","small_airport","Coulters Airstrip",54.82439,-7.62959,,"EU","IE","IE-DL","Carnowen","no",,,,,,,
-321161,"IE-0018","small_airport","Abbeyfeale Airfield",52.395797,-9.34006,300,"EU","IE","IE-KY","Abbeyfeale","no",,,"EIRE",,,"https://en.wikipedia.org/wiki/Abbeyfeale_Aerodrome",
+321161,"IE-0018","small_airport","Abbeyfeale Airfield",52.395797,-9.34006,300,"EU","IE","IE-KY","Abbeyfeale","no","EIRE",,"EIRE",,,"https://en.wikipedia.org/wiki/Abbeyfeale_Aerodrome",
 321162,"IE-0019","small_airport","Ballyjamesduff Airstrip",53.864439,-7.214957,,"EU","IE","IE-CN","Ballyjamesduff","no",,,,,,,
-321181,"IE-0020","small_airport","Tibohine Airfield",53.884757,-8.488176,,"EU","IE","IE-RN","Tibohine","no",,,"EITB",,,,
+321181,"IE-0020","small_airport","Tibohine Airfield",53.884757,-8.488176,,"EU","IE","IE-RN","Tibohine","no","EITB",,"EITB",,,,
 321197,"IE-0021","small_airport","Eniskeane Airfield",51.737526,-8.863843,98,"EU","IE","IE-CO","Eniskeane","no",,,,,,,
 321226,"IE-0022","closed","Morriscastle Airstrip",52.516621,-6.26371,,"EU","IE","IE-WX","Morriscastle","no",,,,,,,
 321275,"IE-0023","small_airport","Ardfert Airstrip",52.34653,-9.76285,,"EU","IE","IE-KY","Ardfert","no",,,,,,,
@@ -32246,7 +32247,7 @@
 321415,"IE-0032","small_airport","Gowran Airstrip",52.64263,-7.12033,,"EU","IE","IE-KK","Gowran","no",,,,,,,"Rathcast"
 321482,"IE-0033","small_airport","Stradbally Airstrip",53.04556,-7.163937,,"EU","IE","IE-LS","Stradbally","no",,,,,,,
 321483,"IE-0034","small_airport","Ballyvalloo Airstrip",52.414439,-6.363058,,"EU","IE","IE-WX","Enniscorthy","no",,,,,,,
-321540,"IE-0035","small_airport","Taggarts Airstrip",53.44808,-7.04839,243,"EU","IE","IE-MH","Clonard","no",,,,,,,
+321540,"IE-0035","small_airport","Taggarts Airstrip",53.44808,-7.04839,243,"EU","IE","IE-MH","Clonard","no","EIKD",,,,,,
 321541,"IE-0036","small_airport","Spollens Airstrip",53.2934,-7.530334,,"EU","IE","IE-OY","Tullamore","no",,,,,,,"Silverbrook Airfield"
 321594,"IE-0037","small_airport","Gay Tracy Airstrip",52.991607,-7.892731,230,"EU","IE","IE-OY","Brosna","no",,,,,,,
 321596,"IE-0038","small_airport","O'Loughlin Airstrip",53.17023,-7.019048,260,"EU","IE","IE-KE","Monasterevin","no",,,,,,,
@@ -32261,7 +32262,7 @@
 322003,"IE-0047","small_airport","Fethard Airstrip",52.471738,-7.734409,,"EU","IE","IE-TA","Fethard","no",,,,,,,
 322072,"IE-0048","small_airport","Camus Airstrip",53.17147,-8.11363,108,"EU","IE","IE-G","Friarsland","no",,,,,,,
 322163,"IE-0049","small_airport","Millicent Airfield",53.271783,-6.68574,,"EU","IE","IE-KE","Millicent","no",,,,,,,
-322164,"IE-0050","small_airport","Mullingar-Milltownpass Airfield",53.452082,-7.237543,281,"EU","IE","IE-WH","Milltownpass","no",,,"EIMP",,,,
+322164,"IE-0050","small_airport","Mullingar-Milltownpass Airfield",53.452082,-7.237543,281,"EU","IE","IE-WH","Milltownpass","no","EIMP",,"EIMP",,,,
 322258,"IE-0051","small_airport","Carrigart Airstrip",55.161563,-7.710258,,"EU","IE","IE-DL","Devlinmore","no",,,,,,,"John Parke"
 324511,"IE-0052","small_airport","Lough Sheelin Airstrip",53.7964,-7.28455,,"EU","IE","IE-CN","Aghnaskeagh","no",,,,,,,
 333195,"IE-0053","small_airport","Carstown Ultralight Airstrip",53.7668,-6.3257,,"EU","IE","IE-MH","Ballymakenny","no",,,,,,,
@@ -32284,7 +32285,7 @@
 514608,"IE-0070","small_airport","Drumgurra Airstrip",53.992919,-6.799064,,"EU","IE","IE-MN","Drumgurra","no",,,,,,,
 519343,"IE-0071","small_airport","Pettigo Airstrip",54.54779,-7.8412,,"EU","IE","IE-DL","Pettigo","no",,,,,,,
 525749,"IE-0072","small_airport","Adamstown Airfield",53.536548,-6.734977,200,"EU","IE","IE-MH","Trim","no",,,,,,,"EI01"
-533242,"IE-0073","small_airport","Abbeyleix Airfield",52.894444,-7.369167,380,"EU","IE","IE-LS","Abbeyleix","no",,,,,,,
+533242,"IE-0073","small_airport","Abbeyleix Airfield",52.894444,-7.369167,380,"EU","IE","IE-LS","Abbeyleix","no","EIAL",,,,,,
 533258,"IE-0074","heliport","Tallaght University Hospital Heliport",53.289498,-6.376781,330,"EU","IE","IE-D","Dublin","no",,,,"TUH","https://tuh.ie/",,
 533267,"IE-0075","heliport","Crumlin Children's Hospital Heliport",53.325197,-6.319065,150,"EU","IE","IE-D","Dublin","no",,,,"CHIC",,,
 29217,"IE-0076","closed","Castlebar Airport",53.8484,-9.28037,,"EU","IE","IE-MO","Castlebar","no",,,,,,,"CLB, EICB, EICB, CLB"
@@ -32295,7 +32296,7 @@
 30997,"IE-0081","closed","Killenaule Airfield",52.634261,-7.635262,680,"EU","IE","IE-TA","Killenaule","no",,,,,,,"EIKI"
 30998,"IE-0082","closed","Moneygall Aerodrome",52.849998,-7.983,450,"EU","IE","IE-OY","Moneygall","no",,,,,,,"Muine Gall, EIMG"
 30999,"IE-0083","closed","Powerscourt Airfield",53.178301,-6.196495,470,"EU","IE","IE-WW","Powerscourt","no",,,,,,,"EIPT, EIPT"
-43998,"IE-0084","closed","Trevet Airfield",53.543611,-6.531944,385,"EU","IE","IE-MH","Dunshaughlin","no",,,,,"http://www.trevetairfield.com/",,"EITT, EITT"
+43998,"IE-0084","closed","Trevet Airfield",53.543595,-6.533692,385,"EU","IE","IE-MH","Dunshaughlin","no",,,,,"https://web.archive.org/web/20130416055450/http://trevetairfield.com/",,"EITT"
 44000,"IE-0085","closed","Castlebridge Airport",52.3978,-6.4628,79,"EU","IE","IE-WX","Wexford","no",,,,,,,"WEX, EICD"
 599470,"IE-0086","small_airport","Ballymoney Airfield",52.93241,-6.08221,,"EU","IE","IE-WW",,"no",,,,,,,
 603230,"IE-0087","closed","Oranmore Aerodrome",53.283056,-8.918889,43,"EU","IE","IE-G","Galway","no",,,,,,,"RAF Oranmore"
@@ -51287,6 +51288,7 @@
 611770,"NR43","heliport","Belvidere/Chappell Hill Fire Dept Heliport",36.267112,-76.553468,28,"NA","US","US-NC","Belvidere","no",,,"NR43","NR43",,,
 518209,"NR44","heliport","Carteret Hospital Heliport",34.725858,-76.753142,24,"NA","US","US-NC","Morehead City","no",,,"NR44","NR44",,,
 610160,"NR49","heliport","Otto Fire and Rescue Heliport",35.059669,-83.388469,2096,"NA","US","US-NC","Otto","no",,,"NR49","NR49",,,
+613837,"NR50","small_airport","Dreamstreet Airport",35.62802,-76.742283,13,"NA","US","US-NC","Pantego","no",,,"NR50","NR50",,,
 341621,"NR51","heliport","Firing Range Heliport",35.799285,-77.603479,48,"NA","US","US-NC","Pinetops","no",,,"NR51","NR51",,,
 606116,"NR57","small_airport","Hawks Nest Airport",35.702226,-78.165826,233,"NA","US","US-NC","Kenly","no",,,"NR57","NR57",,,
 341622,"NR66","heliport","JLW Home Heliport",35.964722,-77.860833,158,"NA","US","US-NC","Rocky Mount","no",,,"NR66","NR66",,,
@@ -52502,6 +52504,7 @@
 569391,"OL55","small_airport","Blackberry Hill Airport",36.009752,-97.042263,997,"NA","US","US-OK","Perkins","no",,,"OL55","OL55",,,
 430457,"OL56","small_airport","GK Edwards Airport",35.88625,-97.322361,1108,"NA","US","US-OK","Guthrie","no",,,"OL56","OL56",,,
 601659,"OL60","small_airport","STOL in Airport",36.136379,-95.676318,628,"NA","US","US-OK","Catoosa","no",,,"OL60","OL60",,,
+613839,"OL63","heliport","Logic Aviation Services, LLC Heliport",35.285126,-96.938507,1056,"NA","US","US-OK","Tecumseh","no",,,"OL63","OL63",,,
 601599,"OL68","small_airport","B&S Ranch Airport",35.866281,-96.366958,930,"NA","US","US-OK","Bristow","no",,,"OL68","OL68",,,
 611548,"OL73","small_airport","AK Ranch Airport",35.80601,-97.356592,1193,"NA","US","US-OK","Guthrie","no",,,"OL73","OL73",,,
 613353,"OL97","heliport","Bokoshe Fire Dept Heliport",35.185878,-94.786138,515,"NA","US","US-OK","Bokoshe","no",,,"OL97","OL97",,,
@@ -54193,6 +54196,28 @@
 606190,"PH-0748","heliport","NPC Alliance Mariveles Helipad",14.495651,120.604744,75,"AS","PH","PH-BAN","Mariveles","no",,,,,,,
 606191,"PH-0749","heliport","FAB Helipad",14.43898,120.49845,72,"AS","PH","PH-BAN","Mariveles","no",,,,,,,
 606192,"PH-0750","heliport","Mariveles Ferry Terminal Heliport",14.43581,120.49659,3,"AS","PH","PH-BAN","Mariveles","no",,,,,,,
+613808,"PH-0751","heliport","TCD Helipad",10.693307,122.958054,,"AS","PH","PH-NEC","Bacolod city","no",,,,,,,
+613809,"PH-0752","heliport","TCD Helipad",10.693307,122.958054,,"AS","PH","PH-NEC","Bacolod city","no",,,,,,,
+613810,"PH-0753","heliport","TCD Helipad",10.693307,122.958054,,"AS","PH","PH-NEC","Bacolod city","no",,,,,,,
+613812,"PH-0754","heliport","islaSol II La Carlota Solar Power Plant Helipad",10.420728,122.936955,,"AS","PH","PH-NEC","La carlota city","no",,,,,,,
+613813,"PH-0755","heliport","San Carlos Sun Power, Inc (SACASUN) 2nd Helipad",10.514933,123.436064,,"AS","PH","PH-NEC","San Carlos city","no",,,,,,,
+613814,"PH-0756","heliport","San Carlos Sun Power, Inc (SACASUN) 2nd Helipad",10.514933,123.436064,,"AS","PH","PH-NEC","San Carlos city","no",,,,,,,
+613815,"PH-0757","heliport","San Carlos Sun Power, Inc (SACASUN) 2nd Helipad",10.514933,123.436064,,"AS","PH","PH-NEC","San Carlos city","no",,,,,,,
+613816,"PH-0758","heliport","Ilsasol manapla helipad",10.946348,123.164981,,"AS","PH","PH-NER","Manapla","no",,,,,,,
+613817,"PH-0759","heliport","URC KABANKALAN HELIPAD",9.963522,122.80137,,"AS","PH","PH-NEC","Kabankalan city","no",,,,,,,
+613818,"PH-0760","heliport","Victorias city helipad",10.913631,123.051963,,"AS","PH","PH-NEC","Victorias city","no",,,,,,,
+613819,"PH-0761","heliport","Dauin helipad",9.188251,123.269123,,"AS","PH","PH-NER","Dauin","no",,,,,,,
+613820,"PH-0762","heliport","Dauin helipad",9.188251,123.269123,,"AS","PH","PH-NER","Dauin","no",,,,,,,
+613821,"PH-0763","heliport","Manami resort helipad",9.670488,122.404443,,"AS","PH","PH-NEC",,"no",,,,,,,
+613822,"PH-0764","heliport","NGCP Amlan Helipad",9.458057,123.223938,,"AS","PH","PH-NER","Amlan","no",,,,,,,
+613823,"PH-0765","heliport","URC Bais Heliport&hanger",9.638201,123.097067,,"AS","PH","PH-NER","Bais","no",,,,,,,
+613824,"PH-0766","heliport","URC Bais Heliport&hanger",9.638201,123.097067,,"AS","PH","PH-NER","Bais","no",,,,,,,
+613825,"PH-0767","heliport","Monte sol Bais helipad",9.635805,123.097488,,"AS","PH","PH-NER","Bais","no",,,,,,,
+613826,"PH-0768","heliport","Monte sol Bais helipad",9.635805,123.097488,,"AS","PH","PH-NER","Bais","no",,,,,,,
+613827,"PH-0769","heliport","Allied Care Experts (ACE) Dumaguete  Doctors inc",9.317296,123.295779,,"AS","PH","PH-NER","Dumaguete city","no",,,,,,,
+613828,"PH-0770","heliport","Kabankalan city helipad",9.992089,122.808515,,"AS","PH","PH-NEC","Kabankalan city","no",,,,,,,
+613829,"PH-0771","heliport","Siquijor helipad",9.203488,123.472265,,"AS","PH","PH-SIG","Siquiijor","no",,,,,,,
+613830,"PH-0772","heliport","Tanduay Murcia helipad",10.618006,123.01868,,"AS","PH","PH-NEC","Murcia","no",,,,,,,
 5441,"PHBK","medium_airport","Barking Sands Airport",22.0228,-159.785004,23,"OC","US","US-HI","Kekaha","no","PHBK","BKH","PHBK","BKH",,"https://en.wikipedia.org/wiki/Pacific_Missile_Range_Facility","Pacific Missle Range Facility Barking Sands, Kauai"
 5442,"PHDH","small_airport","Kawaihapai Airfield",21.5795,-158.197006,14,"OC","US","US-HI","Mokuleia","no","PHDH","HDH","PHDH","HDH",,"https://en.wikipedia.org/wiki/Dillingham_Airfield","Dillingham"
 17621,"PHHF","small_airport","French Frigate Shoals Airport",23.869467,-166.284977,6,"OC","US","US-HI","Tern Island","no",,,"PHHF","HFS",,"https://en.wikipedia.org/wiki/French_Frigate_Shoals_Airport",
@@ -66454,6 +66479,8 @@
 613511,"TR-0365","heliport","Smnmez Airlines Inc. Helipad",40.257522,29.064673,,"AS","TR","TR-U-A",,"no",,,,,,,
 613512,"TR-0366","heliport","Yıldırım Municipality Directorate of Technical Affairs Helipad",40.189178,29.160258,,"AS","TR","TR-16",,"no",,,,,,,
 613514,"TR-0367","heliport","Bursa Acibadem Hospital Helipad",40.212666,28.976279,,"AS","TR","TR-U-A",,"no",,,,,,,
+613834,"TR-0368","heliport","Private Helipad",37.844225,30.6085,,"AS","TR","TR-32",,"no",,,,,,,
+613835,"TR-0369","heliport","Islamkoy Helipad",37.926811,30.660054,,"AS","TR","TR-32",,"no",,,,,,,
 43074,"TRPG","large_airport","John A. Osborne Airport",16.791835,-62.193204,550,"NA","MS","MS-SP","Gerald's Park","yes","TRPG","MNI","TRPG",,,"https://en.wikipedia.org/wiki/John_A._Osborne_Airport","Gerald's Airport, Brades"
 25017,"TS00","small_airport","Fuller Airport",32.787314,-97.180499,490,"NA","US","US-TX","Fort Worth","no",,,"TS00","TS00",,,
 25019,"TS02","small_airport","One Sixty Four Place Airport",33.119598388671875,-98.23059844970703,1200,"NA","US","US-TX","Jacksboro","no",,,"TS02","TS02",,,
@@ -72111,6 +72138,10 @@
 613658,"US-13100","closed","Krome Airstrip",25.544436,-80.470058,,"NA","US","US-FL","Miami","no",,,,,,,
 613694,"US-13102","closed","Aztec Landing Field",25.353518,-80.527736,,"NA","US","US-FL","Miami","no",,,,,,,
 613695,"US-13103","closed","Aztec Landing Field",25.353518,-80.527736,,"NA","US","US-FL","Miami","no",,,,,,,
+613831,"US-13104","closed","Avon STOLport",39.629351,-106.510541,,"NA","US","US-CO","Avon","no",,,,,,,
+613842,"US-13105","small_airport","Duncan Legacy Ranch Airport",31.116365,-96.481737,429,"NA","US","US-TX","Franklin","no",,,"42TA","42TA",,,
+613845,"US-13106","small_airport","Hatcher Farm Airport",38.978314,-95.800246,1179,"NA","US","US-KS","Topeka","no","KCJJ",,"03KS","03KS",,,
+613847,"US-13107","heliport","Lande Heliport",41.507892,-88.193938,599,"NA","US","US-IL","Joliet","no",,,"0IL8","0IL8",,,
 334450,"US-1311","closed","Gringo Pass Airfield",31.88181,-112.812,,"NA","US","US-AZ","Lukeville","no",,,,,,,"lukeville, gringo pass"
 334453,"US-1312","heliport","US Border Patrol Ajo Station Helipad",32.27764,-112.73965,,"NA","US","US-AZ","Why","no",,,,,,,
 334454,"US-1313","heliport","Glendale Galleria Emergency Helipad",34.146228,-118.256723,,"NA","US","US-CA","Glendale","no",,,,,,,
@@ -79161,7 +79192,7 @@
 517678,"US-8354","small_airport","Sunflower Creek Airport",44.18811,-119.56093,4841,"NA","US","US-OR","Canyon City","no",,,,,,,
 517679,"US-8355","small_airport","Hay Creek Airport",43.87964,-119.19231,4695,"NA","US","US-OR","Burns","no",,,,,,,
 517773,"US-8356","closed","Dick Deal Airport",44.67056,-100.77779,2021,"NA","US","US-SD","Fort Pierre","no",,,,,,,
-517775,"US-8357","heliport","Park Nicollet Hospital Heliport",44.929685,-93.363113,,"NA","US","US-MN","Saint Louis Park","no",,,,,,,"Methodist Hospital"
+517775,"US-8357","heliport","Park Nicollet Hospital Helistop",44.929685,-93.363113,118,"NA","US","US-MN","Saint Louis Park","no",,,"45MN","45MN",,,"Methodist Hospital"
 517814,"US-8358","closed","Cherokee Mine Strip",37.266,-114.3845,,"NA","US","US-NV","Kyle","no",,,,,,,
 517878,"US-8359","heliport","Soshone Mountain Helipad",36.925262,-116.219974,,"NA","US","US-NV","Nye","no",,,,,,,
 517879,"US-8360","heliport","[Duplicate] Soshone Mountain Helipad",36.925262,-116.219974,,"NA","US","US-NV","Nye","no",,,,,,,
